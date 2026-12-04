@@ -1015,6 +1015,7 @@ geo_group = {
     "Lebanon": "Middle East & N. Africa", "Bangladesh": "South Asia",
     "Angola": "Sub-Saharan Africa", "Chile": "Latin America",  # 2026-09-29
     "Sierra Leone": "Sub-Saharan Africa",  # 2026-12-01 (26 Nov issue)
+    "Mozambique": "Sub-Saharan Africa",  # 2026-12-04 (2 Dec issue)
     "Burkina Faso": "Sub-Saharan Africa", "Croatia": "Europe", "Middle East": "Middle East & N. Africa",  # 2026-10-02
     "Gambia": "Sub-Saharan Africa",  # 2026-10-16
     "Peru": "Latin America",  # 2026-10-16b
@@ -1072,6 +1073,7 @@ geo_group = {
     # dropped into Global / multi-region and inflated that bar from 9 to 10 on a day
     # when every single-site record is genuinely locatable.
     "Israel": "Middle East & N. Africa",
+    "Bosnia and Herzegovina": "Europe",  # 2026-12-04 (3 Dec issue)
     # added 2026-09-18: Hungary (Budapest 7-day ambulatory-EEG sleep panel). The archive
     # carried Poland, Czech Republic, Bulgaria, Albania and Lithuania into Europe but
     # never Hungary; unmapped, the only European record of the issue would have landed
@@ -1111,6 +1113,7 @@ GEO_SUBSTR = [
     ("gambia", "Gambia"), ("macedonia", "North Macedonia"), ("skopje", "North Macedonia"), ("united arab emirates", "United Arab Emirates"), ("abu dhabi", "United Arab Emirates"),  # 2026-10-16
     ("peru", "Peru"),  # 2026-10-16b (no "lima" needle: it matches KaLIMAntan)
     ("sierra leone", "Sierra Leone"),  # 2026-12-01 (26 Nov issue: national mortality time series)
+    ("uganda", "Uganda"), ("mozambique", "Mozambique"), ("uk (", "UK"),  # 2026-12-04 (2 Dec issue: Kampala, Mozambique stove lab, "UK (Greater Manchester)")
     ("united states", "USA"), ("u.s.", "USA"), (" usa", "USA"), ("america", "USA"),
     # added 2026-09-20: "Utah, California, Nevada, Idaho, Colorado (USA)" matched no
     # needle because " usa" is anchored on a leading space and the string has "(USA)".
@@ -1145,7 +1148,7 @@ GEO_SUBSTR = [
     ("netherlands", "Netherlands"), ("denmark", "Denmark"), ("norway", "Norway"),
     ("greece", "Greece"), ("sweden", "Sweden"), ("stockholm", "Sweden"),
     ("gothenburg", "Sweden"), ("uppsala", "Sweden"), ("europe", "Europe"),
-    ("canada", "Canada"), ("iran", "Iran"), ("turkiye", "Turkiye"),
+    ("canada", "Canada"), ("iran", "Iran"), ("turkiye", "Turkiye"), ("turkey", "Turkiye"), ("bosnia", "Bosnia and Herzegovina"),
     ("australia", "Australia"),
     ("global", "Global"), ("multi-region", "Global"), ("worldwide", "Global"),
     # surfaced by the unmapped diagnostic when it was first run over 31 Jul - 2 Aug;

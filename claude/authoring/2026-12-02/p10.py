@@ -1,0 +1,30 @@
+# -*- coding: utf-8 -*-
+exec(open("authoring/2026-12-02/_src.py", encoding="utf-8").read())
+_M = "Metadata only: title, authors and journal are known; no abstract was deposited at issue time, so no design, numbers or finding are asserted."
+P = [
+ R(0, tier='C', sub=corpus.RESP, affil="Manchester University NHS Foundation Trust, UK; Manchester University NHS Foundation Trust, UK",
+  short='Metadata only: Arch Dis Child piece from a Manchester paediatric emergency department on children\'s health lessons from the 2026 Greater Manchester wildfires',
+  design='Metadata only (no abstract)', pm='Wildfire smoke (not characterised in available metadata)',
+  geo='UK (Greater Manchester)', endpoint='Paediatric health effects of wildfire smoke (not stated)',
+  n=_M + " Authors are from the paediatric emergency department of Manchester University NHS Foundation Trust, writing in Archives of Disease in Childhood about the 2026 Greater Manchester moorland wildfires; the format (likely a short report or commentary) is unknown. Weakness: no content can be assessed. Relevance: UK moorland fires (Saddleworth 2018, see the MUSICAv0 record today) are episodic, local smoke events that regulatory networks resolve poorly; if the full text reports presentations against local sensor data it would merit follow-up."),
+ R(31, tier='C', sub=corpus.SENS, affil="",
+  short='Metadata only: Atmospheric Environment paper on summertime urban aerosol phase state measured by particle rebound impactor and optical microscopy',
+  design='Metadata only: no abstract in Crossref at issue time', pm='Urban aerosol phase state (particle rebound; optical microscopy)',
+  geo='Not stated', endpoint='Aerosol phase state (not stated)',
+  n=_M + " The title indicates complementary particle-rebound-impactor and optical-microscopy measurements of the phase state of summertime urban aerosol. Weakness: nothing beyond the title can be assessed. Relevance: phase state governs particle bounce and water uptake, both of which affect impactor-based reference sampling and the humidity response of optical sensors; worth reading once the abstract is deposited."),
+ R(33, tier='C', sub=corpus.SENS, affil="",
+  short='Metadata only: Atmospheric Environment benchmark arguing meteorological covariates can mislead zero-shot PM2.5 nowcasting during Gulf dust extremes',
+  design='Metadata only: no abstract in Crossref at issue time', pm='PM2.5 during dust extremes (observation-validated benchmark)',
+  geo='Middle East (Gulf)', endpoint='Zero-shot PM2.5 nowcast skill during dust events',
+  n=_M + " The title states an observation-validated benchmark in which meteorological covariates mislead zero-shot (pre-trained, untuned) PM2.5 nowcasting models during Gulf dust extremes. Weakness: no method, sites or metrics are available. Relevance: high if borne out - foundation-style nowcasters are being proposed as back-ends for sensor networks, and dust is where optical sensors are also least accurate; a joint failure mode is plausible."),
+ R(34, tier='C', sub=corpus.SENS, affil="",
+  short='Metadata only: Atmospheric Environment study of chemistry-configuration effects on wintertime PM2.5 forecast skill in the EPICC model over North China',
+  design='Metadata only: no abstract in Crossref at issue time', pm='Modelled wintertime PM2.5 (EPICC chemical transport model)',
+  geo='China (North China)', endpoint='PM2.5 forecast skill under alternative chemistry configurations',
+  n=_M + " The title indicates sensitivity experiments on chemistry configuration in the EPICC model and their effect on wintertime PM2.5 forecast skill over North China. Weakness: configurations, evaluation data and skill scores are unknown. Relevance: operational CTM forecasts are used as priors and covariates in sensor-network nowcasting; which chemistry choices drive winter haze error matters for that fusion."),
+ R(95, tier='C', sub=corpus.OCC, affil="",
+  short='Metadata only: Building Simulation paper on composition and light absorption of carbonaceous aerosols in daily-life microenvironments',
+  design='Metadata only (no abstract)', pm='Carbonaceous aerosol composition and light absorption in microenvironments',
+  geo='Not stated', endpoint='Microenvironment carbonaceous aerosol composition and absorption (not stated)',
+  n=_M + " The title indicates measurement of the composition and light absorption of carbonaceous aerosols across daily-life microenvironments. Weakness: nothing beyond the title can be assessed. Relevance: microenvironment-specific absorption cross-sections are what convert portable optical BC monitors to mass; if the paper reports MAC values by setting it complements today's Finokalia record."),
+]
