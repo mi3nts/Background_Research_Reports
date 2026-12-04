@@ -1,0 +1,156 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{29 November 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-11-29\;\;\textcolor{Amber}{\textbar}\;\;Entry window 29 November 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;2 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{RECORDS IN SCOPE\\(13 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{0}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}In 61,678 older Indians, household PM$_{2.5}$ from biomass cooking averaged 130\,$\mu$g\,m$^{-3}$ against 54 outdoors, and total PM$_{2.5}$ was associated with lower cognition --- 0.04 lower per 61\,$\mu$g\,m$^{-3}$, about two years of ageing.}\\[1.4mm]
+\footnotesize
+\textit{Alzheimer's \& Dementia} (Adar, D'Souza, Zhang, Shaddick; University of Michigan with USC). The Longitudinal Aging Study in India baseline (2017--2019) and its dementia substudy (LASI-DAD, 29,299 participants) were linked to individual five-year outdoor, household and total PM$_{2.5}$ from India-specific models. Per SD of total PM$_{2.5}$ (61\,$\mu$g\,m$^{-3}$) the general cognition score was 0.04 lower (95\,\% CI 0.03--0.05); prevalent dementia was 4\,\% higher with a CI spanning the null ($-$4 to 13\,\%). Outdoor and household PM$_{2.5}$ were each independently associated.
+\textbf{Where it is weak:} cross-sectional; household PM$_{2.5}$ is modelled, largely from fuel type, which tracks poverty, rurality and schooling --- the strongest confounders of a cognition score --- so residual confounding can carry the household term.
+\textbf{Why it matters here:} the exposure that dominates the total is the one no outdoor network or satellite sees. In-home low-cost monitoring is the only practical way to replace a fuel-type model with a measured household concentration at this scale.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{A behavioural endpoint, thinly measured.} A bioRxiv fMRI study of 97 adults aged 55--89 (Temple University) reports that perceived social support moderates the association between long-term PM$_{2.5}$ and vulnerability to financial exploitation, with higher exposure going with greater vulnerability among the less supported. The abstract gives no PM$_{2.5}$ estimate, increment or exposure source; with 97 participants and several moderation tests, it is a hypothesis, not a finding.
+
+\item \textbf{A Sunday window.} Two of 15 screened records were admitted; Crossref contributed a single deposit, and the remainder were settled-dust metals, rainwater mercury, radon and off-topic Europe PMC creations. Six candidates first surfaced on 24--28 November and were kept on their earliest day.
+
+\item \textbf{Exposure basis (x1).} Both records are on the health side: one rests on modelled PM$_{2.5}$ (LASI) and one does not state how PM$_{2.5}$ was obtained. No measured exposure and no low-cost-sensor record today.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+The 23 November issue closed the previous run. This issue was built on the \textbf{1 December 02:52 UTC (20:52 CST, 30 November) run}; the 30 November 05:00 UTC slot fired about 22 hours late. Before 22:00 CST the newest buildable day is 29 November, so this run owes the six dailies \textbf{24--29 November} plus the W48 weekly (22--28 November, filed under Saturday 28 November); this is the newest of the six. \textbf{29 November is covered in full.} The cross-day candidate set removed 6 records already assigned to 24--28 November. The November monthly falls due on 30 November (buildable from 22:00 CST that day). OpenAlex returned HTTP 403 on the harvester leg; the OpenAlex, alphaXiv, bioRxiv/medRxiv and Wiley Scholar Gateway connectors were not available on this session, and Scite and Consensus were not run.\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 2 records: both neuro/mental health (LASI cognition and dementia; the fMRI financial-vulnerability preprint). The other nine bands are empty today.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture: both records are cross-sectional. Right --- endpoints: general cognition / dementia and neural reward response / financial-exploitation vulnerability, one each.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only for both records. Right --- geography: South Asia 1 (India, LASI) and North America 1 (the Temple University fMRI sample).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. Working-age adulthood carries one record (LASI adults aged 45 and over for cognition); older adults two (LASI-DAD participants aged 60 and over, and the fMRI sample aged 55--89).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture: a single cell, neuro/mental health $\times$ cross-sectional, holding both records.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Difference scale, a single estimate: general cognition score per SD (61\,$\mu$g\,m$^{-3}$) of modelled five-year total (outdoor plus household) PM$_{2.5}$, LASI baseline (n\,=\,61,678), $-$0.04 ($-$0.05 to $-$0.03). The dementia estimate (+4\,\%, $-$4 to 13\,\%) is reported on an unstated scale and is not plotted.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Neuro / mental health\hfill 2 records}{Deep}
+
+\paperentry{LASI/LASI-DAD India, 61,678 adults: total (outdoor + household) 5-year PM$_{2.5}$ per SD (61 $\mu$g\,m$^{-3}$) lowers general cognition by 0.04 (0.03-0.05), about two years of ageing; dementia +4\% (-4 to 13\%); outdoor and household PM$_{2.5}$ independently associated}
+{Associations of outdoor and household air pollution levels with cognitive performance in older adults in India.}
+{Alzheimers Dement}
+{Baseline of the Longitudinal Aging Study in India (2017-2019; 61,678 adults aged 45 or over for cognition) and its dementia substudy (LASI-DAD 2018-2020; 29,299 for dementia), with individual 5-year outdoor, household and total PM$_{2.5}$ from India-specific models; mixed-effects models adjusted for sociodemographics, region and co-pollutants. Outdoor PM$_{2.5}$ averaged 54 (SD 25) $\mu$g\,m$^{-3}$; household PM$_{2.5}$ was 130 (SD 83) $\mu$g\,m$^{-3}$ for the 48\% using biomass cooking fuel. Per SD (61 $\mu$g\,m$^{-3}$) of total PM$_{2.5}$, general cognition was 0.04 lower (95\% CI 0.03-0.05), comparable to two years of age; prevalent dementia +4\% (-4 to 13\%). Outdoor and household PM$_{2.5}$ were independently associated. Weakness: cross-sectional, and household PM$_{2.5}$ is modelled largely from fuel type, so it is collinear with poverty, rurality and education, which residual confounding can carry. Relevance: household PM$_{2.5}$ more than doubles outdoor levels here - the quantity only in-home monitoring measures directly.}
+{10.1002/alz.71990}
+
+\paperentry{bioRxiv preprint, 97 adults aged 55-89 with fMRI: perceived social support moderates the association of long-term PM$_{2.5}$ with financial-exploitation vulnerability (greater exposure, greater vulnerability at low support); no effect size in the abstract}
+{Social reward processing and financial vulnerability in older adults vary with environmental stressors and social support}
+{bioRxiv}
+{Preprint: 97 adults aged 55-89 completed matched social and monetary reward tasks during fMRI. Perceived social support moderated the association between neighbourhood deprivation and right temporoparietal responses to social relative to monetary wins. It also moderated the association between long-term fine particulate matter and financial-exploitation vulnerability: greater PM$_{2.5}$ exposure went with greater vulnerability among those reporting less support. The abstract gives no PM$_{2.5}$ estimate, increment or exposure source. Weakness: n=97, cross-sectional, several moderation tests without reported correction, and an unspecified exposure model; the PM finding is an interaction in a small sample. Relevance: low - a novel behavioural endpoint, but exposure assessment is the weakest part and is not described.}
+{10.64898/2026.11.27.769758}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{29 November 2026}, single day (Sunday). Harvester legs: \textbf{PubMed} health \textbf{5}, sensing \textbf{0}; \textbf{Europe PMC} \textbf{16} (1 AGRICOLA retro-index record dropped); \textbf{Crossref by ISSN} \textbf{1}; \textbf{arXiv} nothing in window; \textbf{OpenAlex} HTTP 403 on the harvester leg. 21 unique after cross-source dedupe, none already carried. PubMed connector (EDAT 23--29 November, health and instrumentation axes; \texttt{\_conn\_1130.py}) bucketed 1 PMID to 29 November, already in the set. Cross-day set (\texttt{\_xday\_1130.py}): 6 records already assigned to an earlier day $\rightarrow$ \textbf{15 screened}. Abstracts: efetch filled 4 of 4; 3 records carry no abstract.
+OpenAlex, alphaXiv, bioRxiv/medRxiv and Wiley Scholar Gateway connectors were not available on this session; \textbf{Scite} retraction check and Consensus not run.
+\textbf{2 admitted}, \textbf{13 rejected} with logged reasons (\texttt{\_rej\_1130\_29.py}). Affiliations from PubMed XML and Crossref (\texttt{\_aff\_1120b.py}) for both records.
+\textbf{Trial watch 24--30 November:} ClinicalTrials.gov \texttt{search\_trials} by LastUpdatePostDate 3 hits --- REACT (NCT07914010, UC Berkeley, carried; now recruiting, PurpleAir indoor monitors with air cleaners in Bayview Hunters Point), and two new; Amass TrialCore 25 records by last-update date. \textbf{4 new in total:} NCT07462715 Statins Against Bushfire Smoke (Menzies Institute, Phase 4, n\,=\,100, cross-over order-randomised smoke vs filtered-air exposure on atorvastatin or placebo); NCT05953233 School Inner City Air Study (classroom-randomised active vs sham HEPA cleaners, n\,=\,200, respiratory viral exposure and infection); NCT07670117 HAIQU (hospital aerosol biosensor with building-management risk software, n\,=\,850); NCT07523659 (Shenyang and Shenzhen, climate and air pollution and physical activity, observational, n\,=\,124). EP-PARTICLES and THREAT already carried. \texttt{trials.json} now 36 trials across 51 windows.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}

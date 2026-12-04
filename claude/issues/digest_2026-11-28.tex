@@ -1,0 +1,237 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{28 November 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-11-28\;\;\textcolor{Amber}{\textbar}\;\;Entry window 28 November 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;12 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{12}{RECORDS IN SCOPE\\(38 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{7}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{4}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{0}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{3}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}A free ``city PM$_{2.5}$'' feed widely reused from Kaggle turns out to put ten of 40 Luzon cities 72--356\,km from where they are labelled, duplicates 15 more, and correlates with reference monitors at a median $r$ of 0.15.}\\[1.4mm]
+\footnotesize
+\textit{Research Square} preprint (Bongalos, Monterola, Asian Institute of Management). The 2025 panel is OpenWeatherMap model output redistributed on Kaggle. Fifteen cities formed five groups with identical daily means on 344--360 of 365 days, so 40 labelled series collapse to 20 distinct ones. Uncorrected, they produced spurious long-range ``transport'' links between cities and an 8.9\,\% forecast gain in the authors' own earlier draft; after correction, long-shift surrogate tests left few edges. Against 13 reference stations the product read about half the measured level, and CAMS had lower error at 10 of them.
+\textbf{Where it is weak:} a preprint, one region, one year and a small reference set; the network-inference half of the paper is exploratory.
+\textbf{Why it matters here:} these feeds are routinely used as ``ground truth'', covariates or baselines in low-cost-sensor calibration and forecasting papers. This is a concrete integrity checklist --- coordinate audit, duplicate-series detection, reference comparison --- that should be run before any such panel enters a model.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Fine and coarse PM both precede angina.} In 16,476 Fujian angina cases (\textit{BMC Public Health}, time-stratified case-crossover, 1\,km satellite PM), an IQR of PM$_{2.5}$ (10.4\,$\mu$g\,m$^{-3}$, lag 3) raised the odds of onset by 6.44\,\% (3.22--9.76) and an IQR of PM$_{2.5\text{--}10}$ (6.9\,$\mu$g\,m$^{-3}$, lag 0--3) by 5.53\,\% (2.41--8.75), with linear exposure--response for both. The coarse fraction is a difference of two satellite-model products, so the fine-versus-coarse comparison carries both models' errors and is not independent.
+
+\item \textbf{An intergenerational PM$_{10}$ signal confined to Black families.} Three-generation South Carolina birth records (\textit{Air Qual.\ Atmos.\ Health}; 38,596 Black and 40,112 White families) link grandmothers' pregnancy PM$_{10}$ to their grandchildren's preterm birth, aOR 1.11 (1.04--1.19) overall, 1.20 (1.10--1.31) for Black and 1.01 (0.91--1.12) for White grandmothers. Annual census-tract estimates back to 1989, no stated increment, and family-level neighbourhood persistence across generations make this hypothesis-generating.
+
+\item \textbf{Two decades of traffic PM$_{2.5}$ emissions, rebuilt by a foundation model.} TabPFN reconstructs road-segment, vehicle-class NO$_x$ and PM$_{2.5}$ emissions for Hong Kong 2003--2023 (\textit{ES\&T}; class-level $R^2$ 0.65--0.79): PM$_{2.5}$ emissions fell 42.7\,\%, but NO$_x$ burden disparities by income and ethnicity narrowed to 2013 and widened again as residual emissions moved to goods vehicles and buses in suburban growth areas. These are emission burdens, not concentrations --- a prior for siting roadside sensors rather than an exposure estimate.
+
+\item \textbf{Indoor sources and reviews.} NIOSH chamber tests of vat-photopolymerization 3-D printers (\textit{Indoor Air}) find an activated-carbon cleaner removes 16.7--85.1\,\% of VOC yields, less with warmer resin; the abstract reports no particle results. A 32-study scoping review of indoor air and asthma (\textit{Open Respir.\ Arch.}) and a 7-study review of label-free Raman/FLIM imaging for tracking particles in airway tissue (\textit{Environ.\ Toxicol.}) round out the day. Three records are metadata-only, including a wearable PM$_{2.5}$-to-inhaled-dose commuting study in \textit{Environment International} flagged for full-text follow-up.
+
+\item \textbf{Exposure basis (x1).} Of nine health-side records, three rest on measured PM (chamber and laboratory instruments: 3-D printer emissions, woodsmoke models, a filtration membrane), three on modelled or satellite PM (Fujian, South Carolina, Hong Kong emissions) and three are reviews with no primary exposure. No record today uses a low-cost sensor; the closest is the metadata-only wearable commuting study on the measurement side.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+The 23 November issue closed the previous run. This issue was built on the \textbf{1 December 02:52 UTC (20:52 CST, 30 November) run}; the 30 November 05:00 UTC slot fired about 22 hours late. Before 22:00 CST the newest buildable day is 29 November, so this run owes the six dailies \textbf{24--29 November} plus the W48 weekly (22--28 November, filed under Saturday 28 November). \textbf{28 November is covered in full.} A cross-day candidate set was built first: 11 records that also surfaced in the 24--27 November harvests were assigned to their earliest day and removed here. The November monthly falls due on 30 November. The trial watch for 24--30 November is reported in the 29 November issue. OpenAlex returned HTTP 403 on the harvester leg; the OpenAlex, alphaXiv, bioRxiv/medRxiv and Wiley Scholar Gateway connectors were not available on this session, and Scite and Consensus were not run.\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 12 records across seven of ten bands: exposure assessment 3 (Luzon feed audit, particle-bound mercury, wearable commuting dose), burden \& policy 2, occupational \& indoor 2, mechanistic 2, and one each for cardiovascular, reproductive and other clinical. Respiratory, neuro/mental health and sensing are empty today.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture: three reviews, two modelling records, three metadata-only records, and one each of acute (case-crossover), cohort, measurement campaign and chamber experiment. Right --- endpoints are singletons apart from the metadata-only bar.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 5, unspeciated PM or emissions 5, PM$_{10}$ only 1, composition 1. Right --- geography: China 3 (Fujian, Hong Kong, the particle-bound mercury site), North America 2 (South Carolina, the NIOSH chamber), Southeast Asia 1 (Luzon) and Global / multi-region 6 (three reviews and three metadata-only records with no stated site).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. Preconception / in utero carries one record (grandmothers' and mothers' pregnancy exposure and grandchild preterm birth); working-age adulthood two (Fujian angina and the commuter dose study). No infant, adolescent or older-adult-specific record today.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Exposure assessment spans a modelling audit, a field campaign and a metadata-only record; burden \& policy pairs an emission model with a metadata-only filter study; mechanistic pairs a review with a metadata-only experiment; occupational \& indoor pairs a review with a chamber test.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, four estimates from two studies. Fujian angina onset per IQR: PM$_{2.5}$ (10.4\,$\mu$g\,m$^{-3}$, lag 3) OR 1.064 (1.032--1.098) and coarse PM (6.9\,$\mu$g\,m$^{-3}$, lag 0--3) OR 1.055 (1.024--1.087), converted from the reported percentage increases in odds. South Carolina grandchild preterm birth per grandmother's pregnancy PM$_{10}$ (increment not stated): aOR 1.11 (1.04--1.19) overall and 1.20 (1.10--1.31) in Black families. The two studies use different increments and endpoints; nothing here is pooled.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Cardiovascular \& metabolic\hfill 1 record}{Teal}
+
+\paperentry{16,476 angina cases, Fujian 2021-2023, time-stratified case-crossover: per IQR PM$_{2.5}$ (10.4 $\mu$g\,m$^{-3}$, lag 3) odds of angina +6.44\% (3.22-9.76); per IQR PM$_{2.5}$-10 (6.9 $\mu$g\,m$^{-3}$, lag 03) +5.53\% (2.41-8.75)}
+{Ambient particulate matter and angina pectoris onset: a case-crossover study.}
+{BMC Public Health}
+{16,476 angina cases in Fujian Province (2021-2023) analysed with a time-stratified case-crossover design against 1 km satellite-derived PM$_{2.5}$ and coarse PM. Per IQR increase in PM$_{2.5}$ (10.4 $\mu$g\,m$^{-3}$) at lag 3: total angina odds +6.44\% (95\% CI 3.22-9.76), unstable angina +5.74\% (1.53-10.13), other angina +9.39\% (1.39-18.01). Per IQR coarse PM (6.9 $\mu$g\,m$^{-3}$) at lag 0-3: +5.53\% (2.41-8.75), +5.45\% (1.15-9.93) and +9.51\% (1.85-17.74). Exposure-response was linear for both; estimates were higher in males and older people without significant effect modification. Weakness: the coarse fraction is derived as the difference of two satellite-model products and inherits both models' errors, so the fine/coarse comparison is not independent; single- and multi-pollutant results are not separated in the abstract; lag selection across many lags invites selection. Relevance: coarse-mode separation is where optical low-cost sensors are weakest - a cohort like this is where dense PM$_{10}$ measurement would test the claim.}
+{10.1186/s12889-026-30003-w}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 1 record}{Sage}
+
+\paperentry{Three-generation South Carolina birth records (1989-2020), 38,596 Black and 40,112 White families: grandmothers' pregnancy PM$_{10}$ aOR 1.11 (1.04-1.19) for grandchild preterm birth; Black grandmothers 1.20 (1.10-1.31), White 1.01 (0.91-1.12)}
+{Associations between grandmothers' and mothers' air pollution exposure and preterm birth among black and white families in South Carolina, United States.}
+{Air Qual Atmos Health}
+{Linked birth records across three generations in South Carolina (1989-2020), 38,596 Black and 40,112 White families, with annual census-tract pollution at the maternal residence during the grandmother's (G1) and mother's (G2) pregnancies; mixed-effects models for preterm birth in G3. Grandmothers' PM$_{10}$ exposure: aOR 1.11 (95\% CI 1.04-1.19); SO$_2$ 1.03 (1.02-1.05). By race, Black grandmothers' PM$_{10}$ gave aOR 1.20 (1.10-1.31) and White grandmothers' 1.01 (0.91-1.12). Mothers' SO$_2$ (1.06) and ozone (1.09) were associated with G3 preterm birth; mothers' PM$_{10}$ was not reported as associated. The exposure increment is not stated in the abstract. Weakness: annual tract-level estimates from 1989 onward are coarse, and G1 exposure is strongly confounded by secular trend and by persistent family neighbourhood and socioeconomic position across generations. Relevance: low - historical exposure reconstruction, no measurement leverage.}
+{10.1007/s11869-026-02166-3}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Mechanistic toxicology\hfill 2 records}{Violet}
+
+\paperentry{Scoping review of label-free Raman spectroscopy and FLIM in human airway research: 259 screened, 7 included; RS identifies tissue-associated particles, but PM-specific evidence is limited}
+{Applications of Label-Free Imaging for Tracking Particulate Matter and Environmental Exposures in Inflammatory Airway Disease: A Scoping Review.}
+{Environ Toxicol}
+{PRISMA-ScR scoping review of label-free Raman spectroscopy (RS) and fluorescence lifetime imaging microscopy (FLIM) in human airway research: 259 records screened in PubMed, Embase and Scopus, 7 included. One FLIM study visualised intracellular mucin granules; six RS studies differentiated epithelial from malignant cells, characterised exposure- and treatment-related biochemical changes, identified tissue-associated particles and industrial compounds, and mapped bronchial architecture. The authors propose both modalities for tracking PM through airway tissue but state that PM-specific evidence remains limited. Weakness: seven studies, mostly not about PM, so the review is a methods prospectus. Relevance: low - downstream dosimetry rather than ambient measurement.}
+{10.1002/tox.70216}
+
+\paperentry{Metadata only: woodsmoke exposure alters the secreted metabolome and proteome in in-vivo and in-vitro models framed around wildland firefighters}
+{Woodsmoke alters the secreted metabolome and proteome: Evidence from in vivo and in vitro models in reference to wildland firefighters}
+{Environment International}
+{\textsc{metadata only.} Metadata only - no abstract was retrievable. The title (Environment International) reports woodsmoke-induced changes in the secreted metabolome and proteome in in-vivo and in-vitro models, framed around wildland firefighter exposure. No finding, dose or particle metric is asserted here. Relevance: low for measurement; it sits with the 23 Nov firefighter smoke mouse model as mechanistic support for occupational smoke surveillance.}
+{10.1016/j.envint.2026.110622}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 3 records}{Clay}
+
+\paperentry{Preprint: 40-city model-derived PM$_{2.5}$ panel (OpenWeatherMap via Kaggle) for Luzon has 10 cities mislocated 72-356 km and 15 sharing identical series; vs 13 reference stations median r 0.15, reads about half the measured level; CAMS better at 10/13}
+{Data integrity auditing of model-derived PM$_{2.5}$ series and reanalysis-referenced evaluation of lagged dependence networks in Luzon, Philippines}
+{Research Square}
+{Audit of a 40-city 2025 PM$_{2.5}$ panel for Luzon distributed via Kaggle from OpenWeatherMap. The publisher's query coordinates placed ten cities 72-356 km from their stated locations, and 15 cities fell into five groups with identical daily means on 344-360 of 365 days, leaving 20 distinct series. Uncorrected, the panel generated spurious long-range links and an 8.9\% prediction gain in the authors' own earlier draft. After correction, long-shift surrogates left few network edges. Against 13 reference stations the product tracked daily variation poorly (median r 0.15) and read about half the measured level; CAMS had lower error at 10 of 13. Weakness: preprint, one region and one year; the reference set is small. Relevance: direct - a cautionary audit of the free 'city PM$_{2.5}$' feeds often used as ground truth or covariates for sensor calibration and forecasting work.}
+{10.21203/rs.3.rs-11617673/v1}
+
+\paperentry{Speciated particle-bound mercury by field sampling, Hg isotopes and ML: HgCl2 dominates (28.8\%) in marine-influenced summer, Hg-OM (29.7\%) and HgO (17.9\%) in winter; aerosol water content, T, Br-, pH and NO$_2$ drive HgCl2}
+{Identifying Driving Factors of Speciated Particulate-Bound Mercury with Mercury Isotopes and Machine Learning}
+{Environmental Science \& Technology}
+{Field observation, stable mercury isotopes and machine learning applied to speciated particle-bound mercury (PBM). HgCl2 was the largest PBM species (28.82\%), especially in summer under marine air masses; Hg-OM (29.70\%) and HgO (17.89\%) peaked in winter under anthropogenic influence. Delta-199Hg, a photoreduction tracer, rose with water-soluble PBM species, solar radiation and aerosol water content and fell with insoluble species. A ternary isotope mixing model attributed 31.65-49.78\% of the PBM isotopic signal to photochemical reduction. ML ranked aerosol water content, temperature, Br-, pH and NO$_2$ as top drivers of HgCl2. Weakness: site, duration and sample count are not in the abstract; ML importance rankings on a single campaign are correlational. Relevance: low - a PM composition study; aerosol water content recurs as a driver, the same quantity that biases optical sensors.}
+{10.1021/acs.est.6c10734}
+
+\paperentry{Metadata only: wearable environmental and physiological monitoring during urban commuting used to move from PM$_{2.5}$ exposure to inhaled dose}
+{From PM$_{2.5}$ exposure to inhaled dose estimation: wearable environmental and physiological monitoring during urban commuting}
+{Environment International}
+{\textsc{metadata only.} Metadata only - no abstract was retrievable from PubMed, Europe PMC or Crossref. The title (Environment International) describes wearable environmental and physiological monitoring during urban commuting to estimate inhaled PM$_{2.5}$ dose rather than exposure concentration. No finding is asserted here: the sensor models, mode comparisons, cohort size and dose results are unknown until the full text is read. Relevance: potentially high - wearable PM$_{2.5}$ plus ventilation proxies is the dose-oriented use case for low-cost personal sensors; flagged for full-text follow-up.}
+{10.1016/j.envint.2026.110629}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 2 records}{Amber}
+
+\paperentry{PRISMA-ScR scoping review, 32 studies 2010-2025: indoor PM$_{2.5}$, NO$_2$, combustion products, ETS, VOCs and damp/mould most often associated with asthma control and exacerbation; incident-asthma evidence sparse and heterogeneous}
+{Indoor Air Quality and Asthma: A Scoping Review of the Evidence on Asthma Incidence and Poor Asthma Control (2010-2025).}
+{Open Respir Arch}
+{PRISMA-ScR scoping review of 32 original human studies (2010-2025) on indoor air quality and asthma, separating incident asthma, wheeze, asthma-related clinical outcomes and exacerbations. Most studies addressed established asthma and exacerbations rather than new diagnoses, and children predominated. Fine particulate matter, NO$_2$, combustion-derived pollutants, environmental tobacco smoke, VOCs and damp/mould-linked biological agents were the most frequently reported associations. The strongest actionable evidence was for avoiding tobacco smoke and remediating damp and mould; ventilation and filtration were judged context-dependent. Weakness: no formal risk-of-bias assessment and no pooling, so 'frequently reported' is a vote count; PubMed was the only structured primary database. Relevance: moderate - indoor PM$_{2.5}$ in these studies is mostly measured with monitors, the niche where low-cost indoor sensors already dominate deployment.}
+{10.1016/j.opresp.2026.100696}
+
+\paperentry{Chamber tests of vat-photopolymerization 3-D printers ("low-odor" resins): activated-carbon air cleaner cut VOC yields 16.7-85.1\%, less when resin was heated; modelled formaldehyde up to 3x the occupational limit; particle results not given in the abstract}
+{Emissions From Vat Photopolymerization 3-D Printers and Their Potential Impact on Exposure and the Indoor Built Environment}
+{Indoor Air}
+{Environmental-chamber experiments on vat photopolymerization 3-D printers monitored particle concentration, TVOC and individual VOCs across printer technology, three 'low-odor' resin colours and resin temperature, and tested an aftermarket activated-carbon air cleaner. Factors had limited influence on TVOC and VOC yields. Air-cleaner efficacy at ambient resin temperature ranged from 16.7\% (formaldehyde) to 85.1\% (2-hydroxyethyl acrylate) and fell when resin was heated 10 degC above ambient, with two VOC yields roughly doubling. Modelling suggested formaldehyde could exceed its occupational limit by up to threefold. Weakness: the abstract reports no particle numbers, so the PM side of the emissions is not characterised here; one air cleaner. Relevance: low-moderate - an indoor point source where low-cost particle counters are often the only monitor in schools and offices.}
+{10.1155/ina/5249098}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 2 records}{Coral}
+
+\paperentry{Hong Kong 2003-2023: TabPFN tabular foundation model reconstructs road-segment, vehicle-class NOx and PM$_{2.5}$ emissions (R2 0.65-0.79); PM$_{2.5}$ emissions down 42.7\%, NOx 81.8\%, but income/ethnicity disparities narrowed to 2013 and widened again after}
+{Reconstructing Two Decades of Traffic Emissions with a Tabular Foundation Model: Declining Burdens but Persistent Inequality in Hong Kong}
+{Environmental Science \& Technology}
+{Road-segment, vehicle-class-resolved NOx and PM$_{2.5}$ emissions for Hong Kong 2003-2023 reconstructed with TabPFN from multisource traffic data; vehicle-class R2 0.65-0.79, ahead of gradient boosting. Total NOx emissions fell 81.8\% and PM$_{2.5}$ emissions 42.7\%. Income- and ethnicity-related disparities in NOx burden narrowed 2003-2013 as private-car and taxi reductions concentrated in high-burden communities, then widened after 2013 as residual burden shifted to goods vehicles and buses in suburban growth areas with more disadvantaged residents. Weakness: emissions are a burden proxy, not exposure; disparity results are stated for NOx and the abstract does not give the PM$_{2.5}$ equity trajectory; validation of segment-level emissions against measured concentrations is not described. Relevance: moderate - segment-level emission maps are natural priors for siting roadside sensors and for checking whether network-observed gradients track fleet change.}
+{10.1021/acs.est.6c11322}
+
+\paperentry{Metadata only: electrospun PVDF/Ag nanoparticle nanofibrous membranes for air filtration with antibacterial activity and airflow-induced piezoelectric response}
+{Multifunctional Electrospun PVDF/Ag NPs Nanofibrous Membranes for Efficient Air Filtration, Antibacterial Activity, and Air Flow Induced Piezoelectric Response}
+{Journal of Aerosol Science}
+{\textsc{metadata only.} Metadata only - no abstract was retrievable. The title (Journal of Aerosol Science) describes multifunctional electrospun PVDF membranes loaded with silver nanoparticles for air filtration, with antibacterial activity and an airflow-induced piezoelectric effect. No filtration efficiency, pressure drop or test aerosol is asserted here. Relevance: low - mitigation hardware; a self-powered piezoelectric filter is only of sensing interest if the signal is used to report loading.}
+{10.1016/j.jaerosci.2026.106921}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 1 record}{Slate}
+
+\paperentry{Mini-review of environmental exposures and MASLD: micro/nanoplastics, chemical pollutants, air pollutants and physical stressors reviewed in turn; no quantitative synthesis}
+{Impact of environmental exposure on metabolic dysfunction-associated steatotic liver disease: a mini-review.}
+{Front Public Health}
+{Narrative mini-review grouping environmental exposures linked to metabolic dysfunction-associated steatotic liver disease into micro- and nanoplastics, chemical pollutants, air pollutants and physical stressors, and reviewing epidemiological and experimental studies for each. The abstract gives no effect sizes, no search strategy and no PM-specific conclusion. Weakness: unsystematic selection; air pollution is one of four broad categories, so the PM content is likely brief. Relevance: low - a pointer to an extra-pulmonary endpoint where PM exposure assessment is usually satellite- or model-based.}
+{10.3389/fpubh.2026.2022627}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{28 November 2026}, single day (Saturday). Harvester legs: \textbf{PubMed} health \textbf{10}, sensing \textbf{0}; \textbf{Europe PMC} \textbf{30} (1 AGRICOLA retro-index record dropped); \textbf{Crossref by ISSN} \textbf{27}; \textbf{arXiv} nothing in window; \textbf{OpenAlex} HTTP 403 on the harvester leg. 59 unique after cross-source dedupe, 1 already carried, 58 fresh. PubMed connector (EDAT 23--29 November, health and instrumentation axes; \texttt{\_conn\_1130.py}) bucketed 7 PMIDs to 28 November, 3 appended $\rightarrow$ 61. Cross-day set (\texttt{\_xday\_1130.py}): 11 records already assigned to an earlier day $\rightarrow$ \textbf{50 screened}. Abstracts: efetch filled 4 of 4; 17 Crossref deposits carry no abstract and are screened on metadata.
+OpenAlex, alphaXiv, bioRxiv/medRxiv and Wiley Scholar Gateway connectors were not available on this session; \textbf{Scite} retraction check and Consensus not run.
+\textbf{12 admitted}, \textbf{38 rejected} with logged reasons (\texttt{\_rej\_1130\_28.py}). Affiliations from PubMed XML and Crossref (\texttt{\_aff\_1120b.py}) for 9 of 12 records. Trial watch for 24--30 November is carried in the 29 November issue.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}

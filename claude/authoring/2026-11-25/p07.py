@@ -1,0 +1,24 @@
+# -*- coding: utf-8 -*-
+exec(open("authoring/2026-11-25/_src.py", encoding="utf-8").read())
+P = [
+ R(10, tier='B', basis='Lab / research instrument', sub=corpus.MECH, affil="School of Public Health, Fudan University, China; School of Public Health, Fudan University, China",
+  short='Male C57BL/6 mice, 3 months concentrated ambient PM2.5 then chronic single-housing stress: depression-like behaviour only in stressed exposed mice; MRI changes in nucleus accumbens, cortex and olfactory bulb; lower BDNF and p-CREB in olfactory bulb',
+  design='Animal exposure study', pm='Concentrated ambient PM2.5 (CAP), whole-body, 3 months (concentration not given in abstract)',
+  geo='China (Shanghai)', endpoint='Depression-like behaviour, brain MRI, systemic and olfactory-bulb inflammation, BDNF-CREB signalling',
+  n="Male C57BL/6 mice exposed to concentrated ambient PM2.5 for 3 months, then chronic stress by single housing. PM2.5 induced depression-like behaviour in stressed but not unstressed mice. MRI showed structural and functional changes in the nucleus accumbens, cerebral cortex and olfactory bulb; circulating proinflammatory cytokines and olfactory-bulb IL-1beta rose; Western blot showed reduced BDNF and CREB phosphorylation in the olfactory bulb. The authors frame PM2.5 as a facilitating factor rather than a direct cause of depression. Weakness: males only; CAP concentration and the stress-only comparison sizes are not in the abstract; BDNF-CREB evidence is correlative (no pathway manipulation). Relevance: low - CAP exposure is at least realistic in composition; the olfactory route supports nasal-deposition dosimetry for UFP-capable sensing."),
+ R(15, tier='C', basis='Lab / research instrument', sub=corpus.MECH, affil="KPR Institute of Engineering and Technology, India; SASTRA Deemed University, India",
+  short='Female Wistar rats, PM2.5 250 ug/m3 3 h/day for 1-21 days: XGBoost on ECG and Langendorff haemodynamics separates exposure-duration groups (accuracy 84.0-90.4%); LVEDP top SHAP feature',
+  design='Animal exposure study', pm='PM2.5 at 250 ug/m3, 3 h/day, for 1, 7, 14 or 21 days vs filtered air',
+  geo='India', endpoint='ECG and ex vivo haemodynamic profiles; ML classification of exposure duration',
+  n="Female Wistar rats (n=50 per group) exposed to filtered air or PM2.5 at 250 ug/m3, 3 h/day, for 1, 7, 14 or 21 days; ECG and Langendorff haemodynamics after a 24 h washout. Five classifiers with animal-level fivefold cross-validation reached 84.0-90.4% accuracy (macro AUROC up to 0.986). LVEDP had the highest mean absolute SHAP attribution (2.030 +/- 0.244) and permutation importance; eta-squared for LVEDP vs group 0.981. The authors state LVEDP attribution does not establish diastolic dysfunction or causality. Weakness: 250 ug/m3 is an episodic-peak level; groups are independent animals, so no temporal progression is observed; no external validation. Relevance: low."),
+ R(8, tier='C', basis='Lab / research instrument', sub=corpus.MECH, affil="Frumkin Institute of Physical Chemistry and Electrochemistry, RAS, Russia; same",
+  short='Metallic lead microparticles (PM2.5 fraction) in aerated water and humid air undergo spontaneous exothermic redox reactions, likely via ROS, forming oxidation, hydrolysis and sulfate products',
+  design='Laboratory measurement', pm='Pure metallic lead microparticles, PM2.5 fraction, in aerated water and humid atmosphere',
+  geo='Russia (laboratory)', endpoint='Chemical transformation and ROS formation of lead microparticles',
+  n="Laboratory study of pure metallic lead microparticles, especially the PM2.5 fraction, in aerated water and humid air. The particles trigger redox reactions that probably involve reactive oxygen species, producing oxidation and hydrolysis products and reacting with dissolved substances; with sulfide, sulfur is extensively oxidised to sulfites and complex lead sulfates. Calculated reaction enthalpies and Gibbs energies indicate the reactions with oxygen in water or humid air are exothermic and spontaneous. No exposure or health endpoint. Weakness: ROS involvement is inferred rather than measured, as the wording of the abstract indicates; pure metallic Pb is not the form found in most ambient PM. Relevance: low."),
+ R(7, tier='C', basis='Review / no primary exposure', sub=corpus.MECH, affil="Anhui University of Science and Technology, China; Hebei Medical University, China",
+  short='Editorial introducing a Toxics special issue on gaps in PM health-effect and mechanism research (metadata only)',
+  design='Metadata only', pm='Not applicable (editorial)',
+  geo='Global / multi-region', endpoint='Not applicable',
+  n="Metadata only: an editorial in Toxics whose deposited abstract is a single opening sentence; no content beyond the title is available at issue time. Carried for completeness of the special-issue record. No finding is asserted."),
+]

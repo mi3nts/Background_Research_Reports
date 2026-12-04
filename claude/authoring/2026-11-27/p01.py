@@ -1,0 +1,22 @@
+# -*- coding: utf-8 -*-
+exec(open("authoring/2026-11-27/_src.py", encoding="utf-8").read())
+P = [
+ R(76, tier='A', basis='Personal / wearable', sub=corpus.OCC,
+  affil="Colorado State University, USA; Colorado State University, USA",
+  short='Justa stepped-wedge RCT, 230 Honduran female cooks, 6 repeated 24-h personal and kitchen PM2.5/BC measures: ITT stove assignment did not change CRP (-7.32%, -18.54 to 5.44) or IL-8 (4.50%, -2.27 to 11.74); exposure-response positive for IL-8, TNF-a, IL-1b',
+  design='Randomised controlled trial', pm='24-h personal and kitchen PM2.5 and black carbon, six repeated measures every ~6 months; long-term averages estimated',
+  geo='Honduras (rural)', endpoint='Systemic inflammation (dried-blood-spot CRP, IL-1b, IL-6, IL-8, TNF-a)',
+  n="230 female cooks in rural Honduras followed three years in a stepped-wedge trial of the Justa engineered wood-burning stove, which reduced household air pollution to near health-relevant targets. Six rounds of 24-h personal and kitchen PM2.5 and black carbon were paired with dried-blood-spot inflammatory markers. Intention-to-treat: assigned Justa use versus traditional stove gave CRP -7.32% (95% CI -18.54 to 5.44; n=1,103) and IL-8 4.50% (-2.27 to 11.74; n=1,224); per-protocol results were also null. Exposure-response models linked higher measured HAP to higher IL-8, TNF-a and IL-1b, not CRP or IL-6. Weakness: dried-blood-spot cytokines are noisy, secondary markers carry multiplicity, and the exposure-response arm is observational within a trial. Relevance: one of few cookstove trials with repeated personal PM2.5 - the null ITT with positive exposure-response is the measurement argument for personal monitoring."),
+ R(83, tier='A', basis='Model (CTM / LUR / ML)', sub=corpus.OTHR,
+  affil="University of Chicago, USA; University of Chicago, USA",
+  short='SRTR 2005-2025, 1,007,801 US transplant candidates: waitlist PM2.5 per 5 ug/m3 HR 1.14 (1.11-1.18) heart and 1.09 (1.04-1.14) lung for death/deterioration; liver and kidney inconsistent',
+  design='Retrospective cohort', pm='ZIP-code-level PM2.5, NO2 and O3 estimates before listing and during waitlist follow-up',
+  geo='USA (national)', endpoint='Death or deterioration on the transplant waiting list (competing risks)',
+  n="Scientific Registry of Transplant Recipients data on 1,007,801 heart, kidney, liver and lung candidates (2005-2025), linked to ZIP-code pollutant estimates before listing and during the waitlist. Cause-specific Cox models treated transplant and clinical improvement as competing events and adjusted for demographics, social vulnerability, centre and organ severity. Each 5 ug/m3 higher waitlist PM2.5 gave HR 1.14 (95% CI 1.11-1.18) for heart and 1.09 (1.04-1.14) for lung candidates; NO2 per 10 ppb was stronger (heart 1.28, 1.23-1.34; lung 1.15, 1.09-1.21). Liver and kidney associations were inconsistent. Weakness: ZIP-level exposure, and waitlist-period exposure changes with relocation toward transplant centres, which is itself linked to severity. Relevance: a high-risk population where finer residential exposure could change allocation-relevant estimates."),
+ R(87, tier='B', basis='Reference / regulatory monitor', sub=corpus.CVM,
+  affil="Harvard T.H. Chan School of Public Health, USA; Harvard T.H. Chan School of Public Health, USA",
+  short='Normative Aging Study, 1,749 older men, 10,111 visits 1980-2017: IQR 28-day particle radioactivity (gross beta) raises sitting/supine/standing MAP by 1.66/1.78/1.57 mmHg',
+  design='Prospective cohort', pm='Particle radioactivity as ambient particle gross beta activity (Bq/m3), 1-28-day moving averages',
+  geo='USA (Boston area)', endpoint='Mean arterial pressure in sitting, supine and standing positions',
+  n="1,749 men of the Normative Aging Study with 10,111 visits (1980-2017); mixed models with random intercepts for particle radioactivity measured as particle gross beta activity. An IQR increase in 28-day moving-average PR was associated with mean arterial pressure higher by 1.66 (95% CI 1.13-2.18) mmHg sitting, 1.78 (1.22-2.35) supine and 1.57 (1.00-2.14) standing, with associations across all windows from 1 to 28 days and modification by diabetes at 1-3 days. Weakness: gross beta activity is a regional monitor metric that co-varies with PM2.5 mass and radon-progeny meteorology; the abstract does not report co-pollutant adjustment. Relevance: a particle property beyond mass, measured by regional networks only - a reminder that mass-only low-cost sensors miss components."),
+]

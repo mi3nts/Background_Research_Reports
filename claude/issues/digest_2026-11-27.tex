@@ -1,0 +1,307 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{27 November 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-11-27\;\;\textcolor{Amber}{\textbar}\;\;Entry window 27 November 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;23 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{23}{RECORDS IN SCOPE\\(65 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{7}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{12}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{5}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}A cookstove trial that measured personal PM$_{2.5}$ six times over three years found no effect of stove assignment on inflammation --- but higher measured exposure still tracked higher IL-8, TNF-$\alpha$ and IL-1$\beta$.}\\[1.4mm]
+\footnotesize
+\textit{GeoHealth} (Sewor, Young, Benka-Coker, Walker and colleagues). 230 female cooks in rural Honduras were randomised in a stepped-wedge design to the Justa engineered wood-burning stove, which brought household air pollution near health-relevant targets. Six rounds of 24-h personal and kitchen PM$_{2.5}$ and black carbon were paired with dried-blood-spot markers. Intention-to-treat: CRP $-7.32\,\%$ (95\,\% CI $-18.54$ to 5.44; $n$\,=\,1,103 observations) and IL-8 $+4.50\,\%$ ($-2.27$ to 11.74; $n$\,=\,1,224); per-protocol analyses were also null. Exposure--response models on the measured concentrations were positive for IL-8, TNF-$\alpha$ and IL-1$\beta$, not for CRP or IL-6.
+\textbf{Where it is weak:} dried-blood-spot cytokines are noisy, the secondary markers carry multiplicity, and the positive exposure--response arm is observational inside a trial --- confounded by whatever makes some cooks more exposed than others.
+\textbf{Why it matters here:} the null intention-to-treat contrast with a positive measured exposure--response is the same pattern as the household-PM$_{2.5}$ blood-pressure trials summarised in today's preprint review: assignment dilutes, measurement resolves. It is the strongest argument this week for repeated personal monitoring in intervention trials.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{One million transplant candidates.} SRTR data on 1,007,801 US heart, kidney, liver and lung candidates (2005--2025; \textit{Am.\ J.\ Transplant.}) link waitlist-period ZIP-level PM$_{2.5}$ per 5\,$\mu$g\,m$^{-3}$ to death or deterioration in heart (HR 1.14, 1.11--1.18) and lung candidates (1.09, 1.04--1.14), with competing-risk Cox models; liver and kidney are inconsistent, and NO$_2$ per 10\,ppb is stronger. The increment is per 5\,$\mu$g\,m$^{-3}$, so x2 files both as ``increment not recorded''. ZIP-level exposure in a population that relocates toward transplant centres is the obvious weakness.
+
+\item \textbf{Monitor-desert linkage loss, stated outright.} SEER-Medicare (\textit{J.\ Gastrointest.\ Surg.}) finds prolonged stay after gastrointestinal-cancer surgery at aRR 1.06 (1.02--1.11) for annual county PM$_{2.5}$ of 8--12 vs $<$8\,$\mu$g\,m$^{-3}$ and 1.14 (1.07--1.21) above 12, with 7-day exposure null --- but 27\,\% of 63,908 patients had no valid county monitor linkage, and the authors ask for finer-scale estimates.
+
+\item \textbf{Two estimates that should not be read at face value.} A Shaanxi cross-sectional analysis (\textit{Front.\ Endocrinol.}) reports prevalent self-reported diabetes at OR 2.21 (2.01--2.42) per IQR PM$_{2.5}$ and 2.27 (2.04--2.52) for a five-constituent mixture, which falls to 1.60 with a different propensity specification --- magnitudes that point to spatial confounding. A Cook County medical-examiner preprint finds five-year PM$_{2.5}$ \emph{lower} in COVID than non-COVID deaths (OR 0.63, 0.55--0.72 per 1\,$\mu$g\,m$^{-3}$); it is a classification contrast between two death groups, not a population risk, and argues the ``double-hit'' signal is spatial patterning.
+
+\item \textbf{Particle properties beyond mass.} The Normative Aging Study (1,749 men, 10,111 visits; \textit{JAHA}) links an IQR of 28-day particle gross-$\beta$ activity to mean arterial pressure higher by 1.57--1.78\,mmHg across postures; brake-wear PM$_{2.5}$ and its Fe$_2$O$_3$ constituent produce the same lysosomal phenotype in human macrophages (\textit{Ecotox.\ Environ.\ Saf.}), with mass dosing giving the oxide ten times the surface-area dose; and a copper-smelter restart in Bor, Serbia, lifted PM$_{10}$-bound Cd to about 60--70 times its shutdown reference. None of these quantities is visible to a mass-only optical sensor.
+
+\item \textbf{Exposure basis (x1).} Of the 12 health-side records with a recoverable basis, 6 rest on measured PM (personal sampling in the Justa trial, regional monitors, laboratory exposures), 5 on modelled or satellite PM, and 1 on an occupational proxy (charcoal-grill workers, no air sampling). No record today uses a low-cost sensor; on the measurement side the reanalysis note in \textit{AMT} puts CAMS AOD uncertainty at about 47\,\% against AERONET, a bound on any satellite--surface PM$_{2.5}$ product that uses it as a predictor.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+The 26 November issue precedes this one in the same backfill. This issue was built on the \textbf{1 December 02:52 UTC (20:52 CST 30 November) run}; the 30 November 05:00 UTC slot fired about 22 hours late. Before 22:00 CST the newest buildable day is 29 November, so this run owes \textbf{24--29 November} as six dailies plus the W48 weekly (22--28 November); \textbf{27 November, the Friday after Thanksgiving, is covered in full}. Twenty-seven candidates that also surfaced in the 24--26 November windows were assigned to their earliest day before screening. The November monthly falls due with 30 November. OpenAlex returned HTTP 403 on the harvester leg; the OpenAlex, alphaXiv, bioRxiv/medRxiv and Wiley Scholar Gateway connectors were not available on this session, and Scite and Consensus were not run.\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 23 records across seven of ten bands: exposure assessment 6, burden \& policy 6, occupational \& indoor 3, cardiovascular \& metabolic 3, other clinical 3, and one each for mechanistic toxicology and sensing. Respiratory, reproductive and neuro/mental health are empty today.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture: five metadata-only records, three cohorts (transplant waitlist, SEER-Medicare, Normative Aging Study), three cross-sectional analyses, three reviews, two experimental studies, two measurement campaigns, two modelling studies, one laboratory study, one ecological analysis and one trial (Justa). Right --- endpoints are singletons apart from the metadata-only bar.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 13, unspeciated PM or emissions 6, PM$_{10}$ only 2, and one each for optical properties and composition. Right --- geography: Global / multi-region 10 (five global or review records, two laboratory records with no stated site, and three sites the classifier does not yet map: Honduras, Malta and mainland Southeast Asia), North America 5, South Asia 3, Europe 2, and one each for China, East Asia ex-China and Southeast Asia.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. Working-age adulthood carries two records (Honduran female cooks in the Justa trial and Chiang Mai grill-shop workers); older adults two (Normative Aging Study men and the SEER-Medicare surgical cohort). No preconception, infant or adolescent record today.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Burden \& policy spreads across reviews, a modelling study, an ecological analysis, a measurement campaign and a metadata-only record; exposure assessment pairs a laboratory study, a measurement campaign and a modelling study with three metadata-only records; other clinical endpoints are two cohorts and one cross-sectional comparison; occupational \& indoor holds the only trial.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, seven estimates. Prevalent diabetes in the Shaanxi cross-sectional analysis (aOR 2.21 per IQR PM$_{2.5}$; 2.27 for the five-constituent mixture) sits far from the rest and is specification-sensitive. Transplant waitlist death or deterioration per 5\,$\mu$g\,m$^{-3}$ (heart HR 1.14, lung 1.09); prolonged stay after gastrointestinal-cancer surgery by annual county PM$_{2.5}$ category (aRR 1.06 and 1.14 vs $<$8\,$\mu$g\,m$^{-3}$); and the Cook County odds that a medical-examiner death is COVID rather than non-COVID (OR 0.63 per 1\,$\mu$g\,m$^{-3}$), a classification contrast, not a risk. Increments differ; nothing here is poolable.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest_2.png}
+\figcap{Difference scale, five estimates in two units on one axis. Justa stove assignment vs traditional stove, intention-to-treat: CRP $-7.32\,\%$ ($-18.54$ to 5.44) and IL-8 $+4.50\,\%$ ($-2.27$ to 11.74), both null. Mean arterial pressure per IQR of 28-day particle gross-$\beta$ activity, Normative Aging Study: 1.66 (sitting), 1.78 (supine) and 1.57\,mmHg (standing). The \% and mmHg estimates share a linear axis only for display.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Cardiovascular \& metabolic\hfill 3 records}{Teal}
+
+\paperentry{Normative Aging Study, 1,749 older men, 10,111 visits 1980-2017: IQR 28-day particle radioactivity (gross beta) raises sitting/supine/standing MAP by 1.66/1.78/1.57 mmHg}
+{Associations Between Particle Radioactivity and Mean Arterial Pressure Among a Cohort of Older Men.}
+{J Am Heart Assoc}
+{1,749 men of the Normative Aging Study with 10,111 visits (1980-2017); mixed models with random intercepts for particle radioactivity measured as particle gross beta activity. An IQR increase in 28-day moving-average PR was associated with mean arterial pressure higher by 1.66 (95\% CI 1.13-2.18) mmHg sitting, 1.78 (1.22-2.35) supine and 1.57 (1.00-2.14) standing, with associations across all windows from 1 to 28 days and modification by diabetes at 1-3 days. Weakness: gross beta activity is a regional monitor metric that co-varies with PM$_{2.5}$ mass and radon-progeny meteorology; the abstract does not report co-pollutant adjustment. Relevance: a particle property beyond mass, measured by regional networks only - a reminder that mass-only low-cost sensors miss components.}
+{10.1161/jaha.124.034353}
+
+\paperentry{Shaanxi RECS baseline, 10,854 adults, 872 self-reported diabetes: PM$_{2.5}$ OR 2.21 (2.01-2.42) per IQR, sulfate 2.82 (2.57-3.10); five-constituent mixture 2.27 (2.04-2.52), falling to 1.60 with three GPS components}
+{Long-term exposure to PM(2.5) chemical constituents and prevalent diabetes in Northwest China: a cross-sectional analysis of a Shaanxi cohort.}
+{Front Endocrinol (Lausanne)}
+{Baseline of the Shaanxi RECS cohort, 10,854 adults (2018-2019), 872 (8.03\%) with self-reported diabetes. Five-year PM$_{2.5}$ and constituents assigned from TAP; generalized-propensity-score-adjusted logistic regression, splines and quantile g-computation. Per IQR: PM$_{2.5}$ OR 2.21 (95\% CI 2.01-2.42) and sulfate 2.82 (2.57-3.10), the largest single estimate. A one-quartile rise in all five constituents gave OR 2.27 (2.04-2.52); BC carried 63.9\% of positive weights. With three GPS components the mixture OR fell to 1.60 (1.49-1.71). Weakness: ORs above 2 per IQR are implausibly large for a chronic exposure and move with model specification, pointing to spatial confounding by region; prevalent, self-reported diabetes cannot order exposure and disease. Relevance: limited - a constituent result on gridded fields that no sensor network would test.}
+{10.3389/fendo.2026.2007890}
+
+\paperentry{Research Square systematic review, 14 reports: all clinical-outcome studies of solid-fuel HAP and CVD use proxy exposure; CV mortality HR 1.11-1.24; PURE composite HR 1.08 (0.99-1.17); measured-exposure trials show no clear BP benefit}
+{Household Air Pollution from Solid Fuel Use and Cardiovascular Disease in Adults: A Systematic Review of Clinical and Measured-Exposure Evidence}
+{Research Square}
+{Preprint. PRISMA review of English-language studies 2015-2025 grading household air pollution exposure as measured, measured surrogate or proxy. Fourteen reports from fewer independent cohorts: eight clinical-outcome and six measured-exposure or intermediate-outcome reports. Every clinical report used proxy exposure. Cohorts from China, Iran and 11 countries gave cardiovascular mortality HRs 1.11-1.24; composite CVD events were smaller (PURE HR 1.08, 95\% CI 0.99-1.17); only PURE reported MI and heart failure separately, both non-significant. Measured personal exposure was linked to small blood-pressure and carotid-thickness differences, and trials that lowered household PM$_{2.5}$ showed no clear blood-pressure benefit. Weakness: single-author preprint, English-only, no pooling. Relevance: the exposure-tier framing documents that the clinical evidence rests entirely on fuel-type proxies.}
+{10.21203/rs.3.rs-11868546/v1}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Mechanistic toxicology\hfill 1 record}{Violet}
+
+\paperentry{THP-1 macrophages, low-metallic brake-wear PM$_{2.5}$ vs Fe2O$_3$ at 5 and 50 ug/mL: both raise LAMP1 and p62 at 50 ug/mL with no LC3B-II change; mass dosing gives the oxide \textasciitilde{}10x the surface-area dose}
+{A shared lysosomal and autophagy-related phenotype in human macrophages exposed to low-metallic brake wear PM(2.5) or to the dominant iron oxide constituent.}
+{Ecotoxicol Environ Saf}
+{Differentiated human THP-1 macrophages exposed 24 h in serum-free medium to low-metallic brake-wear PM$_{2.5}$ or Fe2O$_3$ at 5 and 50 ug/mL, doses keeping viability above 80\%. Both materials weakened dye-quenched albumin cleavage and enlarged LysoTracker-positive compartments in representative fields. Across three independent experiments LAMP1 and p62 rose at 50 ug/mL for both, LAMP1 also at 5 ug/mL for the oxide; LC3B-II did not change significantly, and without a flux clamp no mechanism is assigned. Exploratory omics without error control pointed to autophagy and lysosomal storage networks. Weakness: mass-matching gave the oxide about ten times the surface-area dose, so composition and dose metric are confounded, as the authors state. Relevance: non-exhaust PM toxicity is a component question that mass-only optical sensors cannot address.}
+{10.1016/j.ecoenv.2026.121105}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 6 records}{Clay}
+
+\paperentry{Flow-reactor and quantum-chemistry study: OH oxidation of o-, m-, p-cresol forms condensable vapours with up to 10 O atoms in under a second via geminal-diol intermediates; added to models, these autoxidation routes contribute significantly to SOA}
+{Secondary organic aerosol formation from sequential oxidation of toluene and cresols.}
+{Nature communications}
+{Flow-reactor oxidation of the three cresol isomers under atmospheric conditions showed sub-second formation of condensable vapours carrying up to 10 oxygen atoms. Quantum-chemical calculations attribute the speed to OH addition at the hydroxyl-bearing carbon, producing geminal diol intermediates; the same route operates for 3-methylcatechol, the key cresol product. Incorporating these autoxidation mechanisms in model simulations gave a significant contribution to secondary organic aerosol composition, offering an explanation for the strong multigenerational aerosol yields from toluene and cresol. Weakness: the abstract gives no yields or modelled SOA mass, so the size of the contribution to ambient PM$_{2.5}$ is not quantified, and flow-reactor OH exposures exceed ambient levels. Relevance: indirect - fast urban SOA formation shifts composition and hygroscopicity, which sets optical-sensor humidity bias.}
+{10.1038/s41467-026-78858-2}
+
+\paperentry{Bor, Serbia, three sites: after copper-smelter restart PM$_{10}$-bound Pb and As rose \textasciitilde{}16-20x and 4.5-4.8x the shutdown reference at Jugopetrol, Cd \textasciitilde{}60-70x; Cd still elevated at all sites in 2025/26}
+{PM(10)-Bound Pb, As, and Cd across copper smelter suspension and restart in Bor, Serbia.}
+{Environ Monit Assess}
+{A temporary suspension of copper smelting in Bor (August 2022-March 2023) was compared with three post-restart August-March periods (2023/24 to 2025/26) at three monitoring sites, using source-oriented wind sectors on dry days with wind at or above 1.0 m/s. At Jugopetrol, mean Pb and As in the first two post-restart periods were about 16-20 and 4.5-4.8 times reference levels, and Cd about 60-70 times. Changes were smaller at Krivelj and Ostrelj. By 2025/26 Pb and As had declined, As falling below reference at two sites, while Cd remained significantly elevated everywhere. Downwind enrichment was most consistent at Ostrelj. Weakness: three sites, ratio-of-means comparisons, and counterintuitive lower downwind concentrations at Jugopetrol suggest local sources or siting effects. Relevance: a point-source shutdown experiment where denser monitoring would resolve the plume.}
+{10.1007/s10661-026-16209-w}
+
+\paperentry{AMT: CAMS EAC4 AOD carries \textasciitilde{}47\% global mean relative uncertainty against AERONET (2003-2024, 60S-60N); propagated clear-sky DNI uncertainty often >18\%, up to 25-35\% in aerosol source regions}
+{Propagation of CAMS aerosol uncertainty to clear-sky solar irradiance estimates}
+{Atmospheric Measurement Techniques}
+{AOD uncertainty in the ECMWF CAMS EAC4 reanalysis was derived from collocated AERONET observations for 2003-2024 over 60S-60N, giving a global mean relative AOD uncertainty of about 47\%. Radiative kernels propagated this into clear-sky irradiance: relative GHI uncertainty mostly below 5-6\%, DNI uncertainty frequently above 18\% over major aerosol source regions and 25-35\% seasonally under high loading. The largest uncertainties sat over regions of persistent anthropogenic pollution, biomass burning and desert dust. Weakness: AERONET sites are sparse exactly in the source regions where uncertainty is largest, so the uncertainty field is itself extrapolated. Relevance: a 47\% relative AOD error in the reanalysis that many satellite-surface PM$_{2.5}$ fusion products use as a predictor bounds what those products can deliver where ground sensors are absent.}
+{10.5194/amt-19-7835-2026}
+
+\paperentry{Metadata only: ENSO-modulated fire activity and transboundary PM$_{2.5}$ in mainland Southeast Asia (Atmospheric Environment)}
+{ENSO-Modulated Fire Activity and Transboundary PM$_{2.5}$ Pollution in Mainland Southeast Asia}
+{Atmospheric Environment}
+{\textsc{metadata only.} Metadata only: no abstract was retrievable from Crossref, Europe PMC or PubMed at harvest, so no finding, effect size or sample is asserted. Title indicates an analysis of how El Nino-Southern Oscillation phases modulate biomass-burning activity and transboundary PM$_{2.5}$ across mainland Southeast Asia; authors Khine, Yabueng, Chantara. Weakness: content, data sources and methods unverifiable until the abstract is deposited. Relevance: seasonal-forecast lead time for smoke episodes in a region where low-cost networks already operate.}
+{10.1016/j.atmosenv.2026.122532}
+
+\paperentry{Metadata only: nanoparticle emissions from laboratory tyre-road wear - temperature dependence, road-surface comparison, emission factors (Journal of Aerosol Science)}
+{Nanoparticle emissions during laboratory tyre–road wear: Temperature dependence, road surface comparison, and emission factors}
+{Journal of Aerosol Science}
+{\textsc{metadata only.} Metadata only: no abstract was retrievable from Crossref, Europe PMC or PubMed at harvest, so no finding, effect size or sample is asserted. Title indicates laboratory tyre-road wear measurements of nanoparticle emissions examining temperature dependence, comparing road surfaces and deriving emission factors. Weakness: test rig, instrumentation, size range and the emission-factor values are unverifiable from metadata. Relevance: non-exhaust ultrafine emissions are invisible to mass-based optical sensors, so laboratory emission factors are the main route into inventories.}
+{10.1016/j.jaerosci.2026.106913}
+
+\paperentry{Metadata only: PM$_{2.5}$ source fingerprinting in Faridabad by multi-technique mineralogical profiling (Science of the Total Environment)}
+{Source-fingerprinting of PM$_{2.5}$ in Faridabad through multi-technique mineralogical profiling}
+{Science of The Total Environment}
+{\textsc{metadata only.} Metadata only: no abstract was retrievable from Crossref, Europe PMC or PubMed at harvest, so no finding, effect size or sample is asserted. Title indicates multi-technique mineralogical profiling of PM$_{2.5}$ to fingerprint sources in Faridabad, an industrial city of the Delhi region; authors Yadav, Gupta, Saini, Sharma and others. Weakness: techniques, sampling period and source shares unverifiable. Relevance: source fingerprints in the Delhi region complement the low-cost network results reported this month.}
+{10.1016/j.scitotenv.2026.182398}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 1 record}{Amber}
+
+\paperentry{Metadata only: desert-dust contribution to PM$_{10}$ via a pragmatic XRF-to-ICP-MS conversion (Journal of Aerosol Science)}
+{Monitoring the desert dust contributions to PM$_{10}$ through a pragmatic XRF – to – ICP-MS conversion}
+{Journal of Aerosol Science}
+{\textsc{metadata only.} Metadata only: no abstract was retrievable from Crossref, Europe PMC or PubMed at harvest, so no finding, effect size or sample is asserted. Title indicates a conversion between XRF and ICP-MS elemental measurements to monitor the desert-dust contribution to PM$_{10}$; authors Villena-Armas, Lopez-Darias, Rodriguez. Weakness: conversion accuracy, sites and period are unknown without the abstract. Relevance: dust apportionment matters for optical sensors, which undercount coarse mineral dust.}
+{10.1016/j.jaerosci.2026.106922}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 3 records}{Amber}
+
+\paperentry{Justa stepped-wedge RCT, 230 Honduran female cooks, 6 repeated 24-h personal and kitchen PM$_{2.5}$/BC measures: ITT stove assignment did not change CRP (-7.32\%, -18.54 to 5.44) or IL-8 (4.50\%, -2.27 to 11.74); exposure-response positive for IL-8, TNF-a, IL-1b}
+{Impact of the Wood-Burning Justa Stove Intervention on Inflammation in a Stepped-Wedge Randomised Trial in Rural Honduras}
+{GeoHealth}
+{230 female cooks in rural Honduras followed three years in a stepped-wedge trial of the Justa engineered wood-burning stove, which reduced household air pollution to near health-relevant targets. Six rounds of 24-h personal and kitchen PM$_{2.5}$ and black carbon were paired with dried-blood-spot inflammatory markers. Intention-to-treat: assigned Justa use versus traditional stove gave CRP -7.32\% (95\% CI -18.54 to 5.44; n=1,103) and IL-8 4.50\% (-2.27 to 11.74; n=1,224); per-protocol results were also null. Exposure-response models linked higher measured HAP to higher IL-8, TNF-a and IL-1b, not CRP or IL-6. Weakness: dried-blood-spot cytokines are noisy, secondary markers carry multiplicity, and the exposure-response arm is observational within a trial. Relevance: one of few cookstove trials with repeated personal PM$_{2.5}$ - the null ITT with positive exposure-response is the measurement argument for personal monitoring.}
+{10.1029/2026gh001871}
+
+\paperentry{Electrospun Ti-alkoxide-PVP nanofibre membranes with crystal violet: \textasciitilde{}95\% PM$_{2.5}$ filtration at 0.5 mg/cm2 basis weight, up to 99\% at slightly higher loading, low pressure drop, hydrophobic (>100 deg contact angle), light-activated antimicrobial}
+{Multifunctional titanium-organic hybrid nanofibers for high-efficiency PM<sub>2.5</sub> filtration and photodynamic air disinfection.}
+{RSC advances}
+{Electrospun polyvinylpyrrolidone membranes modified with titanium alkoxide and loaded with the photosensitiser crystal violet. Titanium modification turned the membrane from hydrophilic (contact angle about 36 deg) to hydrophobic (above 100 deg), preserving structure under humid and wet conditions; crystal violet gave light-driven ROS antimicrobial activity. Optimised membranes reached about 95\% PM$_{2.5}$ filtration efficiency at an ultralow basis weight of 0.5 mg/cm2 and up to 99\% with slightly more loading, at low airflow resistance, and held performance over extended operation. Weakness: test aerosol, face velocity and the duration of 'extended operation' are not given in the abstract, and crystal violet leaching and photosensitiser by-products under indoor light are not addressed. Relevance: low - filter media development; any field claim would need indoor sensor verification.}
+{10.1039/d6ra07764a}
+
+\paperentry{Chiang Mai charcoal-grill shop workers vs non-cooking controls: higher fasting glucose (103 vs 98 mg/dL) and plasma MDA (1.65 vs 0.93 umol/L), lower hsCRP; exposure is occupation only, no PM measured}
+{Emerging Oxidative, Metabolic, and Inflammatory States Associated with Working in Charcoal-Grill Shops: An Exploratory Study.}
+{Life (Basel, Switzerland)}
+{Exploratory cross-sectional comparison of charcoal-grill shop workers with controls in occupations unrelated to cooking in Chiang Mai. Workers had higher fasting blood glucose (median 103.00 mg/dL, IQR 99.00-111.75, vs 98.00, 95.25-100.00; nominal p=0.001) and higher plasma malondialdehyde (1.65, IQR 1.27-2.32, vs 0.93, 0.808-1.410 umol/L; p=0.002). In regression, grill-shop work was associated with higher glucose, triglycerides and MDA and, unexpectedly, lower hsCRP. Weakness: no PM or combustion-product measurement, sample size not stated in the abstract, nominal p-values across many markers, and diet and shift-work differences between groups are uncontrolled. Relevance: an occupational setting with intense, episodic charcoal smoke where wearable PM sensors would supply the missing exposure metric.}
+{10.3390/life16111768}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 6 records}{Coral}
+
+\paperentry{Nature Plants, global 2000-2020: ground and satellite PM$_{2.5}$ offsets spring greening (NDVI, LAI, SIF); experiments and meta-analyses across up to 104 species attribute it to lower PAR and stomatal blockage and damage}
+{PM(2.5) air pollution weakens global spring greening.}
+{Nat Plants}
+{Global ground and satellite PM$_{2.5}$ observations from 2000 to 2020 related to satellite greenness indicators (NDVI, leaf area index, solar-induced fluorescence) show that PM$_{2.5}$ considerably offsets the climate-driven spring greening trend. Experiments and meta-analyses including up to 104 plant species attribute the decline mainly to reduced photosynthetically active radiation and to blockage of and damage to leaf stomata; increased diffuse radiation and nitrogen deposition occasionally enhance greenness. Ecosystem models lacking aerosol forcing partly reproduce the observed PM$_{2.5}$-productivity relationship, likely through covarying climate. Weakness: no effect sizes in the abstract, and PM$_{2.5}$ covaries with irrigation, land use and aerosol-cloud effects that a statistical attribution may not separate. Relevance: low for health; a non-health burden of PM that strengthens the mitigation case.}
+{10.1038/s41477-026-02464-9}
+
+\paperentry{Coal-MSW co-fired tangential boiler, India: Box-Behnken RSM models SPM (R2 96.23\%); optimal settings cut predicted SPM to 50.78 mg/Nm3 (10.5\% below the experimental mean), SOx 4.2\%, NOx 6.8\%}
+{Real time experimental modeling and multi response optimization of emissions for coal and municipal solid waste co-fired boiler in India.}
+{Waste Manag}
+{Box-Behnken design on a tangentially fired boiler co-firing coal and municipal solid waste, varying primary air/fuel ratio, secondary air damper pressure, oxygen at the air-preheater inlet and burner tilt. Quadratic response-surface models fitted SOx, NOx and suspended particulate matter with R2 96.06\%, 94.49\% and 96.23\%. SPM depended mainly on burner tilt and damper pressure. Desirability optimisation (air/fuel 4.04, damper 120 mmWC, O2 2.85\%, tilt -10 deg; desirability 0.892) predicted SPM of 50.78 mg/Nm3, 10.5\% below average experimental values, with SOx and NOx down 4.2\% and 6.8\%. Weakness: the optimum is predicted, not confirmed by validation runs in the abstract, and SPM is a total-mass stack metric with no size fraction. Relevance: low - source-side mitigation, no ambient measurement.}
+{10.1016/j.wasman.2026.116006}
+
+\paperentry{ES\&T perspective: mapping the PM$_{2.5}$ ISA respiratory chapter onto ontologies finds adequate coverage of exposures, MIEs, phenotypes and biomarkers but no way to attach effect estimates, CIs, design and provenance; proposes a probabilistic knowledge graph}
+{Enabling Machine-Based Relationship Discovery between Exposures, Biomarkers, and Clinical Outcomes}
+{Environmental Science \& Technology}
+{A toxicology, exposure-science, epidemiology and informatics group mapped each element of the exposure-to-outcome conceptual model in the respiratory chapter of the US EPA PM$_{2.5}$ Integrated Science Assessment onto existing semantic resources. Coverage of exposures, molecular initiating events, phenotypes, diseases and biomarkers was sufficient; what is missing is the ability to attach effect estimates, uncertainty intervals, study design, at-risk population and provenance to the relationships. They propose an ontology-grounded probabilistic knowledge graph populated by supervised machine-assisted extraction and community curation, with pilots validated against the PM$_{2.5}$ ISA within one assessment cycle. Weakness: a proposal - no pilot has run, and extraction accuracy for effect estimates is unmeasured. Relevance: the same structured fields this digest records (metric, increment, CI, exposure basis) are what the authors say the ISA lacks.}
+{10.1021/acs.est.6c04598}
+
+\paperentry{Narrative review of long- and short-term PM$_{2.5}$ and all-cause, cardiovascular, respiratory and lung-cancer mortality: dose-response shape, oxidative-stress/inflammation/endothelial pathways, subgroup susceptibility; no pooled estimate}
+{Association between fine particulate matter (PM(2.5)) exposure and all-cause as well as cause-specific mortality: a narrative review.}
+{Front Public Health}
+{Narrative review of epidemiological evidence linking long- and short-term PM$_{2.5}$ exposure to all-cause, cardiovascular, respiratory and lung-cancer mortality. It focuses on dose-response curve shape, putative pathways (oxidative stress, inflammation, endothelial dysfunction) and susceptibility by age, sex and comorbidity, and on generalising across settings with different pollution levels. No search strategy, study count or pooled estimate is given in the abstract. Weakness: a narrative review from a hospital surgery and nursing team, with no systematic search or risk-of-bias assessment, adds no quantitative evidence to existing meta-analyses and burden estimates. Relevance: low - restates the low-concentration dose-response question that dense networks with lower exposure error are positioned to address.}
+{10.3389/fpubh.2026.1911526}
+
+\paperentry{Research Square, 149 countries 1995-2019: inverted-U income-pollution curve holds for PM$_{2.5}$ exposure as for CO$_2$, CH4, N2O; among G-77 countries the PM$_{2.5}$ turning point is \textasciitilde{}USD 1,770-2,700 per capita, the CO$_2$ one \textasciitilde{}USD 72,300}
+{Is the Environmental Kuznets Curve Universal? Evidence from Pollution and Resource-Based Environmental Indicators in 149 Countries, 1995–2019}
+{Research Square}
+{Preprint. Panel of 149 countries over 1995-2019 (3,725 country-years) testing the Environmental Kuznets Curve across CO$_2$, CH4, N2O, PM$_{2.5}$ exposure, natural resource depletion and forest damage, with fixed effects, the Lind-Mehlum U-test and System GMM and pooled-mean-group checks. An inverted U held for all four pollution indicators globally but not for resource depletion. Among G-77 developing countries the PM$_{2.5}$ exposure turning point was about USD 1,770-2,700 per capita, within reach of most low-income economies, whereas the CO$_2$ turning point (about USD 72,300) lay above every country in the sample. High-income OECD countries showed no significant EKC. Weakness: country PM$_{2.5}$ exposure is itself a modelled satellite product with largest error in low-income countries, and cross-country panels cannot separate income from regulation. Relevance: low - macro policy framing.}
+{10.21203/rs.3.rs-11343453/v1}
+
+\paperentry{Metadata only: equivalent black carbon in the Maltese Islands and associated health impact assessment (Environmental Pollution)}
+{Equivalent Black Carbon in the Maltese Islands and Associated Health Impact Assessment}
+{Environmental Pollution}
+{\textsc{metadata only.} Metadata only: no abstract was retrievable from Crossref, Europe PMC or PubMed at harvest, so no finding, effect size or sample is asserted. Title indicates eBC measurements across the Maltese Islands with a health impact assessment; authors Adami, Harrison, Aquilina. Weakness: instrument, period, concentration-response function and attributable burden unverifiable. Relevance: eBC from absorption photometers is a reference-grade component metric that mass-based low-cost sensors cannot supply.}
+{10.1016/j.envpol.2026.129541}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 3 records}{Slate}
+
+\paperentry{SRTR 2005-2025, 1,007,801 US transplant candidates: waitlist PM$_{2.5}$ per 5 $\mu$g\,m$^{-3}$ HR 1.14 (1.11-1.18) heart and 1.09 (1.04-1.14) lung for death/deterioration; liver and kidney inconsistent}
+{The association of air pollution with death and deterioration on the United States transplant waiting list.}
+{Am J Transplant}
+{Scientific Registry of Transplant Recipients data on 1,007,801 heart, kidney, liver and lung candidates (2005-2025), linked to ZIP-code pollutant estimates before listing and during the waitlist. Cause-specific Cox models treated transplant and clinical improvement as competing events and adjusted for demographics, social vulnerability, centre and organ severity. Each 5 $\mu$g\,m$^{-3}$ higher waitlist PM$_{2.5}$ gave HR 1.14 (95\% CI 1.11-1.18) for heart and 1.09 (1.04-1.14) for lung candidates; NO$_2$ per 10 ppb was stronger (heart 1.28, 1.23-1.34; lung 1.15, 1.09-1.21). Liver and kidney associations were inconsistent. Weakness: ZIP-level exposure, and waitlist-period exposure changes with relocation toward transplant centres, which is itself linked to severity. Relevance: a high-risk population where finer residential exposure could change allocation-relevant estimates.}
+{10.1016/j.ajt.2026.11.019}
+
+\paperentry{SEER-Medicare, 46,680 GI-cancer surgical patients: annual county PM$_{2.5}$ 8-12 vs <8 $\mu$g\,m$^{-3}$ aRR 1.06 (1.02-1.11), >12 aRR 1.14 (1.07-1.21) for prolonged stay; 7-day PM$_{2.5}$ not associated}
+{Ambient Particulate Matter 2.5 Exposure and Postoperative Recovery After Gastrointestinal Cancer Surgery: A SEER-Medicare Analysis.}
+{J Gastrointest Surg}
+{Medicare beneficiaries with gastrointestinal cancer undergoing cancer-directed surgery (2007-2020); 46,680 of 63,908 linked to annual county PM$_{2.5}$. Exposure was low (<8 $\mu$g\,m$^{-3}$) in 23.6\%, moderately elevated (8-12) in 61.1\% and high (>12) in 15.3\%. Modified Poisson models: prolonged length of stay aRR 1.06 (95\% CI 1.02-1.11) for moderately elevated and 1.14 (1.07-1.21) for high exposure. Complications, readmissions and mortality attenuated after adjustment; 7-day PM$_{2.5}$ (n=27,992) was not independently associated. Weakness: county-level monitor estimates for a county-clustered outcome invite confounding by hospital and regional practice patterns; 27\% lacked linkage, likely rural counties without monitors. Relevance: the authors themselves call for finer-scale exposure - the monitor-desert linkage loss is the gap networks fill.}
+{10.1016/j.gassur.2026.102693}
+
+\paperentry{medRxiv: 10,887 COVID vs 4,123 non-COVID natural deaths, Cook County ME 2020-21: five-year PM$_{2.5}$ OR 0.63 (0.55-0.72) per 1 $\mu$g\,m$^{-3}$ for COVID classification; pollution associations not COVID-specific}
+{COVID specificity of air pollution associations with mortality in Cook County Medical Examiner records}
+{medRxiv}
+{Preprint. Cook County Medical Examiner records linked to modelled and monitored pollution: 10,887 COVID deaths compared with 4,123 contemporaneous non-COVID natural deaths (March 2020-August 2021) and 12,048 pre-pandemic deaths. Higher five-year PM$_{2.5}$ was associated with lower odds that a death was COVID rather than non-COVID (OR 0.63, 95\% CI 0.55-0.72 per 1 $\mu$g\,m$^{-3}$; pre-pandemic comparison 0.54, 0.48-0.60). Modelled PM$_{2.5}$ exceeded population-weighted expectations in both death groups; short-term NO$_2$ was not elevated immediately before death relative to randomised nearby times. Weakness: medical-examiner jurisdiction is a selected, non-random set of deaths, and comparing two death groups cannot estimate population risk, which the authors state. Relevance: a test of the double-hit hypothesis that finds spatial patterning, not COVID specificity.}
+{10.64898/2026.11.24.26368859}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{27 November 2026}, single day (Friday after Thanksgiving). Harvester legs: \textbf{PubMed} health \textbf{6}, sensing \textbf{0}; \textbf{Europe PMC} \textbf{71} (1 AGRICOLA retro-index record dropped); \textbf{Crossref by ISSN} \textbf{33}; \textbf{arXiv} nothing in window; \textbf{OpenAlex} HTTP 403 on the harvester leg. 109 unique after cross-source dedupe, 1 already carried, 108 fresh. PubMed connector (EDAT 23--29 November, health and instrumentation axes; \texttt{\_conn\_1130.py}) bucketed 13 PMIDs to 27 November: 2 already seen, 7 appended, the rest matched cached records --- 115. Cross-day screen (\texttt{\_xday\_1130.py}): 27 already in the 24--26 November candidate sets --- \textbf{88 screened}. Abstracts: efetch filled 11 of 11; 17 records lack abstracts and the 5 admitted among them are carried on metadata alone.
+OpenAlex, alphaXiv, bioRxiv/medRxiv and Wiley Scholar Gateway connectors were not available on this session; \textbf{Scite} retraction check and Consensus not run. Affiliations from PubMed XML and Crossref (\texttt{\_aff\_1120b.py}) for 18 of 23 records; none for the five metadata-only Elsevier deposits.
+\textbf{23 admitted}, \textbf{65 rejected} with logged reasons (\texttt{\_rej\_1130\_27.py}). The trial watch for 24--30 November is reported in the 29 November issue.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}

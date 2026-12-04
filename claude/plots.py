@@ -1014,6 +1014,7 @@ geo_group = {
     "South Africa": "Sub-Saharan Africa", "Mexico": "Latin America",
     "Lebanon": "Middle East & N. Africa", "Bangladesh": "South Asia",
     "Angola": "Sub-Saharan Africa", "Chile": "Latin America",  # 2026-09-29
+    "Sierra Leone": "Sub-Saharan Africa",  # 2026-12-01 (26 Nov issue)
     "Burkina Faso": "Sub-Saharan Africa", "Croatia": "Europe", "Middle East": "Middle East & N. Africa",  # 2026-10-02
     "Gambia": "Sub-Saharan Africa",  # 2026-10-16
     "Peru": "Latin America",  # 2026-10-16b
@@ -1109,6 +1110,7 @@ GEO_SUBSTR = [
     ("burkina faso", "Burkina Faso"), ("croatia", "Croatia"), ("middle east", "Middle East"),  # 2026-10-02
     ("gambia", "Gambia"), ("macedonia", "North Macedonia"), ("skopje", "North Macedonia"), ("united arab emirates", "United Arab Emirates"), ("abu dhabi", "United Arab Emirates"),  # 2026-10-16
     ("peru", "Peru"),  # 2026-10-16b (no "lima" needle: it matches KaLIMAntan)
+    ("sierra leone", "Sierra Leone"),  # 2026-12-01 (26 Nov issue: national mortality time series)
     ("united states", "USA"), ("u.s.", "USA"), (" usa", "USA"), ("america", "USA"),
     # added 2026-09-20: "Utah, California, Nevada, Idaho, Colorado (USA)" matched no
     # needle because " usa" is anchored on a leading space and the string has "(USA)".
