@@ -110,6 +110,9 @@ save(fig, "f1_subtopics.png")
 
 # ---------------------------------------------------------------- 2. design donut + tier bar
 design_group = {
+    # 2026-12-11 run (10 Dec issue)
+    "Interrupted time-series": "Observational - time-series",
+    "Qualitative interview study": "Observational - cross-sectional",
     # 2026-09-18 (evening recovery run): eight labels coined with the records that
     # carry them, per the standing rule. Four of the five measurement-campaign keys
     # are precursor/absorption monitoring rather than PM mass -- they still belong in
@@ -663,6 +666,15 @@ design_group.update({
     "Test-cycle development + dynamometer testing": "Chamber / laboratory",
 })
 
+# 2026-12-05 issue: two coined labels. "Satellite trend analysis" covers the two MAIAC
+# AOD trend records (South Indian Peninsula, Babylon) and "Health impact assessment"
+# the mobile-monitoring source-to-health framework; both are model-derived rather than
+# measured outcomes, so they group with modelling/inventory.
+design_group.update({
+    "Satellite trend analysis": "Modelling / inventory",
+    "Health impact assessment": "Modelling / inventory",
+})
+
 design_group.update({v: v for v in set(design_group.values())})
 
 # added 2026-09-23 with the records that use it: a CFD dust-field study validated
@@ -1093,7 +1105,7 @@ geo_group = {
 # Same closure for geography. On 2026-08-05 only four of the thirteen group names were
 # self-mapped; "Sub-Saharan Africa", "Global / multi-region", "Oceania" and six others
 # would have collapsed to the unmapped bucket. Generated, not hand-listed.
-geo_group.update({"Malawi": "Sub-Saharan Africa", "Somalia": "Sub-Saharan Africa", "Mongolia": "East Asia (ex-China)",
+geo_group.update({"SSA multi-country": "Sub-Saharan Africa", "Malawi": "Sub-Saharan Africa", "Somalia": "Sub-Saharan Africa", "Mongolia": "East Asia (ex-China)",
                   "Asia": "Global / multi-region", "Not stated": "Global / multi-region"})  # 2026-11-10
 geo_group.update({v: v for v in set(geo_group.values())})
 # Aliases and sub-national place names. `geo` is written as free text on the record
@@ -1113,6 +1125,7 @@ GEO_SUBSTR = [
     ("gambia", "Gambia"), ("macedonia", "North Macedonia"), ("skopje", "North Macedonia"), ("united arab emirates", "United Arab Emirates"), ("abu dhabi", "United Arab Emirates"),  # 2026-10-16
     ("peru", "Peru"),  # 2026-10-16b (no "lima" needle: it matches KaLIMAntan)
     ("sierra leone", "Sierra Leone"),  # 2026-12-01 (26 Nov issue: national mortality time series)
+    ("mongolia", "Mongolia"), ("ulaanbaatar", "Mongolia"), ("sub-saharan", "SSA multi-country"),  # 2026-12-04 issue (11 Dec run)
     ("uganda", "Uganda"), ("mozambique", "Mozambique"), ("uk (", "UK"),  # 2026-12-04 (2 Dec issue: Kampala, Mozambique stove lab, "UK (Greater Manchester)")
     ("united states", "USA"), ("u.s.", "USA"), (" usa", "USA"), ("america", "USA"),
     # added 2026-09-20: "Utah, California, Nevada, Idaho, Colorado (USA)" matched no

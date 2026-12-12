@@ -1,0 +1,14 @@
+# -*- coding: utf-8 -*-
+exec(open("authoring/2026-12-06/_src.py", encoding="utf-8").read())
+P = [
+ R(25, tier='C', basis='Review / no primary exposure', sub=corpus.OTHR, affil="Chongqing Jiulongpo People's Hospital, China; Chongqing Jiulongpo People's Hospital, China",
+  short='Narrative review of environmental drivers of acne: PM2.5, PM10 and NO2 framed as established risk factors acting through oxidative stress, barrier disruption and AhR activation; no new data',
+  design='Narrative review', pm='Ambient PM2.5, PM10, NO2 and other exposures as reported in cited studies',
+  geo='Global / multi-region', endpoint='Acne vulgaris',
+  n="Narrative evidence synthesis (Cell Biology and Toxicology) of environmental contributors to acne vulgaris: air pollutants (PM2.5, PM10, NO2), temperature, humidity and UV, and endocrine-disrupting chemicals including PAHs. The review proposes oxidative stress, barrier impairment, inflammatory amplification and AhR activation as the mechanisms by which PM targets acne pathogenesis, and calls for exposome-framed prospective cohorts. No search strategy, effect sizes or risk-of-bias assessment are reported in the abstract. Weakness: calling PM an 'established' acne risk factor overstates an evidence base dominated by cross-sectional and time-series studies of clinic visits. Relevance: minimal for sensing; dermatological endpoints would need personal rather than ambient exposure."),
+ R(2, tier='C', basis='Review / no primary exposure', sub=corpus.BURD, affil="All India Institute of Medical Sciences Rajkot, India; All India Institute of Medical Sciences New Delhi, India",
+  short='Scoping review of climate change and non-communicable disease in India (2000-2025): air pollution one of five pathways (with heat, water scarcity, food insecurity, extreme weather); no quantitative synthesis',
+  design='Scoping review', pm='Air pollution as one climate-related exposure pathway; metrics not specified',
+  geo='India', endpoint='Non-communicable disease burden (CVD, diabetes, chronic respiratory, kidney, mental health)',
+  n="Scoping review (2000-2025, peer-reviewed and grey literature, global and India-specific) charting pathways from climate change to non-communicable diseases in India, where NCDs account for over two-thirds of deaths. Five pathways were identified: rising temperature, air pollution, water scarcity, food insecurity and extreme weather, with low-income and rural populations disproportionately affected, and climate resilience poorly integrated into national NCD programmes. No counts of included studies or effect estimates are reported in the abstract. Weakness: air pollution is treated as a climate pathway without separating combustion PM (largely not climate-driven) from heat- and dust-related PM. Relevance: policy framing only; no exposure data."),
+]

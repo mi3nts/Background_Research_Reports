@@ -1,0 +1,312 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{7 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-07\;\;\textcolor{Amber}{\textbar}\;\;Entry window 7 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;24 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{24}{RECORDS IN SCOPE\\(59 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{8}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{3}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{7}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}Fifty-one low-cost monitors in two Texas refinery cities find that the date explains 84.6\,\% of residential PM$_{2.5}$ variance and the site 3.3\,\% --- and the remaining between-home contrast, 1.0--1.4\,$\mu$g\,m$^{-3}$, is no larger than the sensors' own calibration uncertainty.}\\[1.4mm]
+\footnotesize
+\textit{Air Qual.\ Atmos.\ Health} (Lu, Iyanda, Jones, Kelley; Kentucky and Alabama). A community-engaged campaign in Beaumont and Port Arthur deployed 51 TSI BlueSky 8145 monitors (41 with QC-passed data, November 2024--June 2025) alongside 279 repeated 24-h VOC samples from 57 households. Pollutant-specific correction raised agreement with the regulatory monitor from $R^2$ 0.814 to 0.888 and cut RMSE from 5.51 to 1.40\,$\mu$g\,m$^{-3}$. In mixed models date accounted for 84.6\,\% (bootstrap 95\,\% CI 81.7--86.5\,\%) of log-scale site-day variance; after temporal standardisation the P90--P10 residential contrast was 1.39\,$\mu$g\,m$^{-3}$ in Beaumont and 1.01 in Port Arthur, indistinguishable from inter-sensor calibration uncertainty. Household repeatability of BTEX was low (ICC 0.145).
+\textbf{Where it is weak:} one regulatory monitor anchors the correction for two cities; eight months span one winter.
+\textbf{Why it matters here:} an intra-urban LCS exposure contrast is only usable if it exceeds the network's calibration error. This study states that comparison explicitly and finds it fails at the residential scale for PM$_{2.5}$ in these cities, which argues for budgeting calibration uncertainty against the expected spatial signal before choosing sensor density.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Fire smoke and heat compound in the US.} In 3,103 counties and 34.6 million deaths (2008--2020; \textit{Ann.\ Intern.\ Med.}, Yale) the same-day RR on a fire-PM$_{2.5}$ day was 1.04 (1.02--1.06) and the heat $\times$ fire-PM$_{2.5}$ interaction RR 1.11 (1.08--1.14), about 8,600 deaths a year from PM$_{2.5}$ fire days plus 4,200 from the interaction. The fire-day definition is a national 90th percentile of modelled fire PM$_{2.5}$, so dose is discarded and the RR inherits regional smoke climatology.
+
+\item \textbf{Personal exposure where fixed nodes cannot see it.} Paired MicroAeth MA200 monitors in 23 Blantyre households (\textit{J.\ Expo.\ Sci.\ Environ.\ Epidemiol.}, ETH Z\"urich) put the person burning household waste at a median 12.8\,$\mu$g\,m$^{-3}$ black carbon during burning against 2.5 for a co-resident non-burner; 12 of 23 burners were household helpers. A KNHANES analysis (1,851 adults with measured indoor and outdoor PM$_{2.5}$) links outdoor to indoor PM$_{2.5}$ ($\beta$ 0.413) and both to urinary VOC metabolites, where PM$_{2.5}$ is a proxy for co-emitted VOCs rather than a particle dose.
+
+\item \textbf{Forecast skill against persistence.} The Czech Hydrometeorological Institute finds that CAMS ensemble-median PM$_{10}$ forecasts barely beat persistence for exceedance detection over July 2024--June 2025; station MOS does better but reacts late in fast episodes, and in the winter episode RAW beat MOS. A Chinese HMM detects PM$_{2.5}$ exceedances with 83\,\% recall and 93\,\% precision but reports no persistence-only baseline, though previous-day state carries most of the skill.
+
+\item \textbf{Instrument physics and what observations leave open.} Generative AeroMELD (arXiv, West and Riemer) regenerates particle-resolved populations from 34 linear tracers and reproduces CCN activity, optics and size-resolved composition; from SMPS- and ACSM-like inputs it reconstructs number and CCN but leaves absorption and dust unconstrained. A Jeju GAW episode analysis attributes a 2.59\,$\mu$g\,m$^{-3}$ non-sea-salt K$^+$ event with a 0.7--0.8\,$\mu$m volume mode to Lunar New Year fireworks transported 23\,h from the continent.
+
+\item \textbf{Exposure basis (x1).} Of 12 health-side records with a recoverable exposure basis, 67\,\% rest on measured PM (regulatory or household monitors, personal aethalometers, laboratory exposures), 25\,\% on modelled or satellite-fused PM (US fire-PM$_{2.5}$, Zunyi satellite constituents) and 8\,\% on a proxy (Rawalpindi willingness-to-pay). Two records rest on low-cost sensors --- the Texas residential network and a metadata-only six-city randomized trial of sensor-driven ventilation and filtration --- and neither carries a health estimate.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+The 3 December issue closed the previous run (4 December). This issue was built on the \textbf{11 December 2026 run} (about 01:00 UTC 12 December, 19:00 CST 11 December). Before 22:00 CST the newest buildable day is 10 December, so this run owes the seven dailies \textbf{4--10 December}, the W49 weekly (29 November--5 December) and the November monthly. \textbf{7 December is covered in full.} A cross-day candidate set was built first across all seven days (\texttt{\_xday\_1211.py}); 4 records already assigned to 4--6 December were removed here. The OpenAlex harvester leg still returns HTTP 403 on created-date filters; the OpenAlex publication-date leg replaces it.\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 24 records: eight of ten bands are occupied. Exposure assessment \& modelling 7 (Texas LCS network, Dhaka change points, Jeju fireworks, Melbourne compound-event dataset, Ho Chi Minh City PM$_{10}$ speciation, neighbourhood hotspots, Western Balkans map) and sensing, forecasting \& instrumentation 5 lead; occupational \& indoor 4; mechanistic toxicology 3; burden \& policy 2; cardiovascular, reproductive and respiratory 1 each. Neuro/mental health and other clinical endpoints are empty.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture: metadata-only 7, measurement campaign 5, modelling 4, experimental / toxicology 3, cross-sectional 3, acute time-series 2 (US heat--fire mortality; Chongqing mumps). Right --- all 24 endpoints are singletons.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 12, unspeciated PM or emissions 5, PM$_{2.5}$ and PM$_{10}$ jointly 2, PM$_{10}$ only 2, and one each of composition, optical properties and respirable dust. Right --- geography: China 7, Global / multi-region 5 (four records with no stated location and the simulation-only AeroMELD), South Asia 3 (Dhaka, Rawalpindi, India), North America 2, East Asia (ex-China) 2 (both Korea), Europe 2 (Czech Republic, Western Balkans), and one each for Sub-Saharan Africa (Malawi), Southeast Asia (Vietnam) and Oceania (Melbourne).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. Working-age adulthood carries three records (Zunyi women in infertility treatment, Blantyre waste burners, KNHANES adults); older adults one (US heat--fire mortality, all ages). No record today addresses in utero, childhood or adolescent exposure.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Exposure assessment is split between measurement campaigns and metadata-only records; sensing is modelling-heavy (CAMS evaluation, HMM, AeroMELD) with two metadata-only records; the only acute designs sit in cardiovascular (fire smoke) and respiratory (mumps).}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, two estimates from one study. US heat--fire mortality time series (3,103 counties, 2008--2020): same-day RR 1.04 (1.02--1.06) on a fire-PM$_{2.5}$ day versus a non-fire day, and interaction RR 1.11 (1.08--1.14) when a heat day coincides with a fire-PM$_{2.5}$ day. Both are categorical contrasts with no PM increment; the O$_3$ fire-day estimates are not carried. Nothing is pooled.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Cardiovascular \& metabolic\hfill 1 record}{Teal}
+
+\paperentry{3,103 US counties, 34.6 million deaths 2008-2020: same-day RR 1.04 (1.02-1.06) per fire-PM$_{2.5}$ day and 1.03 (1.01-1.04) per fire-O$_3$ day; heat x fire interaction RR 1.11 (1.08-1.14) for PM$_{2.5}$, 1.21 (1.17-1.26) for O$_3$; about 8,600 deaths/y from PM$_{2.5}$ fire days}
+{Mortality Risk From Compound Heat and Fire-Attributable Air Pollution in the Contiguous United States.}
+{Ann Intern Med}
+{Aggregated time series of 34,649,028 deaths in 3,103 contiguous-US counties (2008-2020), county quasi-Poisson models pooled by meta-regression. Fire-polluted days were those with modelled fire-specific PM$_{2.5}$ or O$_3$ at or above the 90th national percentile. Same-day RR was 1.04 (95\% CI 1.02-1.06) on PM$_{2.5}$ fire days and 1.03 (1.01-1.04) on O$_3$ fire days; coincident heat raised risk beyond fire alone (interaction RR 1.11, 1.08-1.14 for PM$_{2.5}$; 1.21, 1.17-1.26 for O$_3$). Estimated 8,600 deaths/y from PM$_{2.5}$ fire days plus 4,200 from the heat interaction. Weakness: a binary national-percentile fire-day definition discards dose and makes the RR depend on regional smoke climatology; fire-attribution model error is not propagated. Relevance: fire-day classification is exactly where dense LCS networks resolve plumes that the fire-PM model smooths.}
+{10.7326/annals-26-02412}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Respiratory \& allergic\hfill 1 record}{Sky}
+
+\paperentry{23,755 mumps cases, central Chongqing 2015-2024 (DLNM, geodetector): nonlinear lagged associations with temperature, RH, SO$_2$, NO$_2$ and CO; only temperature x CO synergy significant (RERI 0.237, 0.032-0.477); no particulate association reported in the abstract}
+{Interactive effects of meteorological factors and air pollutants on mumps incidence in Southwest China, 2015-2024.}
+{BMC Infect Dis}
+{23,755 mumps cases reported in central Chongqing (2015-2024) were analysed with geodetectors, distributed lag non-linear models and bivariate response surfaces. Temperature showed a rise-then-fall, RH a U-shaped and SO$_2$, NO$_2$ and CO S-shaped or monotone exposure-response with lags. Of seven meteorology-pollutant pairs, only mean temperature with CO showed significant synergy (RERI 0.237, 95\% CI 0.032-0.477; AP 0.232, 0.039-0.39). The abstract names no particulate association, implying null or unreported PM$_{2.5}$/PM$_{10}$ effects. Weakness: case notifications in one city, no individual exposure, and gas-phase signals that track season and school calendar. Relevance: low; recorded because PM was screened in the model and did not emerge.}
+{10.1186/s12879-026-14314-2}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 1 record}{Sage}
+
+\paperentry{408 women in infertility treatment, Zunyi: higher 7-day trajectories of satellite-based PM$_{2.5}$ and constituents associated with 41 (PM$_{2.5}$), 18 (BC), 0 (SO4), 29 (NO$_3$), 28 (OM), 33 (NH4) serum metabolites at FDR 0.20; nine lipid metabolites (linoleic, arachidonic acid, DHA) robust at FDR 0.05}
+{Serum Metabolic Alterations Related to Short-Term Trajectories of PM$_{2.5}$ and Its Constituents Among Women with Infertility}
+{Toxics}
+{408 women undergoing infertility treatment had widely targeted serum metabolomics; exposure was the 7-day pre-admission trajectory of satellite-derived PM$_{2.5}$ and five constituents, split by group-based trajectory modelling into higher vs lower groups. At an exploratory FDR of 0.20, higher trajectories were associated with 41, 18, 0, 29, 28 and 33 metabolites for PM$_{2.5}$, BC, sulfate, nitrate, OM and ammonium; hits clustered in unsaturated-fatty-acid and linoleic-acid metabolism. Nine lipid metabolites stayed positive at FDR < 0.05 across PM$_{2.5}$, nitrate, ammonium and OM. Weakness: one blood draw per woman, exposure contrast reduced to two trajectory groups, constituents highly collinear (the authors decline constituent-specific claims), and residential satellite estimates for a 7-day window. Relevance: short-window metabolomic designs are where personal or dense LCS exposure would most reduce misclassification.}
+{10.3390/toxics14121096}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Mechanistic toxicology\hfill 3 records}{Violet}
+
+\paperentry{PM$_{2.5}$-induced COPD mice and BEAS-2B cells: PM$_{2.5}$ drives glycolysis and KAT6B-mediated PARP1 K512 lactylation, which blocks MRN-complex homologous-recombination repair and induces senescence; K512 mutation attenuates the COPD-like phenotype; lactylation tracks lower lung function in COPD patients}
+{PARP1 K512 lactylation inhibits DNA damage repair in PM(2.5)-induced chronic obstructive pulmonary disease.}
+{Ecotoxicol Environ Saf}
+{Mice given long-term PM$_{2.5}$ developed a COPD-like phenotype; PM$_{2.5}$ raised glycolysis and lactate in lung tissue and in BEAS-2B cells. Lactylation proteomics identified PARP1 lysine 512 lactylation via KAT6B; K512 lactylation weakened PARP1 binding to MRE11, blocked MRE11-RAD50-NBS1 complex formation and homologous-recombination repair, and drove senescence. A K512 site mutation mitigated the phenotype in mice. In a case-control set of COPD patients, serum lactate and pulmonary PARP1 K512 lactylation correlated with DNA damage, senescence markers and lower lung function. Weakness: doses and particle source are not given in the abstract, so relevance to ambient inhaled dose is unknown; patient data are correlational and not exposure-linked. Relevance: none directly to sensing; a candidate biomarker pathway, not an exposure metric.}
+{10.1016/j.ecoenv.2026.121136}
+
+\paperentry{PM$_{2.5}$ cardiomyocyte injury: transcriptomic reanalysis (GSE211949), graded intranasal PM$_{2.5}$ in Wistar rats and ZBP1 knockdown in H9C2 cells at 25 ug/mL; knockdown lowers apoptosis and IL-18 and raises SOD, but MDA, IL-1b and IL-6 unchanged}
+{ZBP1 modulates cell death and inflammatory responses in PM$_{2.5}$-induced cardiomyocyte injury}
+{Cell Biology and Toxicology}
+{A public HL-1 transcriptomic dataset pointed to mitochondrial, inflammatory and cardiac pathways; Wistar rats given graded intranasal PM$_{2.5}$ showed myocardial histopathological injury and oxidative stress. In H9C2 cells at 25 ug/mL PM$_{2.5}$, ZBP1 knockdown reduced the apoptotic fraction and IL-18 secretion and increased SOD activity, but MDA, IL-1b and IL-6 did not fall significantly, and most measured total proteins of necroptosis and pyroptosis pathways were not changed. Weakness: the abstract itself reports partial and mostly transcript-level effects; 25 ug/mL in culture has no stated mapping to inhaled dose; intranasal delivery is not inhalation. Relevance: none to sensing; mechanistic plausibility for cardiac endpoints only.}
+{10.1007/s10565-026-10415-5}
+
+\paperentry{Metadata only: serum amyloid A mediates the hepatic acute-phase response via TLR2 after pulmonary exposure to carbon nanotubes (Particle and Fibre Toxicology)}
+{Serum amyloid A mediates hepatic acute phase response in a TLR2-dependent manner following pulmonary exposure to carbon nanotubes}
+{Particle and Fibre Toxicology}
+{\textsc{metadata only.} Metadata only (Particle and Fibre Toxicology; no abstract in the deposit). The title reports that serum amyloid A mediates a TLR2-dependent hepatic acute-phase response after pulmonary carbon-nanotube exposure; the author list matches the Copenhagen NRCWE nanotoxicology group. No finding is asserted here. Relevance: the pulmonary-to-systemic acute-phase pathway is the leading mechanism linking inhaled particles to cardiovascular risk; none to sensing.}
+{10.1186/s12989-026-00721-5}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 7 records}{Clay}
+
+\paperentry{51 TSI BlueSky monitors, Beaumont and Port Arthur TX, Nov 2024-Jun 2025: correction lifts R2 vs regulatory monitor 0.814 to 0.888 (RMSE 5.51 to 1.40 $\mu$g\,m$^{-3}$); date explains 84.6\% (81.7-86.5\%) of site-day variance, site 3.3\%; residential P90-P10 contrast 1.0-1.4 $\mu$g\,m$^{-3}$, within inter-sensor uncertainty}
+{Temporal and residential variability of PM(2.5) and volatile organic compounds in a community monitoring network across two Gulf Coast cities.}
+{Air Qual Atmos Health}
+{A community-engaged hybrid campaign in two Gulf Coast refinery cities deployed 51 TSI BlueSky 8145 monitors (41 with QC-passed data, November 2024 to June 2025) and collected 279 VOC samples from 57 households over six rounds. Pollutant-specific correction improved agreement with the regulatory monitor (R2 0.814 to 0.888; RMSE 5.51 to 1.40 $\mu$g\,m$^{-3}$). In mixed models, date accounted for 84.6\% (bootstrap 95\% CI 81.7-86.5\%) of log-scale site-day PM$_{2.5}$ variance and site for 3.3\%; after temporal standardisation, P90-P10 residential contrasts were 1.39 and 1.01 $\mu$g\,m$^{-3}$ and could not be distinguished from inter-sensor calibration uncertainty. BTEX household ICC was 0.145. Weakness: a single reference monitor anchors the correction across two cities; eight months. Relevance: a direct demonstration that intra-urban LCS contrasts can sit inside the calibration error, so network design must budget calibration uncertainty against the spatial signal sought.}
+{10.1007/s11869-026-02165-4}
+
+\paperentry{BEAST Bayesian change-point analysis of 146 months (2012-2024), five CAMS stations Dhaka/Gazipur/Narayanganj: episodic breaks cluster in 2015-17, 2020-21 and 2023; PM$_{2.5}$ steps up after 2020, only weak evidence of decline from mid-2023; single-slope trends window-dependent}
+{Abrupt Regime Shifts in Dhaka's Air Pollution: A Bayesian Change-Point Analysis, 2012-2024.}
+{Environ Pollut}
+{146 months (November 2012 to December 2024) from five continuous monitoring stations were analysed with BEAST, which assigns posterior probabilities to change points in trend and seasonality, and compared with OLS, seasonal Sen and STL-Theil-Sen trends. All pollutants changed episodically: NO$_2$ declines in June 2015 (posterior 0.68-0.96) and October 2017 (0.77-0.99), a CO decline in March 2023 (0.88-0.99). PM$_{2.5}$ shifted upward after 2020, showed only weak evidence of a partial decline from mid-2023, and exceeded national and WHO limits throughout; particulate seasonality was stable while gas-phase seasonality shifted. The significance of a single-slope PM$_{2.5}$ trend depended on the window chosen. Weakness: the urban series rests on two stations after 2019, and station outages are not described. Relevance: a cautionary template for trend claims from sparse monitors, where denser LCS records could test whether breaks are regional or station-local.}
+{10.1016/j.envpol.2026.129696}
+
+\paperentry{Lunar New Year 2026, Seogwipo (Jeju): two K+-enriched PM episodes (2.59 and 1.50 $\mu$g\,m$^{-3}$ K+, 99\% non-sea-salt), K+/TC 5.5x and 3.9x pre-episode, volume mode at 0.7-0.8 um at Gosan GAW; 23-h transit consistent with continental fireworks in episode 1, ambiguous in episode 2}
+{Assessing Fireworks Influence on Aerosol Transport to Jeju Island, Korea, During the 2026 Lunar New Year}
+{Atmosphere}
+{Filter PM$_{2.5}$/PM$_{10}$, ions and carbonaceous aerosol at Seogwipo (14-23 February 2026) were combined with Gosan GAW size distributions and HYSPLIT trajectories. Two K+-enriched episodes had mean K+ 2.59 plus or minus 1.44 and 1.50 plus or minus 0.66 $\mu$g\,m$^{-3}$, about 99\% non-sea-salt, with low Ca2+ ruling out dust; K+/total carbon was 5.5 and 3.9 times pre-episode, while absorption Angstrom exponents of 1.37 and 1.29 gave no optical sign of biomass burning. Both coincided with a 0.7-0.8 um volume mode. Episode 1 (K+ tracking Cl-, median 23-h transit after crossing 120 E on New Year's Day) fits continental fireworks; episode 2 is ambiguous. Weakness: one site, 10 days, attribution by ratios and trajectories without a receptor model. Relevance: K+ and Cl- episodes of this size are invisible to optical LCS, which see only the 0.7-0.8 um mass.}
+{10.3390/atmos17121218}
+
+\paperentry{Data in Brief: pixel-level indices (frequency, intensity, severity) of single and compound heat and AOD extreme events, Greater Melbourne 2015-2025, under 1-day and 3-day (85\% tolerance) window definitions at the 90th percentile}
+{Compound heat and air pollution event indices dataset for Greater Melbourne, Australia (2015-2025).}
+{Data in brief}
+{A pixel-level dataset of single and compound heat and aerosol-optical-depth extremes over Greater Melbourne for 2015-2025. Events exceed the 90th percentile under either a 1-day or a 3-day moving window with an 85th-percentile tolerance; compound events coincide in time. Frequency, intensity and severity are provided per pixel centroid so users can aggregate to any unit. Weakness: AOD is a column quantity, so an AOD extreme is not a surface PM$_{2.5}$ extreme (smoke aloft, boundary-layer height); no validation against ground PM is described. Relevance: a ready compound-event exposure layer for Melbourne, but one that LCS or regulatory PM$_{2.5}$ would need to ground-truth before use in health models.}
+{10.1016/j.dib.2026.113414}
+
+\paperentry{Metadata only: seasonal PM$_{10}$ chemical characterisation and organic-matter contributions in Ho Chi Minh City (Atmospheric Environment)}
+{Chemical characterization of PM$_{10}$ in a tropical megacity: Seasonal variations and organic matter contributions in Ho Chi Minh City, Vietnam}
+{Atmospheric Environment}
+{\textsc{metadata only.} Metadata only (Atmospheric Environment; no abstract in the deposit). The title describes seasonal chemical characterisation of PM$_{10}$ in Ho Chi Minh City with emphasis on organic-matter contributions; authors include the Grenoble IGE group (Jaffrezo). No finding is asserted here. Relevance: speciation in a fast-growing Southeast Asian megacity where LCS networks are expanding; composition determines hygroscopic correction of optical sensors.}
+{10.1016/j.atmosenv.2026.122538}
+
+\paperentry{Metadata only: neighbourhood-scale PM$_{2.5}$ hotspots and source-associated mitigation pathways (npj Climate and Atmospheric Science)}
+{Unequal skies: revealing neighbourhood-scale PM$_{2.5}$ hotspots and their source-associated mitigation pathways}
+{npj Climate and Atmospheric Science}
+{\textsc{metadata only.} Metadata only (npj Climate and Atmospheric Science; no abstract in the deposit). The title reports neighbourhood-scale PM$_{2.5}$ hotspots and source-associated mitigation pathways; author names suggest an Indian group. Whether the hotspot map rests on a sensor network is not stated in the metadata,. No finding is asserted here. Relevance: likely high if the hotspots come from dense monitoring; recheck when the abstract appears.}
+{10.1038/s41612-026-01588-1}
+
+\paperentry{Metadata only: PM$_{2.5}$ mapping of the Western Balkans with spatial disparities, temporal trends and persistent hotspots (GeoJournal)}
+{Mapping PM$_{2.5}$ concentrations in the Western Balkans: spatial disparities, temporal trends, and persistent hotspots}
+{GeoJournal}
+{\textsc{metadata only.} Metadata only (GeoJournal; no abstract in the record). The title reports mapping of PM$_{2.5}$ across the Western Balkans with spatial disparities, temporal trends and persistent hotspots; the author list is from Belgrade and Ljubljana geography groups. Exposure basis is presumed gridded satellite-derived PM$_{2.5}$. No finding is asserted here. Relevance: the Western Balkans have among the highest winter PM$_{2.5}$ in Europe and sparse regulatory coverage, the case where LCS networks (e.g. citizen PurpleAir/Sensor.Community nodes) dominate local data.}
+{10.1007/s10708-026-11756-8}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 5 records}{Amber}
+
+\paperentry{CAMS regional ensemble (RAW) vs station MOS forecasts of PM$_{10}$ and O$_3$, Czech Republic Jul 2024-Jun 2025: RAW barely beats persistence for exceedance detection; MOS better but lags rapid episodes (RAW outperformed MOS in the winter episode); RIMM spatial merging keeps part of the MOS gain, more for PM$_{10}$}
+{Evaluation of CAMS Dataset in the Czech Republic and Its Potential Application for Enhanced Forecast Fields}
+{Atmosphere}
+{The Czech smog-warning system uses CAMS ensemble-median maps. Over July 2024 to June 2025, RAW forecasts of PM$_{10}$ and O$_3$ offered only marginal benefit over persistence in detecting threshold exceedances; station MOS generally performed better. Regression-Interpolation-Merging Mapping (RIMM) of RAW fields with MOS retained some MOS gains in categorical metrics, with larger improvements in continuous metrics for PM$_{10}$ than O$_3$, and map uncertainty comparable to MOS for hourly spatial patterns. In a limited set of smog episodes MOS reacted late to rapid rises; in the winter episode RAW beat MOS. Weakness: few episodes, so the episode-timing finding is anecdotal; no skill scores given in the abstract. Relevance: statistical post-processing trained on sparse stations under-reacts to fast episodes, a gap that real-time LCS assimilation is positioned to fill.}
+{10.3390/atmos17121207}
+
+\paperentry{Hidden Markov model of PM$_{2.5}$ and O$_3$ exceedance states in heavily polluted Chinese cities (2013-2023) from previous-day state, wind, temperature, RH and sunshine: recall 83\% / 82\%, precision 93\% / 90\%, false-positive 3\% / 2\%}
+{Detection of PM$_{2.5}$ and Ozone Exceedances in China Using a Hidden Markov Model-Based Framework}
+{Atmosphere}
+{Provinces were zoned by concentration level and trend (2013-2023) to select heavily polluted cities, where a Hidden Markov Model used the previous-day exceedance state and scaled wind speed, temperature, RH and sunshine duration to identify PM$_{2.5}$ and O$_3$ exceedance states retrospectively. Recall was 83\% (PM$_{2.5}$) and 82\% (O$_3$), precision 93\% and 90\%, false-positive rate 3\% and 2\%. Previous-day state dominated; low wind with high RH favoured PM$_{2.5}$ exceedances. Weakness: persistence carries most of the skill and no persistence-only baseline is reported, so the meteorological contribution is unquantified; retrospective, not forecast. Relevance: low; a reminder to benchmark exceedance models against persistence, as the Czech CAMS paper does.}
+{10.3390/atmos17121217}
+
+\paperentry{Long-term lidar particle linear depolarization ratio used to classify seasonal aerosol types (dust vs anthropogenic mixtures) over a semi-arid Indian city; abstract truncated in the Crossref deposit}
+{Seasonal aerosol type classification using particle linear depolarization ratio over a semi-arid urban region of India}
+{Environmental Science: Atmospheres}
+{\textsc{metadata only.} Environmental Science: Atmospheres. The Crossref deposit carries only the opening of the abstract: long-term aerosol optical and microphysical properties over a semi-arid Indian urban region are examined, using the particle linear depolarization ratio to separate mineral dust from anthropogenic aerosol by season. No numbers, site or period are available from the metadata. Weakness: cannot be appraised beyond the design. Relevance: depolarization-based dust typing is the kind of ancillary information needed to choose dust vs combustion calibration factors for optical LCS in mixed-aerosol cities.}
+{10.1039/d6ea00144k}
+
+\paperentry{Generative AeroMELD (arXiv): 34 learned linear tracers regenerate particle-resolved populations reproducing CCN activity, optics, immersion freezing and size-resolved composition as well as direct prediction; from SMPS- and ACSM-like inputs, generated ensembles reconstruct number distributions and CCN, but absorption and dust stay unconstrained}
+{Generating Particle-Resolved Aerosol Populations from Linear Latent Embeddings and Partial Observations}
+{arXiv}
+{Generative AeroMELD encodes a particle population as a few learned variables that are averages over number- and mass-weighted particles, so a host model can transport them linearly as tracers, and decodes them into weighted computational particles; a second model generates ensembles from partial observations. On held-out particle-resolved scenarios, 34 tracers reproduced CCN activity, optical properties, immersion freezing and size-resolved composition about as accurately as direct prediction from the tracers, and recovered the mixing-state index without training on it. From SMPS- and ACSM-like observations, ensembles closely reconstructed number distributions and CCN; absorption and dust remained uncertain because those instruments do not constrain BC or coarse particles. Weakness: simulation-only validation; no field data. Relevance: a formal way to say which aerosol properties a given instrument suite (including LCS) leaves undetermined.}
+{10.48550/arxiv.2612.10370}
+
+\paperentry{Metadata only: effect of sampling frequency and duration on the accuracy of tailpipe-plume dispersion measurements analysed by dynamic mode decomposition (Atmospheric Environment)}
+{Influence of sampling frequency and duration on measurement accuracy of tailpipe dispersion by dynamic mode decomposition}
+{Atmospheric Environment}
+{\textsc{metadata only.} Metadata only (Atmospheric Environment; no abstract in the deposit). The title states that the influence of sampling frequency and duration on the accuracy of tailpipe dispersion measurements is quantified with dynamic mode decomposition. No finding is asserted here. Relevance: sampling-rate requirements for resolving near-road plumes bear directly on how fast low-cost nodes must report to capture traffic peaks.}
+{10.1016/j.atmosenv.2026.122537}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 4 records}{Amber}
+
+\paperentry{Paired MicroAeth MA200 personal BC, 23 Blantyre households on waste-burning days: median BC during burning 12.8 $\mu$g\,m$^{-3}$ for the burner vs 2.5 $\mu$g\,m$^{-3}$ for a co-resident non-burner (r 0.84); full-period 5.1 vs 3.0 $\mu$g\,m$^{-3}$ (p 0.04); no difference outside burning}
+{Assessing personal black carbon exposure associated with domestic open waste burning in urban Malawi}
+{Journal of Exposure Science \& Environmental Epidemiology}
+{52 people in 26 Blantyre households (23 analysed) wore MicroAeth MA200 aethalometers for up to 21 h on days their household burned waste, one participant actively burning and one not. During burning, median BC exposure was 12.8 $\mu$g\,m$^{-3}$ for burners vs 2.5 $\mu$g\,m$^{-3}$ for non-burners (paired effect size r 0.84); over the full monitoring period 5.1 vs 3.0 $\mu$g\,m$^{-3}$ (Wilcoxon p 0.04); no difference during non-burning periods (p 0.44). Burner exposure rose with waste mass and stirring frequency; 12 of 23 burners were household helpers. Weakness: one season, 23 pairs, BC only (no PM$_{2.5}$ or PAH), and aethalometer loading artefacts in short high-concentration plumes are not discussed. Relevance: personal monitors resolve a source-specific, job-specific exposure gradient that any fixed LCS node in the compound would average away.}
+{10.1038/s41370-026-00992-2}
+
+\paperentry{KNHANES 2020-21, n 1,851 with measured indoor and outdoor PM$_{2.5}$: outdoor to indoor PM$_{2.5}$ beta 0.413; indoor PM$_{2.5}$ mediates higher urinary 3HPMA (beta 0.125) and DHBMA (0.098); direct outdoor effects on 2MHA, 34MHA, DHBMA (beta 0.064-0.068); exploratory SEM}
+{Traffic Related Air Pollution (TRAP) and Impact on Metabolic Biomarkers via Indoor Air Condition: A Structural Equation Modeling Analysis}
+{Journal of Korean Medical Science}
+{1,851 KNHANES 2020-2021 participants had household indoor and outdoor PM$_{2.5}$ measured and five urinary VOC metabolites assayed. Outdoor PM$_{2.5}$ predicted indoor PM$_{2.5}$ (beta 0.413, p<0.001); in exploratory SEM indoor PM$_{2.5}$ was associated with urinary 3HPMA (beta 0.125) and DHBMA (beta 0.098), and outdoor PM$_{2.5}$ directly with 2MHA, 34MHA and DHBMA (beta 0.064-0.068). Smoking raised indoor PM$_{2.5}$ and several metabolites. Weakness: urinary VOC metabolites are not particle biomarkers, so PM$_{2.5}$ here proxies co-emitted VOCs; measurement duration and temporal alignment with urine sampling are acknowledged as weak; betas lack units in the abstract. Relevance: national surveys pairing indoor and outdoor PM$_{2.5}$ are a natural deployment frame for paired low-cost monitors.}
+{10.3346/jkms.2026.41.e285}
+
+\paperentry{Coal-flow impact on a conveyor plough: DEM fragmentation model plus scaled tests show dust generation plateaus above a belt-speed threshold with finer size distribution; at-source micro-fine mist at Hequ Power Plant gives total dust suppression 90.0-95.5\% and respirable 88.4-93.5\%}
+{Characteristics and control of dust generation induced by coal flow impact on a coal plough: An at-source micro-fine-mist dust suppression system.}
+{PLoS One}
+{Scaled coal-flow impact tests and a calibrated Tavares UFRJ discrete-element fragmentation model showed dust generation at a conveyor plough rising with belt speed to a plateau, with the fragment size distribution shifting finer; minimum particles formed in the main plough-blade region and above the chute inlet. A mist-before-coal micro-fine-mist system, tuned by on-site orthogonal tests at Hequ Power Plant, gave mean total dust suppression of 90.02-95.52\% and respirable dust suppression of 88.37-93.45\% across three sections. Weakness: efficiencies from short campaigns at one plant; worker personal exposure was not measured. Relevance: occupational source control; respirable-fraction monitoring here could be done continuously with optical sensors if calibrated for coal dust.}
+{10.1371/journal.pone.0364213}
+
+\paperentry{Metadata only: sensor-informed hybrid ventilation-filtration control for simultaneously low residential PM$_{2.5}$ and CO$_2$, six-city randomized crossover field experiment with ML analysis (Building and Environment)}
+{Sensor-informed hybrid ventilation–filtration control for simultaneously low residential PM$_{2.5}$ and CO$_2$: A six-city randomized crossover field experiment with machine-learning analysis}
+{Building and Environment}
+{\textsc{metadata only.} Metadata only (Building and Environment; no abstract in the deposit). The title describes a randomized crossover field experiment in six cities testing sensor-informed hybrid ventilation and filtration control to hold residential PM$_{2.5}$ and CO$_2$ low together, analysed with machine learning. No finding is asserted here. Relevance: high if confirmed: indoor low-cost sensors used as actuators rather than monitors, with a randomized design.}
+{10.1016/j.buildenv.2026.115679}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 2 records}{Coral}
+
+\paperentry{UFORE-D dry-deposition model, Beijing 2000-2020: green-space PM$_{2.5}$ removal rate 1.46\% to 2.81\%, peak removal 11,760 t in 2010, forests >85\% of removal; edge density and LSI negatively, COHESION positively correlated with removal rate (scale-dependent, correlational)}
+{Urban Green Space Landscape Patterns and PM$_{2.5}$ Dry Deposition in Beijing: A Multi-Scale Study Using Remote Sensing and UFORE}
+{Forests}
+{Landsat land use, PM$_{2.5}$ concentration, wind speed and LAI drove the UFORE-D deposition model for Beijing over 2000-2020 at 1 km and 5 km grids. The green-space PM$_{2.5}$ removal rate rose from 1.46\% to 2.81\%; total removal peaked at 11,760 t in 2010; forest land supplied over 85\%. Forest edge density and landscape shape index correlated negatively and COHESION positively with removal rate, with land-cover- and scale-specific patterns. Weakness: removal is a model product scaling with concentration and LAI assumptions, not measured flux; the authors concede confounding by concentration, wind and source distance. Relevance: low; removal of 1-3\% bounds what green-space policy can contribute relative to source control.}
+{10.3390/f17121477}
+
+\paperentry{Contingent valuation, 300 Rawalpindi residents: 74.4\% of 250 analysed state positive WTP for improved air quality, mean predicted WTP PKR 427/month (about USD 3.18), PKR 5,124/year; 25.2\% zero WTP; education and employment predict WTP}
+{Willingness to Pay for Improved Air Quality to Avoid Health Risks in Rawalpindi}
+{International Journal of Emerging Multidisciplinaries Social Science}
+{300 randomly sampled Rawalpindi residents were presented with a hypothetical market; binary logit and OLS modelled willingness to pay. Of 250 analysed respondents, 74.4\% gave positive WTP; mean predicted WTP was PKR 427 (about USD 3.18) per month, or PKR 5,124 (USD 38.23) per year; 25.2\% stated zero WTP. Education, employment and related factors predicted WTP. Weakness: hypothetical-bias-prone stated preference, the analysed sample differs from the 300 recruited without explanation, and no air-quality metric anchors the 'improvement' valued. Relevance: low; WTP of this size is a ceiling for cost recovery of community monitoring in comparable cities.}
+{10.54938/ijemd-ss.2026.05.2.955}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{7 December 2026}, single day (Monday). Harvester legs: \textbf{PubMed} health \textbf{9}, sensing \textbf{2}; \textbf{Europe PMC} \textbf{11}; \textbf{Crossref by ISSN} \textbf{54}; arXiv and the OpenAlex harvester not run (known dead: arXiv \texttt{submittedDate}, OpenAlex created-date HTTP 403). 69 unique after cross-source dedupe, 0 already carried $\rightarrow$ 69. PubMed connector (EDAT 4--10 December, health and instrumentation axes, 90 PMIDs; \texttt{\_conn\_1211.py}) bucketed 6 to 7 December: 1 merged, 2 appended $\rightarrow$ 71. \textbf{OpenAlex publication-date leg} (\texttt{\_oa\_1204.py}; sensing 12 of 12, health 50 of 105 hits) $\rightarrow$ 16 appended after an off-topic title screen (39 dropped) $\rightarrow$ 87. Cross-day set (\texttt{\_xday\_1211.py}): 4 earlier-day duplicates removed $\rightarrow$ \textbf{83 screened}. Abstracts: efetch filled 5 of 5; 27 records (mostly Elsevier Crossref deposits) carry no abstract and were screened on metadata.
+The medRxiv connector (epidemiology, 4--10 December) was swept once for the whole run; nothing on topic fell on 7 December. alphaXiv, Wiley Scholar Gateway, Consensus, Scite and the scholar\_mcp/paper-search cross-checks were not run for this day.
+\textbf{24 admitted}, \textbf{59 rejected} with logged reasons (\texttt{\_rej\_1211\_07.py}). Affiliations from PubMed XML and Crossref (\texttt{\_aff\_1120b.py}) for 16 of 24 records (AeroMELD affiliation from the arXiv author pages). Trial watch for 4--10 December is carried in the W49 weekly and the next rollups.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}

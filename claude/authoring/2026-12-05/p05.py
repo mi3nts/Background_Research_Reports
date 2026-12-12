@@ -1,0 +1,28 @@
+# -*- coding: utf-8 -*-
+exec(open("authoring/2026-12-05/_src.py", encoding="utf-8").read())
+P = [
+ R(19, tier='C', basis='Lab / research instrument', sub=corpus.MECH, affil="",
+  short='Metadata only (Atmospheric Environment, Crossref deposit, no abstract): sources, optical properties and toxicity of particulate PAHs in Nanjing under emission reductions',
+  design='Metadata only (no abstract)',
+  pm='Not recoverable from metadata; title indicates particle-bound PAH measurements', geo='China (Nanjing)',
+  endpoint='Not recoverable from metadata (particulate PAH sources, optics, toxicity)',
+  n="Metadata only. The Crossref deposit carries title, journal and authors with no abstract, so no finding is asserted here. The title indicates an analysis of how sources, optical properties and toxicity of particle-bound PAHs in Nanjing co-evolved during emission reductions. Weakness: with no abstract, neither the measurement period, the instrumentation, nor any effect size can be checked, and the record is carried for completeness of the entry window only. Relevance: particle-bound PAH toxicity and absorption are properties that optical low-cost sensors cannot distinguish from mass, so such records mark where speciated sampling stays necessary."),
+ R(21, tier='C', basis='Lab / research instrument', sub=corpus.EXPO, affil="",
+  short='Metadata only (Atmospheric Environment, Crossref deposit, no abstract): real-world emission factors and fleet-associated patterns of PM2.5-bound organic acids in an urban road tunnel',
+  design='Metadata only (no abstract)',
+  pm='Not recoverable from metadata; title indicates PM2.5-bound organic acid measurements in a tunnel',
+  geo='China', endpoint='Not recoverable from metadata (fleet emission factors for PM2.5-bound organic acids)',
+  n="Metadata only. The Crossref deposit carries no abstract, so no finding is asserted. The title indicates measurement of real-world emission factors for PM2.5-bound organic acids in an urban road tunnel with fleet-composition attribution. Weakness: no abstract means tunnel, fleet mix, sampling duration and uncertainty are all unknown; the geography is inferred from the author list and is not stated in the deposit. Relevance: tunnel studies supply the emission factors that traffic source terms in LCS-based exposure models depend on."),
+ R(22, tier='B', basis='Reference / regulatory monitor', sub=corpus.OCC, affil="",
+  short='Metadata only (Atmospheric Pollution Research, Crossref deposit, no abstract): paired indoor-outdoor firework PM2.5 concentration, physicochemistry and oxidative potential on a residential academic campus',
+  design='Metadata only (no abstract)',
+  pm='Not recoverable from metadata; title indicates paired indoor and outdoor PM2.5 with physicochemical and oxidative-potential analysis',
+  geo='India', endpoint='Not recoverable from metadata (indoor-outdoor PM2.5, composition, oxidative potential)',
+  n="Metadata only. No abstract was deposited, so no concentration, infiltration ratio or oxidative-potential value is asserted. The title indicates a paired indoor-outdoor assessment of firework-influenced PM2.5 on a residential academic campus, covering concentration, physicochemical characteristics and oxidative potential. Weakness: without the abstract neither the instrumentation nor the number of homes, nor whether indoor and outdoor samples were simultaneous, can be verified. Relevance: firework episodes are the canonical case where low-cost optical sensors saturate and the indoor-outdoor ratio drives actual dose."),
+ R(34, tier='C', basis='Lab / research instrument', sub=corpus.OCC, affil="",
+  short='Metadata only (Environmental Pollution, Crossref deposit, no abstract): vehicle-induced resuspension behaviour of elongate mineral particles from unsealed gravel roads',
+  design='Metadata only (no abstract)',
+  pm='Not recoverable from metadata; title indicates resuspended elongate mineral particles (fibre-like dust)',
+  geo='New Zealand', endpoint='Not recoverable from metadata (resuspension behaviour of elongate mineral particles)',
+  n="Metadata only. The deposit has no abstract, so no resuspension rate or concentration is asserted. The title indicates measurement or modelling of how vehicles resuspend elongate mineral particles from unsealed gravel roads; the author affiliations place the work in New Zealand. Weakness: with no abstract, the fibre identification method, vehicle speeds and any dose-relevant metric are unknown. Relevance: elongate mineral particles on gravel roads are a fibre hazard that mass-based sensing cannot flag, and the coarse resuspended fraction is exactly where optical low-cost monitors undercount."),
+]

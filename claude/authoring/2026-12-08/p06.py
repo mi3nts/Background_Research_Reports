@@ -1,0 +1,24 @@
+# -*- coding: utf-8 -*-
+exec(open("authoring/2026-12-08/_src.py", encoding="utf-8").read())
+P = [
+ R(22, tier='C', basis='Satellite-fused', sub=corpus.EXPO, affil="",
+  short='Metadata only: Atmospheric Environment paper fusing multi-source satellite data for dust storms with 4DEnVar assimilation and data-driven error correction',
+  design='Metadata only (no abstract)', pm='Dust aerosol from multi-source satellite retrievals assimilated by 4DEnVar',
+  geo='Not stated', endpoint='Dust-storm aerosol analysis and forecast',
+  n="Metadata only; no abstract was available in the harvest. Per the title, multi-source satellite observations of dust storms are fused with a four-dimensional ensemble-variational (4DEnVar) assimilation scheme plus a data-driven error-correction step. No finding is asserted. Weakness: not assessable from metadata; the validation data (surface PM10, AERONET or lidar) and region are unknown. Relevance: dust episodes are where optical low-cost PM2.5 sensors under-read coarse mass; an assimilated dust field is one way to flag those periods in network QA."),
+ R(56, tier='C', sub=corpus.OCC, affil="",
+  short='Metadata only: Building and Environment study estimating total airborne bacteria in an outpatient waiting room by machine learning from air quality data',
+  design='Metadata only (no abstract)', pm='Indoor air quality variables (per title) used to predict airborne bacteria',
+  geo='Not stated', endpoint='Total airborne bacteria concentration',
+  n="Metadata only; no abstract was available in the harvest. Per the title, machine learning is used to estimate total airborne bacteria in an outpatient waiting room from routinely measured air quality data, presumably including particle counts or PM. No finding is asserted. Weakness: not assessable from metadata; which predictors (PM size bins, CO2, occupancy) carry the signal and how the culture or qPCR reference was sampled are unknown. Relevance: using cheap particle and CO2 sensors as surrogates for bioaerosol is a plausible LCS application in clinical spaces, if the model transfers beyond one room."),
+ R(90, tier='C', basis='Low-cost sensor / network', sub=corpus.OCC, affil="",
+  short='IoT PM2.5, CO2 and ventilation sensors plus active sampling and FTIR in homes, classrooms and offices feed a digital-twin AI model of airborne microplastics: reported R2 0.95; concentrations 600-1,180 particles/m3; raising AER 0.4 to 1.2 per h cut levels 39%',
+  design='Real-time sensor campaign', pm='IoT-sensor PM2.5, CO2, T, RH, air exchange rate, occupancy; airborne microplastics by low-volume active sampling, microscopy, FTIR, SEM',
+  geo='Not stated', endpoint='Prediction of indoor airborne microplastic concentration and inhalation dose',
+  n="Residential rooms, classrooms and offices were monitored with IoT-enabled sensors for PM2.5, CO2, temperature, humidity, air exchange rate and occupancy, while airborne microplastics were collected by low-volume active samplers and characterised by optical microscopy, FTIR and SEM. A digital-twin platform with AI prediction reported 96.8% accuracy (R2 0.95, RMSE 0.08). Concentrations ranged from 600 particles/m3 in homes to 1,180 in classrooms, mostly polyester and polypropylene fibres and fragments; raising air exchange from 0.4 to 1.2 per hour reduced concentration by 39% and estimated inhalation dose from 3.8 to 2.1 particles/kg/day. Weakness: sample counts, validation design and sensor models are not given, and an R2 of 0.95 on sparse filter data is implausibly high without held-out sites. Relevance: low-cost PM2.5 sensors as covariates for a non-optical particle class; the claim needs independent replication."),
+ R(88, tier='C', basis='Lab / research instrument', sub=corpus.OCC, affil="Chosun University, Korea; Chosun University, Korea",
+  short='Surface-treated balsa wood sponge as a bio-based PM2.5 filter: 76.15-79.56% PM2.5 mass-removal efficiency over three loading cycles at 2 L/min (face velocity 5.41 cm/s), pressure drop rising 48.9 to 66.1 Pa',
+  design='Materials / filtration', pm='Laboratory PM2.5 challenge aerosol; mass-removal efficiency and pressure drop',
+  geo='East Asia (Korea)', endpoint='PM2.5 filtration efficiency and pressure drop',
+  n="An aqueous surface treatment of balsa wood opened its vessel- and pit-associated porous structure: mean pit-aperture diameter was unchanged (3.47 vs 3.31 um) while two-dimensional aperture area fraction rose from 3.90% to 7.58%. At 2 L/min, an aperture-based face velocity of 5.41 cm/s, the treated sponge removed 76.15-79.56% of PM2.5 mass over three consecutive loading cycles while pressure drop rose from 48.9 to 66.1 Pa. Weakness: mass efficiency only (no size-resolved MPPS data), three cycles, one flow rate, and no comparison with a commercial medium at matched pressure drop. Relevance: indirect; about 78% efficiency is below HEPA-class media used in portable cleaners whose benefit LCS studies measure."),
+]

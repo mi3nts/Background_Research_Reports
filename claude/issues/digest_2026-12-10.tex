@@ -1,0 +1,282 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{10 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-10\;\;\textcolor{Amber}{\textbar}\;\;Entry window 10 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;18 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{18}{RECORDS IN SCOPE\\(93 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{9}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{10}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{3}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}Ultrafine particles and preterm birth across 1.53 million Iranian births: the odds ratio per IQR of pregnancy UFP climbs with severity, from 1.097 for moderate-to-late to 1.380 for extremely preterm birth, and survives adjustment for PM$_{2.5}$ and ozone.}\\[1.4mm]
+\footnotesize
+\textit{Ecotoxicol.\ Environ.\ Saf.} National registry, 1,530,521 singleton live births 2015--2017, 116,845 preterm (7.6\,\%). Per IQR of pregnancy-average UFP (7,767 particles\,cm$^{-3}$): any preterm birth aOR 1.112 (1.103--1.123), moderate-to-late 1.097 (1.086--1.107), very preterm 1.197 (1.165--1.230), extremely preterm 1.380 (1.323--1.439). Exposure--response is steep below about 15,000 particles\,cm$^{-3}$ and flattens or turns down above. A Shanghai birth-cohort study the same day ties early-pregnancy UFP to suspected developmental coordination disorder (aOR 1.17, 1.02--1.36, per 3,075\,N\,cm$^{-3}$).
+\textbf{Where it is weak:} the abstract does not say how particle number was estimated nationally in a country with almost no UFP monitoring --- that model is the whole inference --- and a severity gradient can also arise from urban referral of very early births.
+\textbf{Why it matters here:} both UFP papers rest on modelled number concentrations with IQRs of 3,000--8,000\,cm$^{-3}$; validating such surfaces needs distributed number-concentration measurement, which optical low-cost PM sensors cannot provide.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{An inverse PM$_{2.5}$ association that indicts the outcome stream.} In 992,814 severe COPD exacerbations (Korean NHIS, \textit{Chest}) short-term PM$_{2.5}$ gave OR 1.015 (1.011--1.018) before the pandemic and 0.918 (0.909--0.927) during it (ratio of ORs 0.905). The authors' own reading --- under-recording of exacerbations on high-pollution days and a shift down a nonlinear curve --- is the right one: case-crossover estimates inherit the biases of their outcome ascertainment. A Wanzhou DLNM gives cumulative AECOPD RR 1.028 (1.008--1.049), strengthened by high wind.
+
+\item \textbf{Wildfire smoke and care-seeking.} In Los Angeles after the January 2025 fires, 3.7 million Kaiser members in high-smoke, non-evacuated tracts had cardiovascular ED rates up 4.3\,\% (0.6--18.6\,\%), while evacuated tracts sought less care (\textit{EHP}).
+
+\item \textbf{Instrument physics, again.} A single-author design paper for a three-channel electrostatic TSP/PM$_{10}$/PM$_{2.5}$ monitor for open-pit mines (modelled LOD about 0.5\,$\mu$g\,m$^{-3}$, 20\,\% expanded uncertainty) shows that moving from suburban calibration aerosol to mine dust makes the TSP channel under-read about tenfold --- the electrostatic counterpart of the 3 December calibration-kernel preprint by the same author. A livestock-housing meta-analysis (111 studies) puts light-scattering monitors at 0.24--0.27 of reference in barn dust, and finds only one PM model with a same-building hold-out (adjusted $R^2$ 0.60).
+
+\item \textbf{Emissions below the optical floor.} Five China 6 light-duty vehicles tested at 1,891\,m (Kunming) changed SPN$_{10}$ in opposite directions by powertrain (diesel $-$94\,\%, petrol ICEV $+$31\,\%), with a sub-23\,nm share of 2.8--37.7\,\%. Field-tested industrial emission factors for five Chinese sectors (\textit{ESSD}) differ from literature by 1--4 orders of magnitude and give non-zero black carbon where official guidance assumes none. An Atlanta CMAQ--BenMAP upper bound for removing all on-road emissions gives 42 (30--54) avoided PM$_{2.5}$ deaths from a maximum 1\,$\mu$g\,m$^{-3}$ decrease.
+
+\item \textbf{Exposure basis (x1).} Of 12 health-side records with a recoverable exposure basis, 6 (50\,\%) rest on measured PM --- regulatory monitors (Korea, Wanzhou, Mashhad) and laboratory exposures (db/db mice, diesel exhaust) --- 4 (33\,\%) on modelled PM (both UFP birth studies, the LA fires, Atlanta) and 2 (17\,\%) on perception data (Montana clinics, UK school focus groups). No record today rests on a low-cost sensor; the closest, the livestock review, quantifies how far uncorrected light-scattering monitors under-read.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+The 3 December issue closed the previous run (4 December). This issue was built on the \textbf{11 December run} (about 01:00 UTC 12 December, 19:00 CST 11 December); scheduled runs between 5 and 10 December did not execute. Before 22:00 CST the newest buildable day is 10 December, so this run owes seven dailies, \textbf{4--10 December}, plus the W49 weekly (29 November--5 December) and the November monthly; this is the newest of the seven dailies. A cross-day candidate set (\texttt{\_xday\_1211.py}) was built before any authoring so that each record lands on its earliest day: 15 records already assigned to 4--9 December were removed here. \textbf{10 December is covered in full.}\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 18 records: nine of ten bands occupied. Burden, policy \& mitigation leads with 6 (vehicle SPN at altitude, Atlanta electrification, Mashhad trees, Ghana trends, Montana clinics, UK school gates); respiratory, neuro/mental health, mechanistic toxicology and sensing 2 each; reproductive, cardiovascular, occupational \& indoor and exposure assessment 1 each; other clinical endpoints is empty.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture: observational cohort 2 (Iran, Shanghai), and 2 each of acute (Korean case-crossover, Wanzhou DLNM), chamber / laboratory (vehicle dynamometer, electrostatic monitor), cross-sectional (two qualitative studies), review / synthesis, measurement campaign, modelling / inventory and metadata-only; 1 each of experimental toxicology (db/db mice) and interrupted time-series (LA fires). Right --- endpoints are singletons.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 5, PM$_{2.5}$ and PM$_{10}$ jointly 6, unspeciated PM or emissions 6, ultrafine 1. Right --- geography: China 5, Global / multi-region 4 (two reviews and two records with no stated location), North America 3, Middle East \& N.\ Africa 2 (both Iran), and 1 each for East Asia (Korea), Southeast Asia (Thailand), Sub-Saharan Africa (Ghana) and Europe (UK).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. In utero carries two records (Iranian UFP preterm birth, Shanghai UFP and motor outcomes); infancy/childhood two (Shanghai preschool motor outcomes, UK school gates); working-age adults two (LA fires, Montana clinic patients); older adults two (Korean COPD, Wanzhou AECOPD); adolescence none.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Burden \& policy is spread across laboratory, measurement, modelling, qualitative and metadata-only designs; the reproductive band is the Iranian cohort alone; respiratory is all acute designs (case-crossover and DLNM).}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, eight estimates from four studies. Korean severe COPD exacerbations: OR 1.015 (1.011--1.018) pre-pandemic, 0.918 (0.909--0.927) in the pandemic period (increment not stated). Iranian preterm birth per IQR (7,767\,cm$^{-3}$) UFP: aOR 1.112, 1.197 and 1.380 for any, very and extremely preterm. Shanghai suspected DCD per IQR early and mid-pregnancy UFP: 1.17 (1.02--1.36), 1.16 (1.00--1.35). Wanzhou AECOPD cumulative RR 1.028 (1.008--1.049). Increments differ; nothing is pooled.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest_2.png}
+\figcap{Percent-change scale, two estimates from one study. Los Angeles January 2025 fires, high vs minimal smoke tracts in the following week: cardiovascular ED visits $+$4.3\,\% (0.6--18.6\,\%), neuropsychiatric ED visits $+$7.7\,\% ($-$1.8 to 19.0\,\%).}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Neuro / mental health\hfill 2 records}{Deep}
+
+\paperentry{Shanghai birth cohorts: per IQR (3,075 N/cm3) early-pregnancy UFP, suspected developmental coordination disorder OR 1.17 (1.02-1.36) (n 2,145); replication n 120 Firth OR 2.06 (1.20-4.50); placental metabolites as exploratory mediators}
+{Prenatal ultrafine particle exposure and adverse motor outcomes in preschool children: Exploring potential mediation by placental metabolites and metabolic pathways.}
+{J Hazard Mater}
+{Discovery cohort (N=2,145): per IQR increase in early (3,075 N/cm3) and mid-pregnancy (3,082 N/cm3) UFP, suspected DCD odds 1.17 (95\% CI 1.02-1.36) and 1.16 (1.00-1.35). Replication (N=120, MABC-2): early-pregnancy UFP (IQR 2,421 N/cm3) associated with suspected DCD (Firth OR 2.06, 1.20-4.50), manual dexterity (1.81, 1.09-3.83) and balance impairment (2.34, 1.16-6.45). Exploratory mediation implicated placental carbohydrate, lipid and nucleotide metabolism. Weakness: outcomes are questionnaire or test thresholds, not diagnoses; the replication is 120 children with wide CIs; the UFP model and its validation are not described in the abstract; mid-pregnancy lower bound touches 1. Relevance: trimester-resolved UFP contrasts of \textasciitilde{}3,000 N/cm3 are within the between-site spread a modest urban particle-number network can measure directly.}
+{10.1016/j.jhazmat.2026.144478}
+
+\paperentry{Metadata only: diesel exhaust exposure impairs hippocampus-dependent memory and adult neurogenesis in an ApoE-dependent manner (Environmental Pollution)}
+{Diesel Exhaust Exposure Impairs Hippocampus-Dependent Memory and Adult Neurogenesis in an ApoE-Dependent Manner}
+{Environmental Pollution}
+{\textsc{metadata only.} Metadata only; no abstract was available from Crossref at issue time, so no finding is asserted. The title reports an animal or laboratory study in which diesel exhaust exposure impaired hippocampus-dependent memory and adult neurogenesis with the effect depending on ApoE genotype. Exposure concentration, particle size distribution, duration, species and sample size are unknown. Weakness: cannot be appraised until the full record is available; diesel exhaust studies routinely use concentrations far above ambient. Relevance: a gene-environment interaction with ApoE would make ultrafine and traffic-particle exposure resolution in cognitive cohorts more important; revisit when the abstract posts.}
+{10.1016/j.envpol.2026.129730}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Cardiovascular \& metabolic\hfill 1 record}{Teal}
+
+\paperentry{January 2025 LA fires, 3.7 million Kaiser Permanente members: in high-smoke non-evacuated tracts cardiovascular ED rates +4.3\% (0.6-18.6\%), neuropsychiatric +7.7\% (-1.8 to 19.0\%); respiratory inpatient visits rose; care-seeking fell in evacuated tracts}
+{Healthcare Utilization Following the 2025 LA Fires: Wildfire Smoke Exposure and Evacuation Impacts}
+{Environmental Health Perspectives}
+{Electronic records of 3.7 million KPSC members (median age 42) were analysed with a two-stage interrupted time-series across four tract categories for 7-13 January 2025: minimal, moderate and high wildfire PM$_{2.5}$ (HYSPLIT trajectories plus monitors) and evacuated. In high-smoke tracts cardiovascular ED rates rose 4.3\% (95\% CI 0.6-18.6\%) and neuropsychiatric 7.7\% (-1.8 to 19.0\%); cardiovascular inpatient rates 5.3\% (-1.2 to 17.2\%). Respiratory admissions rose from the first day only in high-smoke tracts. Evacuated tracts showed reduced care-seeking overall, with opposite directions in the Eaton and Palisades zones. Weakness: exposure is three ordinal tract bins for one week; urban-fire smoke from burning structures differs chemically from vegetation smoke; wide, asymmetric intervals. Relevance: LA's dense PurpleAir coverage could have replaced trajectory bins with measured tract-level smoke PM$_{2.5}$.}
+{10.1021/ehp.6c00717}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Respiratory \& allergic\hfill 2 records}{Sky}
+
+\paperentry{Korean NHIS case-crossover, 1.43 million COPD patients, 992,814 severe exacerbations 2010-2022: PM$_{2.5}$ OR 1.015 (1.011-1.018) pre-pandemic vs 0.918 (0.909-0.927) in the pandemic; ratio of ORs 0.905 (0.895-0.914)}
+{Changes in the Association Between Ambient Particulate Matter and Severe COPD Exacerbations During the COVID-19 Pandemic: A Nationwide Case-Crossover Study.}
+{Chest}
+{Nationwide time-stratified case-crossover in the Korean National Health Insurance database: 1,429,909 COPD patients with 992,814 severe exacerbations (ED or admission with systemic corticosteroid or antibiotic). Pre-pandemic, higher short-term PM$_{2.5}$ raised exacerbation odds (OR 1.015, 95\% CI 1.011-1.018; increment not stated in the abstract). In the pandemic period the association reversed (OR 0.918, 0.909-0.927; ratio of ORs 0.905, 0.895-0.914); the PM$_{10}$ ratio of ORs was 0.990 (0.986-0.995). Period differences were larger in older, more comorbid patients and those with prior severe events. Weakness: the authors themselves point to differential under-recording of exacerbations on high-pollution days during the pandemic and to a shift down a nonlinear concentration-response curve; an inverse PM$_{2.5}$ OR is implausible as biology and flags outcome ascertainment, not exposure. Relevance: case-crossover estimates are only as good as the outcome stream; exposure precision from denser sensing cannot repair it.}
+{10.1016/j.chest.2026.12.008}
+
+\paperentry{Wanzhou, Chongqing 2018-2022 AECOPD admissions, DLNM: cumulative PM$_{2.5}$ RR 1.028 (1.008-1.049), peak lag 7 RR 1.010 (1.002-1.018); NO$_2$ lag 0-4 1.056 (1.012-1.101); high wind strengthened PM associations, rainfall weakened them}
+{Associations between ambient air pollution and AECOPD hospitalization: modification by meteorological factors}
+{BMC Pulmonary Medicine}
+{Daily AECOPD hospitalisations in Wanzhou District, Chongqing, 2018-2022 were linked to district air pollution and meteorology in DLNMs, with quantile g-computation for the mixture. PM$_{2.5}$ associations were delayed, peaking at lag 7 (RR 1.010, 95\% CI 1.002-1.018), with cumulative RR 1.028 (1.008-1.049); SO$_2$ cumulative 1.044 (1.015-1.075); NO$_2$ strongest at lag 0-4 (1.056, 1.012-1.101). High wind speed strengthened PM$_{2.5}$ and PM$_{10}$ associations and rainfall weakened them. The increment per RR is not stated in the abstract. Weakness: a single district time-series with an unstated number of admissions, multiple lags and modifiers tested without correction, and wind modification that may reflect dust composition rather than susceptibility. Relevance: wind-modified PM effects are a composition signal that collocated LCS with size resolution (PM$_{1}$/PM$_{10}$ ratio) could separate.}
+{10.1186/s12890-026-05126-w}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 1 record}{Sage}
+
+\paperentry{1.53 million Iranian singleton births 2015-2017: per IQR (7,767 particles/cm3) pregnancy UFP, OR 1.112 (1.103-1.123) preterm birth, 1.197 (1.165-1.230) very preterm, 1.380 (1.323-1.439) extremely preterm; robust to PM$_{2.5}$/O$_3$ adjustment}
+{Associations of prenatal ultrafine particle exposure with preterm birth and its subtypes: Findings from a national birth cohort in Iran.}
+{Ecotoxicol Environ Saf}
+{National registry cohort of 1,530,521 singleton live births in Iran (2015-2017) with 116,845 preterm births (7.6\%). Per IQR (7,767 particles/cm3) of pregnancy-average UFP the adjusted OR was 1.112 (95\% CI 1.103-1.123) for any preterm birth, 1.097 (1.086-1.107) moderate-to-late, 1.197 (1.165-1.230) very preterm and 1.380 (1.323-1.439) extremely preterm; estimates held after adding PM$_{2.5}$ and/or ozone. Exposure-response was steep below about 15,000 particles/cm3 and plateaued or declined above. Weakness: the abstract does not describe how UFP number was estimated nationally for a country with almost no UFP monitoring, which is the crux; a gradient that increases with severity can also reflect urban referral patterns for very early births. Relevance: national UFP surfaces need number-concentration ground truth that only distributed condensation or diffusion-charger sensing can supply.}
+{10.1016/j.ecoenv.2026.121170}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Mechanistic toxicology\hfill 2 records}{Violet}
+
+\paperentry{db/db type 2 diabetic mice, intratracheal ambient PM$_{2.5}$ 5 mg/kg x 3 days (n 10 vs 10): higher serum 3-hydroxybutyrate; hepatic RNA-seq points to lipid metabolism, 43 genes correlated with ketone level (|r| 0.56-0.76)}
+{Ambient Fine Particulate Matter Exacerbates Ketogenesis in a Mouse Model of Type 2 Diabetes.}
+{Biomed Environ Sci}
+{Twenty 18-week-old male BKS db/db mice received intratracheal ambient PM$_{2.5}$ suspension (5 mg/kg in 50 uL) or PBS once daily for three days (n=10 per group). Within 24 h of the last dose, serum 3-hydroxybutyrate was higher in the PM$_{2.5}$ group (effect size not given in the abstract). Hepatic RNA-seq separated groups, with differentially expressed genes enriched in lipid metabolism; 43 genes (16 positive, 27 negative) correlated with ketone level at |r| 0.56-0.76 across fatty-acid oxidation, lipogenesis, lipid transport, glucose metabolism and inflammation. Weakness: bolus instillation at 5 mg/kg is orders of magnitude above any ambient inhaled dose; one sex, one strain, n=10, correlational transcriptomics without functional confirmation. Relevance: provides a mechanism for short-term PM$_{2.5}$-DKA associations that daily sensor-resolved exposure series could test in people.}
+{10.3967/bes2026.059}
+
+\paperentry{Systematic review of human PM$_{2.5}$ metabolomics: 34 of 1,252 records from five countries; recurrent alterations in lipid, amino-acid, energy and oxidative-stress metabolism linked to CVD, COPD, T2D, dementia, liver and reproductive outcomes; no quantitative synthesis}
+{Metabolomic signatures and biological pathways associated with PM(2.5) exposure and health outcomes: a systematic review.}
+{Front Public Health}
+{PubMed, Embase and Scopus were searched to April 2026; 34 human observational or interventional metabolomics studies from five countries met inclusion out of 1,252 records. Two reviewers screened, extracted and rated risk of bias. Reported PM$_{2.5}$-associated changes clustered in lipid, amino-acid, energy and oxidative-stress domains, consistent with oxidative stress, mitochondrial dysfunction, lipid remodelling and systemic inflammation, and were studied against cardiovascular disease, COPD, type 2 diabetes, dementia, liver disease and reproductive outcomes. Weakness: descriptive synthesis only; heterogeneity in platform, specimen and exposure assessment precludes pooling, and replication of individual metabolites across studies is not reported. Relevance: metabolomic panels are only interpretable against well-resolved exposure; personal or dense-network PM$_{2.5}$ would reduce the exposure misclassification that blurs these signatures.}
+{10.3389/fpubh.2026.1949204}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 1 record}{Clay}
+
+\paperentry{Dilution sampling + online monitors at five Chinese industrial sectors: hourly EFs for PM$_{10}$, PM$_{2.5}$, PM$_{1}$, BC, NOx, SO$_2$, CO deviate from literature by 1-4 orders of magnitude; BC EFs 3.2e-6 to 4.7e-2 g/kg vs official default of zero; BC/PM$_{2.5}$ 0.0136 cement, 0.0104 iron and steel}
+{Field-tested emission factors and temporal allocation factors for air pollutants emitted from industrial sources in China}
+{Earth system science data}
+{A dilution sampling system with online instruments gave 1-hour resolved concentrations of PM$_{10}$, PM$_{2.5}$, PM$_{1}$, BC, NOx, SO$_2$ and CO from cement, pharmaceutical, glass, textile, and iron and steel plants. Product- and fuel-based emission factors and sector-specific hourly allocation factors were derived (ESSD data paper). Measured EFs differed from literature values by 1-4 orders of magnitude; BC EFs spanned 3.2e-6 to 4.7e-2 g/kg against an official guideline default of zero for most industrial categories. BC/PM$_{2.5}$ ratios of 0.0136 (cement) and 0.0104 (iron and steel) were lower than literature, implying overestimated industrial BC. PM$_{2.5}$ emissions with the new EFs differed from the activity-adjusted 2024 MEIC. Weakness: plant count per sector and representativeness are not given in the abstract. Relevance: hourly allocation factors determine when industrial plumes hit downwind sensor networks, and so the source signal those networks can attribute.}
+{10.5194/essd-18-9535-2026}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 2 records}{Amber}
+
+\paperentry{Three-channel electrostatic (corona charger + impactors + Faraday-cup) TSP/PM$_{10}$/PM$_{2.5}$ monitor for an open-pit mine: 3-sigma LOD \textasciitilde{}0.5 $\mu$g\,m$^{-3}$, expanded uncertainty \textasciitilde{}20\% (k=2) modelled; coarsening to mine dust makes the TSP channel under-read about tenfold}
+{Design, Modelled Performance and Field Durability of a Three-Channel Electrostatic Aerosol Mass Monitor for an Open-Pit Mine}
+{Aerosol Science and Engineering}
+{Single-author design and modelling paper for a real-time three-fraction particle monitor for deep open-pit mines: unipolar corona charger, two impaction stages (design cut-points 2.46 and 11.10 um), Faraday-cup electrometry and cellular telemetry. Corona onset was near 2.1 kV (negative) and 2.5 kV (positive), stable at 30-70\% RH below 50 C. A response model built from published charger and electrometer characterisations gives 3-sigma detection limits near 0.5 $\mu$g\,m$^{-3}$ per channel and about 20\% expanded uncertainty (k=2). Because charge scales roughly with d\textasciicircum{}2 and mass with d\textasciicircum{}3, calibration is size-distribution specific: moving from suburban calibration aerosol to mine dust makes the TSP channel under-read by about an order of magnitude; line settling removes particles above \textasciitilde{}11 um. Weakness: performance is modelled, not measured against a gravimetric reference in the mine. Relevance: the same size-dependence caveat governs optical LCS calibrations transferred between aerosol types.}
+{10.1007/s41810-026-00439-z}
+
+\paperentry{Multivariate Birnbaum-Saunders ARMA model with exogenous terms for cross-correlated, right-skewed PM$_{2.5}$ series across stations; EM estimation matches direct ML at a fraction of the cost; applied to two monitoring networks}
+{A multivariate Birnbaum-Saunders autoregressive moving average model with application to air pollution concentration data}
+{Stochastic Environmental Research and Risk Assessment}
+{Proposes a multivariate Birnbaum-Saunders autoregressive moving average model (MBSARMA) with exogenous covariates for jointly modelling positive, right-skewed PM$_{2.5}$ series from several stations of one network, so that cross-station correlation is used rather than discarded by station-by-station models. Parameters are estimated by an EM algorithm with closed-form updates of the shape and correlation matrix; Monte Carlo shows bias and MSE falling with sample size and EM reaching the direct-maximisation log-likelihood at lower cost. Two real PM$_{2.5}$ applications are presented, one with three stations. Weakness: forecasting skill against standard benchmarks is not quantified in the abstract and locations are not named. Relevance: a skewed-distribution joint model is a natural fit for dense LCS networks where inter-node correlation is high and data are strictly positive.}
+{10.1007/s00477-026-03413-w}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 1 record}{Amber}
+
+\paperentry{Systematic review + meta-analysis, 111 livestock-housing studies 2005-2025: pooled indoor GM PM$_{10}$ 773 $\mu$g\,m$^{-3}$ (PI 76-7,849), PM$_{2.5}$ 88 (13-613); light-scattering monitors read 0.24-0.27 of reference; only one model with same-building hold-out (adj R2 0.60), none externally validated}
+{Invited Review—Digital Air-Quality Management in Livestock Housing: PM/Dust Benchmarks, Monitoring, and Control}
+{Animals}
+{Invited review and meta-analysis of 111 studies (Scopus, Web of Science, 2005-2025). Pooled indoor geometric means were 773 $\mu$g\,m$^{-3}$ PM$_{10}$ (95\% prediction interval 76-7,849) and 88 $\mu$g\,m$^{-3}$ PM$_{2.5}$ (13-613), low certainty. Cage-free/aviary laying-hen housing had a descriptive PM$_{10}$ ratio of 4.46 versus cages (1.66 in a restricted two-study comparison). Light-scattering monitors read 0.24-0.27 of reference, with a separate internal-filter correction factor of 1.29; bias, RMSE and limits of agreement were unavailable. Of eight model evaluations only one used an independent same-building hold-out (adjusted R2 0.60), none external farm validation. Filtration and wet/spray interventions gave descriptive 48-57\% reductions, very low certainty. Weakness: extreme heterogeneity and descriptive pooling. Relevance: a four-fold optical under-read in coarse agricultural dust is the strongest number yet against uncorrected LCS use in barns.}
+{10.3390/ani16243947}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 6 records}{Coral}
+
+\paperentry{Five China 6 light-duty vehicles, WLTC cold start, low altitude vs Kunming (1,891 m): SPN10 -94\% for diesel but +31\% for petrol ICEV at altitude; sub-23 nm fraction 2.8-37.7\%; N2O +41 to +146\% for electrified powertrains}
+{Simultaneous characterisation of solid particle number (SPN(10) and SPN(23)) and gaseous emission factors from China 6 light-duty vehicles across powertrain categories.}
+{J Hazard Mater}
+{Five China 6 light-duty vehicles (petrol ICEV, diesel, parallel and series hybrid, range-extender) were tested on WLTC cold starts in low-altitude laboratories and in Kunming at 1,891 m. Altitude changed SPN10 in opposite directions: diesel 94.0\% lower (contrary to real-driving studies), petrol ICEV 31.0\% higher. The sub-23 nm share ranged 2.8-37.7\% and rose for the diesel from 22.1 to 32.8\%. CO increased for every powertrain at altitude, concentrated in the low-speed phase; N2O rose 41-146\% for electrified powertrains; only the series hybrid had lower NOx (-9.4\%). Weakness: one vehicle per category and unmonitored DPF soot loading, which can by itself explain the diesel reversal. Relevance: the move to a 10 nm cut-point in Euro 7 / China 7 widens the gap between regulatory particle number and what optical PM sensors see (essentially nothing below \textasciitilde{}300 nm).}
+{10.1016/j.jhazmat.2026.144353}
+
+\paperentry{58 interviews (41 patients, 17 providers) at Montana community health centres serving persistent-poverty rural areas: patients and providers disagree on heat and wildfire-smoke risk framing and mitigation feasibility; CHCs are a trusted but unused channel}
+{Perspectives about Extreme Heat, Wildfire Smoke and Environmental Cancer Risks from Patients and Providers in Rural Persistent Poverty Areas in Montana.}
+{Cancer Epidemiol Biomarkers Prev}
+{Qualitative analysis of interviews with 41 patients and 17 providers at community health centres serving rural persistent-poverty areas of Montana, with substantial Native American representation and a subset of outdoor workers. Patients and providers diverged on trusted information sources, on whether smoke and heat are acute or chronic threats, and on whether recommended mitigation (filtration, staying indoors) is feasible in under-resourced settings. Patients named the clinics as trusted sources; providers rarely did. No exposure was measured and no outcome quantified. Weakness: a convenience sample of 58, predominantly female, with no measure of actual smoke exposure or behaviour; findings are hypothesis-generating only. Relevance: in rural smoke-affected areas with sparse regulatory monitors, clinic-sited low-cost sensors could pair the trusted channel with local data.}
+{10.1158/1055-9965.epi-26-1064}
+
+\paperentry{Five urban tree species in Mashhad, Iran (four urban + one industrial site, five months, PM$_{2.5}$ 21.8-47.4 $\mu$g\,m$^{-3}$): all "sensitive" by APTI (<10); PM$_{2.5}$ negatively associated with APTI; Pinus eldarica best by API (75-81\%)}
+{Criteria air pollutants based on air pollution tolerance and anticipated performance index}
+{Next Sustainability}
+{Leaves of five urban tree species (Pinus eldarica, Platanus orientalis, Morus alba, Robinia pseudoacacia, Fraxinus excelsior) were sampled at four urban and one industrial site in Mashhad over five months while SO$_2$, NO$_2$, CO, PM$_{2.5}$ and PM$_{10}$ were monitored; PM$_{2.5}$ ranged 21.8-47.4 $\mu$g\,m$^{-3}$. Morus alba had the highest APTI and Fraxinus the lowest; PM$_{2.5}$ had a significant negative effect on APTI. By API, Pinus eldarica scored 75-81\% ('very good' to 'excellent'); Robinia and Fraxinus were 'not recommended'. All species fell in the 'sensitive' APTI class. Weakness: five sites, no effect sizes or uncertainty in the abstract, and APTI/API are composite indices with weak validation against actual particle removal. Relevance: species selection for urban PM mitigation is the kind of intervention a sensor network could evaluate before and after planting.}
+{10.1016/j.nxsust.2026.100624}
+
+\paperentry{Metadata only: trends and mitigation approaches for air pollution in Ghana urban areas (Aerosol Science and Engineering)}
+{Air Pollution in Ghana's Urban Areas: An Examination of Trends and Mitigation Approaches}
+{Aerosol Science and Engineering}
+{\textsc{metadata only.} Metadata only; no abstract was available at issue time, so no finding is asserted. The title indicates a review or data synthesis of air-pollution trends and mitigation approaches in Ghana's urban areas, likely Accra and Kumasi. Which monitoring sources are used (EPA Ghana reference sites, the AirQo/PurpleAir and Clarity low-cost deployments, or satellite products) cannot be determined. Weakness: unappraisable without the text. Relevance: Ghana is one of the West African settings where published PM trends rest heavily on low-cost sensor networks; the record will matter if it reconciles those with the few reference sites.}
+{10.1007/s41810-026-00443-3}
+
+\paperentry{Atlanta upper-bound on-road emission removal, CMAQ August 2019 + BenMAP: max MDA8 O$_3$ 70 to \textasciitilde{}60 ppb, PM$_{2.5}$ -1.0 $\mu$g\,m$^{-3}$ max; 42 (30-54) avoided PM$_{2.5}$ deaths and 53 (37-68) ozone deaths; about USD 964 million}
+{Air Quality and Health Implications of On-Road Emission Removal in Atlanta, Georgia: An Upper-Bound Electrification Scenario}
+{ACS ES\&T Air}
+{CMAQ simulations for August 2019 with on-road emissions removed (an upper-bound electrification sensitivity) were fed into BenMAP for seven age groups. Maximum spatial MDA8 ozone fell from 70 to about 60 ppb and maximum 24-h PM$_{2.5}$ by about 1.0 $\mu$g\,m$^{-3}$. Estimated avoided premature deaths were 53 (95\% CI 37-68) for ozone and 42 (30-54) for PM$_{2.5}$, monetised at about USD 964 million, with about USD 252,000 for morbidity. Benefits concentrated near interstates and within the metropolitan area; older adults gained most in mortality, children in ozone ED visits. The 2020 lockdown ozone change at AQS monitors was directionally consistent. Weakness: one summer month extrapolated, no upstream power-sector emissions, CIs reflect only concentration-response uncertainty. Relevance: near-road PM$_{2.5}$ gradients of \textasciitilde{}1 $\mu$g\,m$^{-3}$ are within the reach of a corrected LCS network but below a single sensor's uncertainty.}
+{10.1021/acsestair.6c00114}
+
+\paperentry{UK school air-quality training plus two focus groups (n 27 teachers, parents, active-travel experts, young people): knowledge of traffic-pollution risk to children translated into compassionate action when paired with locally co-constructed solutions}
+{Air Quality Around Schools: Using Psychologically Informed Methods to Promote Eco-compassion}
+{UEL Research Repository (University of East London)}
+{Educational-psychology study (institutional repository): 27 teachers, parents, active-travel experts, young people and children received training on school-run traffic pollution (citing reports of up to 300\% higher fine particles at drop-off), then joined two focus groups a month apart and co-designed local solutions. Reflexive thematic analysis found participants distinguished knowing about ecological threats from grasping their personal relevance; greater understanding accompanied self-reported compassionate actions to improve air quality for children. Weakness: 27 self-selected participants, no exposure or behaviour measurement, no control group, outcomes self-reported. Relevance: school-gate low-cost sensors are a common engagement tool; this frames how their data might drive behaviour, but provides no evidence that it does.}
+{10.15123/rtme-br77}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{10 December 2026}, single day (Thursday). Harvester legs: \textbf{PubMed} health \textbf{19}, sensing \textbf{1}; \textbf{Europe PMC} \textbf{36}; \textbf{Crossref by ISSN} \textbf{74}; arXiv and the OpenAlex HTTP harvester not run (known dead: created-date filter 403, arXiv date range empty). 113 unique after cross-source dedupe, 0 already carried $\rightarrow$ 113. PubMed connector (EDAT 4--10 December, health and instrumentation axes, 90 PMIDs; \texttt{\_conn\_1211.py}) bucketed 10 to 10 December, 0 appended. \textbf{OpenAlex publication-date leg} (\texttt{\_oa\_1204.py}; sensing 4 of 4, health 46 of 46 hits) $\rightarrow$ 13 appended after an off-topic title screen (33 dropped) $\rightarrow$ 126. Cross-day set (\texttt{\_xday\_1211.py}): 15 earlier-day duplicates removed $\rightarrow$ \textbf{111 screened}. Abstracts: efetch filled 15 of 15; Crossref deposits without abstracts (mostly Elsevier) were screened on metadata. A medRxiv epidemiology sweep for 4--10 December added nothing new.
+\textbf{18 admitted}, \textbf{93 rejected} with logged reasons (\texttt{\_rej\_1211\_10.py}; the HEI report on Australian bushfires and perinatal health, PMID 43164706, was withdrawn after the DOI gate failed: it carries no DOI; recheck later); most rejections are off-scope Crossref ISSN-leg records (instrumentation journals outside aerosol work, climate and gas-phase chemistry, infection-control aerosols). Affiliations from PubMed XML and Crossref (\texttt{\_aff\_1120b.py}) for 11 of 18 records. Trial watch for 4--10 December is carried in the W49 weekly and the next rollup.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}

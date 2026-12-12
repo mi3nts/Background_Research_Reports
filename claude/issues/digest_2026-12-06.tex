@@ -1,0 +1,221 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{6 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-06\;\;\textcolor{Amber}{\textbar}\;\;Entry window 6 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;10 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{10}{RECORDS IN SCOPE\\(22 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{6}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{6}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}Every singleton birth in Scotland, 2009--2018: per IQR of prenatal PM$_{2.5}$ the odds that an infant is dispensed amoxicillin in the first year rise by 13\,\% (aOR 1.13, 1.12--1.14) and phenoxymethylpenicillin by 17\,\% (1.17, 1.13--1.21).}\\[1.4mm]
+\footnotesize
+\textit{medRxiv} preprint (Akaraci, Hardelid and colleagues, UCL Great Ormond Street Institute of Child Health). A linked administrative cohort of 524,710 births assigned annual-mean PM$_{2.5}$ at the maternal postcode at delivery, weighted by the number of pregnancy months in each calendar year. Dispensing counts move with the odds: aIRR 1.11 (1.10--1.12) for amoxicillin and 1.19 (1.14--1.23) for phenoxymethylpenicillin. Antibiotic dispensing stands in for infant respiratory infection.
+\textbf{Where it is weak:} not peer reviewed; the IQR in $\mu$g\,m$^{-3}$ is not given in the abstract; one delivery postcode and calendar-year means ignore mobility and trimester timing; Scottish PM$_{2.5}$ contrasts track urbanicity and practice-level prescribing, which can produce associations of this size without a causal path.
+\textbf{Why it matters here:} the intervals are narrow because $n$ is large, not because exposure is resolved; at Scottish concentrations the whole contrast sits within the error of an annual-mean surface, which is the case for densified, calibrated low-cost networks feeding birth-cohort exposure assignment.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Community-sited low-cost network, Detroit.} A \textit{J.\ Thorac.\ Dis.} methods paper (Henry Ford Health) describes co-designing a monitor network around an automotive plant in a majority-Black city: hierarchical siting on pollution history, asthma burden, social vulnerability and density, then community-redrawn boundaries and data-sharing partners that took the network from 30 planned to 52 monitors of two low-cost types. No sensor performance or PM data yet; merging two sensor types and partner networks makes inter-network harmonisation the next problem.
+
+\item \textbf{PM$_{2.5}$ nitrate, light at night and COPD.} In the Yinzhou cohort (30,108 adults, 880 incident COPD; \textit{JESEE}) the top versus bottom quartile of modelled PM$_{2.5}$ nitrate gave HR 1.33 (1.07--1.65) and outdoor light at night 1.26 (1.02--1.56), with no interaction in the primary analysis. Both exposures are urban gradients from satellite-derived models, so the constituent signal is not separable from urbanicity.
+
+\item \textbf{Breast cancer subtype and a thin perioperative literature.} A Georgia Cancer Registry case-only analysis (43,142 cases) gives OR 1.11 (1.02--1.21) for triple-negative versus other subtypes per 5\,$\mu$g\,m$^{-3}$ tract PM$_{2.5}$, without modification by race or rurality. A meta-analysis of air pollution and post-surgical outcomes in lung cancer pools PM$_{2.5}$ at HR 1.031 (1.016--1.047), but from five studies, 75\,\% of effects from one Korean cohort, $I^2$ 98.8\,\% overall and unharmonised increments.
+
+\item \textbf{Reviews and a MENA evidence map.} A SWiM synthesis of childhood asthma in the Middle East and North Africa (30 datasets, 16 countries) finds 17 of 21 testable datasets adverse (81\,\%, binomial $p$ 0.007) but only four top-tier studies, and no usable paediatric data for Yemen, Sudan, Bahrain or Kuwait. Narrative reviews on acne and on climate and non-communicable disease in India, a Xizang household-energy survey, and a metadata-only Oslo tire-wear PM$_{10}$ apportionment complete the day.
+
+\item \textbf{Exposure basis (x1).} Of the 4 health-side records with a recoverable exposure basis, 3 (75\,\%) rest on modelled or satellite-fused PM (Scottish births, Yinzhou, Georgia) and 1 (25\,\%) on a proxy (Xizang household energy); none on measured PM. The one low-cost-sensor record (Detroit) is a network-design paper with no exposure data yet, so no health estimate today rests on a low-cost network.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+The 3 December issue closed the previous run (4 December). This issue was built on the \textbf{11 December run} (about 01:00 UTC 12 December, 19:00 CST 11 December); no scheduled run reached the device between 4 and 11 December. Before 22:00 CST the newest buildable day is 10 December, so this run owes the seven dailies \textbf{4--10 December}, the W49 weekly (29 November--5 December) and the November monthly. \textbf{6 December (Sunday) is covered in full.} A cross-day candidate set over 4--10 December was built first (\texttt{\_xday\_1211.py}); 7 records already assigned to 4--5 December were removed here.\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 10 records: six of ten bands occupied. Other clinical endpoints 3 (Georgia breast cancer, lung-cancer surgery meta-analysis, acne review); respiratory \& allergic 2 (Yinzhou COPD, MENA asthma); exposure assessment 2 (Detroit network, Oslo tire wear); reproductive \& developmental, occupational \& indoor, and burden \& policy 1 each. No sensing, cardiovascular, neuro or mechanistic records today.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture: review / synthesis 4, observational cohort 2, cross-sectional 2 (the Georgia case-only analysis and the Xizang survey), measurement campaign 1 (Detroit network), metadata-only 1. Right --- all 10 endpoints are singletons.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 4, unspeciated PM or emissions 4, PM$_{10}$ only 1 (Oslo), PM$_{2.5}$ and PM$_{10}$ jointly 1. Right --- geography: Europe 2 (Scotland, Oslo), China 2 (Ningbo, Xizang), North America 2 (Detroit, Georgia), Global / multi-region 2 (two reviews), and 1 each for Middle East \& N.\ Africa and South Asia.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. In utero carries one record (Scottish prenatal PM$_{2.5}$); infancy/childhood two (Scottish infant antibiotics; MENA asthma); working-age adulthood three (Yinzhou COPD, Georgia breast cancer, lung-cancer surgery). No adolescent or older-adult-specific record today.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Reviews spread across other clinical, respiratory and burden bands; the two cohorts sit in reproductive and respiratory; exposure assessment holds the only measurement-campaign and metadata-only records.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, six estimates from four studies. Scottish births (preprint), per IQR prenatal PM$_{2.5}$: amoxicillin aOR 1.13 (1.12--1.14) and aIRR 1.11 (1.10--1.12); phenoxymethylpenicillin aOR 1.17 (1.13--1.21). Yinzhou incident COPD, nitrate quartile 4 vs 1: HR 1.33 (1.07--1.65). Georgia case-only, TNBC vs other subtypes per 5\,$\mu$g\,m$^{-3}$ PM$_{2.5}$: OR 1.11 (1.02--1.21). Lung-cancer surgery meta-analysis, pooled PM$_{2.5}$ with unharmonised increments: HR 1.031 (1.016--1.047). Increments and endpoints differ; nothing is pooled.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Respiratory \& allergic\hfill 2 records}{Sky}
+
+\paperentry{Yinzhou cohort (Ningbo), 30,108 adults, 880 incident COPD over 157,595 person-years: highest vs lowest quartile nitrate HR 1.33 (1.07-1.65), outdoor light at night HR 1.26 (1.02-1.56); no additive or multiplicative LAN x PM interaction in the primary analysis}
+{Outdoor light at night, air pollution, and risk of chronic obstructive pulmonary disease: a prospective cohort study in China}
+{Journal of Exposure Science \& Environmental Epidemiology}
+{30,108 participants of the Yinzhou population cohort were followed for 157,595 person-years (880 incident COPD from linked medical records). PM$_{2.5}$ came from MODIS AOD models and constituents from a four-dimensional spatiotemporal deep forest model; outdoor light at night (LAN) from satellite imagery. Top versus bottom quartile: nitrate HR 1.33 (95\% CI 1.07-1.65), LAN HR 1.26 (1.02-1.56). Associations with most pollutants were non-linear; no additive or multiplicative interaction appeared in median-split joint analyses, with possible multiplicative interaction for sulfate and chloride only in tertile sensitivity analyses. Weakness: constituents from one model are collinear with each other and with LAN (both urban gradients), so the nitrate signal is not separable from urbanicity; quartile contrasts give no slope. Relevance: constituent-resolved cohort estimates rest entirely on modelled speciation that no LCS can check.}
+{10.1038/s41370-026-01006-x}
+
+\paperentry{MENA paediatric asthma and air pollution/climate synthesis (SWiM, not pooled), 31 records / 30 datasets / 16 countries: 17 of 21 testable datasets adverse (81\%, 95\% CI 60-92\%, binomial p 0.007); PM and dust 8 positive, 3 null; only 4 top-tier studies}
+{Childhood Asthma, Air Pollution and Climate in the Middle East and North Africa: A Systematic Review}
+{AlQalam Journal of Medical and Applied Sciences}
+{Systematic review of children under 18 in MENA countries, synthesised without meta-analysis (SWiM, PRISMA 2020) using effect-direction and harvest plots and an exact binomial test across independent datasets. 31 records (30 datasets) from 16 countries; Iran and Palestine 5 each. Of 21 datasets with a testable direction, 17 reported an adverse association (81\%; 95\% CI 60-92\%; p 0.007), attenuating to 17/24 (p 0.064) when mixed results were counted as non-positive. PM and dust events: 8 positive, 3 null. Only four studies met the highest evidence tier. Weakness: vote counting ignores magnitude and precision; designs are mostly single-city ecological or cross-sectional with incommensurate exposure metrics. Relevance: names the monitoring gap directly; Yemen, Sudan, Bahrain and Kuwait have no usable paediatric data, and dust-affected cities need harmonised time series that sparse reference networks cannot supply.}
+{10.54361/ajmas.261214}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 1 record}{Sage}
+
+\paperentry{524,710 Scottish singleton births 2009-2018 (medRxiv): per IQR prenatal PM$_{2.5}$, infant amoxicillin dispensing aOR 1.13 (1.12-1.14), aIRR 1.11 (1.10-1.12); phenoxymethylpenicillin aOR 1.17 (1.13-1.21), aIRR 1.19 (1.14-1.23)}
+{Prenatal Exposure to Ambient Fine Particulate Matter and Antibiotic Dispensing for Infant Respiratory Infections: A National Birth Cohort Study}
+{medRxiv}
+{Preprint, not peer reviewed. All singleton births in Scotland 2009-2018 were linked to national prescribing and environmental data (524,710 births in the analytic cohort). Annual-mean PM$_{2.5}$ at the maternal postcode at delivery was weighted by the number of pregnancy months in each year. Per IQR increase, the adjusted odds of any first-year amoxicillin dispensing were 1.13 (95\% CI 1.12-1.14) and the adjusted rate ratio 1.11 (1.10-1.12); for phenoxymethylpenicillin aOR 1.17 (1.13-1.21) and aIRR 1.19 (1.14-1.23). Weakness: the IQR in µg/m³ is not stated in the abstract; annual means at a single delivery postcode ignore residential mobility and trimester timing, and area-level PM$_{2.5}$ in Scotland tracks urbanicity and GP prescribing culture, so residual spatial confounding can produce effects of this size. Dispensing is a proxy for infection. Relevance: a national-scale health endpoint whose spatial contrast is small enough that LCS-densified exposure surfaces would sharpen it.}
+{10.64898/2026.12.04.26369666}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 2 records}{Clay}
+
+\paperentry{Community-co-designed Detroit low-cost monitor network around an automotive plant: hierarchical siting on pollution history, asthma burden, social vulnerability and density; data-sharing partners grew it from 30 planned to 52 monitors of two LCS types; resident interest 5.60 +/- 1.73 of 7}
+{Community-engaged methods for co-developing an urban air pollution monitoring network in a majority-black city facing environmental racism.}
+{Journal of thoracic disease}
+{Methods paper on co-designing a community air-monitoring network next to a large automotive manufacturing facility in majority-Black Detroit. A hierarchical geospatial approach combined historical pollution data, asthma burden, social vulnerability and population density to propose sites; community partners then redrew the project boundaries to match neighbourhood definitions and brought in existing monitoring projects willing to share data, expanding the network from 30 planned to 52 monitors of two low-cost types placed across an asthma-burden and environmental-justice gradient. A resident survey gave mean interest 5.60 (SD 1.73) on a 1-7 scale. Weakness: no sensor performance, calibration or PM data are reported; merging two LCS types and partner networks raises inter-network comparability problems the abstract does not address. Relevance: directly about distributed LCS siting; the 30-to-52 expansion via data sharing is the practical model for dense networks.}
+{10.21037/jtd-2026-2527}
+
+\paperentry{Tire-wear particle contribution to urban PM$_{10}$ in Oslo, autumn-winter transition (Environment International): metadata only}
+{Contribution of tire wear particles to urban PM$_{10}$ during autumn-winter transition: A case study from Oslo (Norway)}
+{Environment International}
+{\textsc{metadata only.} Metadata only: no abstract in the Crossref deposit. The title reports a case study of tire wear particle contributions to urban PM$_{10}$ in Oslo during the autumn-winter transition, the season when studded tyres return and road dust peaks in Nordic cities. No finding is asserted here. Weakness: design, quantification method (e.g., pyrolysis GC-MS markers or receptor modelling) and sample size are unknown. Relevance: non-exhaust coarse particles are where optical low-cost sensors under-read most, so a measured tire-wear share is a useful benchmark for interpreting LCS PM$_{10}$ during studded-tyre season.}
+{10.1016/j.envint.2026.110651}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 1 record}{Amber}
+
+\paperentry{Xizang farmers and herders, 2023 livelihood survey: clean household energy use positively associated with self-rated health, larger in low-income, biomass-reliant and high-altitude households; no PM measurement, no effect size in the abstract}
+{Study on the impact of clean energy use on the health of farmers and herders in Xizang.}
+{Frontiers in public health}
+{Cross-sectional analysis of the 2023 Xizang Livelihood Development Research survey relating household clean-energy use to the health of farmers and herders. Clean energy use was significantly and positively associated with health level, with larger associations in low-income households, those more reliant on traditional biomass, and high-altitude households; new-media exposure and social capital are proposed as mediators. The abstract gives no sample size, coefficient or interval. Weakness: energy choice tracks income, infrastructure and altitude; cross-sectional self-reported health cannot separate household air pollution from wealth; no PM or CO was measured. Relevance: high-altitude Tibetan households burning yak dung are a setting where indoor LCS deployment would convert an energy-use proxy into an exposure.}
+{10.3389/fpubh.2026.2001463}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 1 record}{Coral}
+
+\paperentry{Scoping review of climate change and non-communicable disease in India (2000-2025): air pollution one of five pathways (with heat, water scarcity, food insecurity, extreme weather); no quantitative synthesis}
+{The dual challenge: How climate change exacerbates noncommunicable diseases in India - A scoping review.}
+{Journal of family medicine and primary care}
+{Scoping review (2000-2025, peer-reviewed and grey literature, global and India-specific) charting pathways from climate change to non-communicable diseases in India, where NCDs account for over two-thirds of deaths. Five pathways were identified: rising temperature, air pollution, water scarcity, food insecurity and extreme weather, with low-income and rural populations disproportionately affected, and climate resilience poorly integrated into national NCD programmes. No counts of included studies or effect estimates are reported in the abstract. Weakness: air pollution is treated as a climate pathway without separating combustion PM (largely not climate-driven) from heat- and dust-related PM. Relevance: policy framing only; no exposure data.}
+{10.4103/jfmpc.jfmpc_243_26}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 3 records}{Slate}
+
+\paperentry{Georgia Cancer Registry case-only, 13,634 Black and 29,508 White women 2010-2017: OR for triple-negative vs other subtypes 1.11 (1.02-1.21) per 5 $\mu$g\,m$^{-3}$ 5-year-lagged tract PM$_{2.5}$; NO$_2$ per 5 ppb OR 0.98 (0.96-0.99) for ER-negative; no modification by race or rurality}
+{Ambient air pollution and subtype-specific breast cancer risk by race and rurality: findings from a population-based study.}
+{Breast Cancer Res}
+{Case-only analysis of 43,142 first primary breast cancers (13,634 non-Hispanic Black, 29,508 non-Hispanic White women) in the Georgia Cancer Registry, 2010-2017. Tract-level SEDAC 1-km PM$_{2.5}$ and NO$_2$, 5-year lagged annual means at residence at diagnosis. Per 5 µg/m³ PM$_{2.5}$ the odds of triple-negative versus other subtypes were 1.11 (95\% CI 1.02-1.21), adjusted for age, race, rurality and neighbourhood poverty; per 5 ppb NO$_2$ the odds of ER-negative disease were 0.98 (0.96-0.99). No effect modification by race or rurality. Weakness: a case-only design estimates etiologic heterogeneity, not incidence risk; residence at diagnosis stands in for the 5-year-lagged exposure; tract-level poverty adjustment leaves individual reproductive and screening factors unmeasured. Relevance: the per-5 µg/m³ increment again falls outside the pipeline's increment classes.}
+{10.1186/s13058-026-02276-x}
+
+\paperentry{Meta-analysis of post-surgical outcomes in lung cancer, 5 studies / 24 effects / n 716,249 (75\% of effects from one Korean cohort): overall HR 1.039 (0.995-1.084), I2 98.8\%, 95\% PI 0.757-1.424; PM$_{2.5}$ HR 1.031 (1.016-1.047)}
+{Ambient Air Pollution Exposure and Post-surgical Outcomes in Lung Cancer Patients: A Systematic Review and Meta-analysis.}
+{Indian J Surg Oncol}
+{Systematic review through 2025 with REML random effects, HKSJ intervals and robust variance estimation for correlated effects. Five studies contributing 24 effect sizes (n 716,249) qualified; 75\% of effects came from one nationwide South Korean cohort. Overall HR 1.039 (95\% CI 0.995-1.084), I² 98.8\%, prediction interval 0.757-1.424. Pollutant-specific: PM$_{2.5}$ HR 1.031 (1.016-1.047), SO$_2$ 1.076 (1.062-1.091), wildfire smoke 1.430 (1.410-1.450), ozone 0.924 (0.909-0.938); short-term (90-day) mortality HR 1.007 (0.971-1.044). Weakness: the authors state it themselves: five studies, one dominant cohort, increments not harmonised across studies, so the PM$_{2.5}$ pooled HR has no common unit and the prediction interval spans harm and protection. Relevance: little for sensing; it documents how thin the perioperative evidence is.}
+{10.1007/s13193-026-02638-z}
+
+\paperentry{Narrative review of environmental drivers of acne: PM$_{2.5}$, PM$_{10}$ and NO$_2$ framed as established risk factors acting through oxidative stress, barrier disruption and AhR activation; no new data}
+{The environmental dimension of acne: a comprehensive evidence synthesis from epidemiology to molecular pathogenesis.}
+{Cell Biol Toxicol}
+{Narrative evidence synthesis (Cell Biology and Toxicology) of environmental contributors to acne vulgaris: air pollutants (PM$_{2.5}$, PM$_{10}$, NO$_2$), temperature, humidity and UV, and endocrine-disrupting chemicals including PAHs. The review proposes oxidative stress, barrier impairment, inflammatory amplification and AhR activation as the mechanisms by which PM targets acne pathogenesis, and calls for exposome-framed prospective cohorts. No search strategy, effect sizes or risk-of-bias assessment are reported in the abstract. Weakness: calling PM an 'established' acne risk factor overstates an evidence base dominated by cross-sectional and time-series studies of clinic visits. Relevance: minimal for sensing; dermatological endpoints would need personal rather than ambient exposure.}
+{10.1007/s10565-026-10265-1}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{6 December 2026}, single day (Sunday). Harvester legs: \textbf{PubMed} health \textbf{7}, sensing \textbf{1}; \textbf{Europe PMC} \textbf{23}; \textbf{Crossref by ISSN} \textbf{9}; arXiv and the OpenAlex harvester not run (known dead: arXiv window queries, OpenAlex created-date 403). 32 unique after cross-source dedupe, 1 already carried, 31 fresh. PubMed connector (EDAT 4--10 December, health and instrumentation axes, 90 PMIDs; \texttt{\_conn\_1211.py}) bucketed 6 to 6 December: 1 seen, 1 merged, 3 appended $\rightarrow$ 34. \textbf{OpenAlex publication-date leg} (\texttt{\_oa\_1204.py}; sensing 3 of 3, health 40 of 40 hits) $\rightarrow$ 5 appended after an off-topic title screen (37 dropped) $\rightarrow$ 39. Cross-day set (\texttt{\_xday\_1211.py}): 7 earlier-day duplicates removed $\rightarrow$ \textbf{32 screened}. Abstracts: efetch filled 4 of 5. medRxiv connector (epidemiology, 4--10 December) checked; its one on-topic preprint (Scottish prenatal PM$_{2.5}$ and infant antibiotics) was already in this set via OpenAlex.
+\textbf{10 admitted}, \textbf{22 rejected} with logged reasons (\texttt{\_rej\_1211\_06.py}). Affiliations from PubMed XML and Crossref (\texttt{\_aff\_1120b.py}) for 8 of 10 records.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}
