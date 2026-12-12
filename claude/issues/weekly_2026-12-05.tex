@@ -1,0 +1,328 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{5 December 2026}
+\newcommand{\PERIODSTART}{29 November 2026}
+\newcommand{\PERIODEND}{5 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Teal] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ WEEKLY ROLLUP\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Week in Review\par}
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ \mbox{Week ending \DIGESTDATE}\;\;\textcolor{Teal}{\textbar}\;\;\mbox{\PERIODSTART{} to \PERIODEND}\;\;
+ \textcolor{Teal}{\textbar}\;\;\mbox{220 records pooled from 7 daily issues}\par}
+\vspace{18mm}
+
+% -------------------------------------------------------------- metric strip
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{220}{RECORDS POOLED\\(220 UNIQUE DOIs)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{36\%}{MEASUREMENT SIDE\\(80 RECORDS)}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{18}{LOW-COST SENSOR\\RECORDS (8\%)}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{47}{POOLED EFFECT\\ESTIMATES (47 WITH A CI)}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{31}{ABSTRACT-FREE\\(14\% OF WEEK)}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+% -------------------------------------------------------------- week in one box
+\section*{\sffamily\bfseries\color{Deep}The week in one paragraph}
+\vspace{-1.5mm}{\color{Teal}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}Low-cost sensors came back in number and turned to validation. 18 records rest
+on a sensor or sensor network, against 5 last week and 15 in the whole of October; Sensing rose from 21 to 37. The
+best of them measure their own optimism: 26 Lagos sensors lose a quarter of their predictive $R^2$ (0.79--0.80
+$\rightarrow$ 0.56) when whole sites are held out, and a Mie plus $\kappa$-K\"ohler forward model shows a single
+collocation factor transferred across months leaves four of five undried optical designs $-53$ to $+68$\,\% biased.
+Two health analyses (Kampala, Lagos) now draw exposure from AirQo networks --- neither yet as a slope with an
+interval.}\\[1.4mm]
+\footnotesize
+\textbf{Scale.} \textbf{220 records} over seven issues on daily totals of 2, 44, \textbf{54}, 40, 22, 35 and 23 ---
+the largest of the last seven weeks (151, 145, 157, 151, 135, 119 before it), lifted by the
+OpenAlex publication-date leg added on 4 December. \textbf{All ten subtopics populated} for the eleventh week
+running.
+
+\textbf{The measurement side held at 36\,\%} (80 records): \textit{Exposure assessment \& modelling} 33
+$\rightarrow$ \textbf{43}, \textit{Sensing} 21 $\rightarrow$ \textbf{37}. Share series 37, 40, 39, 38, 36,
+\textbf{36\,\%}.
+
+\textbf{Every band but cardiovascular grew.} \textit{Burden, policy \& mitigation} 18 $\rightarrow$ \textbf{33},
+\textit{Neuro / mental health} 3 $\rightarrow$ \textbf{15}, \textit{Occupational \& indoor} 20 $\rightarrow$ 25,
+\textit{Mechanistic} 14 $\rightarrow$ 18, \textit{Respiratory} 11 $\rightarrow$ 14, \textit{Other clinical} 10
+$\rightarrow$ 13, \textit{Reproductive} 8 $\rightarrow$ 11; \textit{Cardiovascular} 13 $\rightarrow$ 11.
+
+\textbf{Estimates: 47, every one with an interval} (eleventh complete week), one per 4.7 records against one per 3.3
+last week. 32 on ratio scales (OR 16, HR 7, aOR 4, RR 4, PR 1) and 15 on difference scales (\% change 7, $z$-score 2,
+grams 2, rDNA copies 2, WQS $\beta$ 1, cognition SD 1).
+
+\textbf{Abstract gap 31 of 220 (14\,\%)}, from 16\,\%. \textbf{Tier mix 22 A, 99 B, 99 C} --- tier A at
+\textbf{10\,\%}, unchanged.
+\end{keybox}
+
+\clearpage
+
+% -------------------------------------------------------------- trend
+\section*{\sffamily\bfseries\color{Deep}Subtopic trend and inflection}
+\vspace{-1.5mm}{\color{Teal}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\includegraphics[width=\linewidth]{\FIGDIR/w1_subtopic_trend.png}
+\figcap{Per-issue subtopic counts across the week from \texttt{state/metrics.csv}, seven issues, daily totals 2, 44,
+54, 40, 22, 35 and 23. Tuesday 1 December's 54 is the week's maximum and Sunday 29 November's 2 its minimum (a
+holiday-weekend Sunday with almost nothing entered). 29 November was built on the 1 December 02Z run, 30 November--3
+December on the 4 December run, and \textbf{4--5 December and this rollup on the 11 December run} (no scheduled run
+completed between 4 and 11 December).}
+
+\footnotesize
+\textbf{Expanding.} \textit{Neuro / mental health} 3 $\rightarrow$ \textbf{15}: LASI/LASI-DAD (61,678 Indian adults;
+total outdoor plus household PM$_{2.5}$ per SD of 61\,$\mu$g/m$^3$ lowers general cognition by 0.04 SD, 0.03--0.05,
+about two years of ageing), Medicare Alzheimer disease and dementia under three causal estimators, the Emory Healthy
+Brain Study component mixture, and a 22-study, 3.6-million-participant sleep meta-analysis (OR 1.43, 1.25--1.64, per
+10\,$\mu$g/m$^3$). \textit{Burden} 18 $\rightarrow$ 33, mostly modelling: global landscape-fire smoke to 2100 (SSP3-7.0,
+5.52 million attributable deaths a year), the Westchester mobile-monitoring health-impact framework, and US prenatal
+PM$_{2.5}$ falling from 12.82 to 8.45\,$\mu$g/m$^3$ while the wildfire share doubled (3.71 to 8.19\,\%).
+
+\vspace{1.2mm}
+\textbf{Contracting.} \textit{Cardiovascular \& metabolic} 13 $\rightarrow$ 11, but carrying the week's best-designed
+biomarker cohort: Whitehall II, 7,240 participants with up to three hs-cTnI measures over 16 years, +5.6\,\%
+(0.2--11.4) troponin per 5\,$\mu$g/m$^3$ PM$_{2.5}$.
+
+\vspace{1.2mm}
+\textbf{The inflection worth naming.} \textbf{Low-cost sensing returned at scale, and with honest validation} (5
+$\rightarrow$ 18 records; Sensing 21 $\rightarrow$ 37; two sensor co-location designs). The Lagos network
+(\textit{Climate}; 26 corrected sensors, 2023--2026) reports leave-one-site-out skill as the headline (QRF RMSE
+10.5\,$\mu$g/m$^3$, $R^2$ 0.56; 0.25--0.31 outside the Harmattan). The forward model (Research Square) puts numbers on why: undried optical sensors with one transferred collocation factor sit $-53$ to
+$+68$\,\% out of sample and classify 45--87\,\% of days correctly against 82--94\,\% for a dried nephelometer. SPARTAN
+robotic weighing (2,442 filters, 24 sites) measures residual filter water at 35\,\% RH, 2.06\,\% of mass on average
+but 16.5\,\% for high-growth aerosol, the floor under any gravimetric reference a sensor is calibrated to. IIT Kanpur
+reproduces PMF source contributions from sensor-measurable inputs (elemental Spearman 0.73--0.83), Brisbane offices
+separate infiltration from indoor generation with paired sensors (daily $F_\mathrm{inf}$ 0.08--0.54), and Catania
+puts six nodes behind a green fa\c{c}ade. \textbf{The shared weakness}: the West African deployments (PurpleAir in
+Benin City at 99\,\% RH with no humidity correction; a handheld AQM-09 at three Khyber Pakhtunkhwa construction
+sites) still publish uncorrected optical numbers, and two IoT prototypes report $R^2$ 0.999 --- a sign of
+evaluation on the training data.
+
+\vspace{1.2mm}
+\textbf{Last week's test} (a published RH- or composition-dependent correction for a low-cost optical sensor with a
+co-located reference, or any health estimate whose exposure comes from a corrected sensor network) \textbf{was met
+in part on both arms.} The forward model is RH- and composition-dependent and benchmarked against a dried
+nephelometer, but it is a simulation, not a field correction. Kampala (89,253 respiratory cases, spatio-temporal GAMs on
+AirQo PM$_{2.5}$) and Lagos Mainland (allergic morbidity against AirQo Binos) are health analyses on calibrated African sensor networks, but Kampala reports only a nonlinear smooth (edf 4.52, $p$=0.019) and
+Lagos an ecological description; no slope with an interval.
+
+\vspace{2mm}
+\noindent\includegraphics[width=\linewidth]{\FIGDIR/f2a_architecture.png}
+\figcap{Study architecture, pooled (220). Measurement campaign 38 and modelling / inventory 37 lead, then \textit{Metadata only} 31, cohort 25, cross-sectional 20, review 17, chamber / laboratory 13, experimental toxicology 13, ecological 12, acute 11, \textbf{sensor co-location 2} and trial / intervention 1.}
+
+\clearpage
+% -------------------------------------------------------------- pooled analytics
+\section*{\sffamily\bfseries\color{Deep}Pooled analytics}
+\vspace{-1.5mm}{\color{Teal}\rule{\linewidth}{1.1pt}}\vspace{3mm}
+
+\noindent\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Pooled subtopic distribution, all ten bands populated: \textit{Exposure} 43 and \textit{Sensing} 37 put the measurement side at \textbf{80 of 220 (36\,\%)}. On the health side \textit{Burden, policy \& mitigation} 33 leads, then \textit{Occupational \& indoor} 25, \textit{Mechanistic toxicology} 18, \textit{Neuro / mental health} 15, \textit{Respiratory} 14, \textit{Other clinical} 13, \textit{Cardiovascular} 11 and \textit{Reproductive} 11.}
+
+\vspace{2mm}
+\noindent\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ alone 110, unspeciated PM or emissions 44, PM$_{2.5}$ and PM$_{10}$ jointly 35, optical properties 9, composition 6, size-resolved 4, composite AQI 4, ultrafine 3, PM$_{10}$ alone 2, bioaerosol / coarse 2, settleable dust 1. Right --- geography: China 51, \textit{Global / multi-region} 43 (reviews, records with no stated site, and unmapped sites: Kabul, Craiova, a US/EU regulatory record), Europe 26, North America 23, South Asia 18, Southeast Asia 18, East Asia ex-China 16, sub-Saharan Africa 11, Middle East \& North Africa 10, Oceania 3, Latin America 1.}
+
+\vspace{2mm}
+\noindent\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows across the pooled week; counts non-exclusive (12, 7, 6, 18, 16). Working age leads (LASI adults 45+, Whitehall II troponin, Bangkok motorcycle-taxi drivers, forestry and gym workers); preconception and in utero carry 12 (Tianjin vaginal microecology, Maryland birthweight, the Yunnan twin and Swedish three-generation cohorts, ENVIRONAGE); older adults rise to 16 (LASI-DAD dementia, Medicare Alzheimer disease, Nanjing osteoporosis, CHARLS/LASI oral function).}
+
+\clearpage
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, all 32 ratio estimates (OR 16, HR 7, aOR 4, RR 4, PR 1), from 0.57 (Ulaanbaatar IVF, live birth after frozen embryo transfer, PM$_{10}$ Q4 vs Q1, 0.34--0.94) to 2.06 (Chiang Mai CABG morbidity, PM$_{2.5}$ Q4 vs Q1, 1.03--4.11). Nested sets share samples and are not independent: Chiang Mai CABG (3), Yunnan twins (3), NIH-AARP components (3), Sister Study (3), and 2 each from CHARLS oral function, the urticaria Mendelian randomisation, Xinjiang influenza and Giresun pulmonary embolism. Increments differ (per IQR or SD 11, not recorded 9, per 10\,$\mu$g/m$^3$ 6, categorical 6); no pooled estimate is implied.}
+
+\vspace{2mm}
+\IfFileExists{\FIGDIR/f5_forest_2.png}{\noindent\includegraphics[width=\linewidth]{\FIGDIR/f5_forest_2.png}
+\figcap{Difference scale, 15 estimates on six units plotted on one axis for display only (not comparable across units): Kuwait particle-bound radon progeny and all-cause mortality per IQR (+6 to +7\,\%, three nuclides); Whitehall II hs-cTnI per 5\,$\mu$g/m$^3$ (PM$_{2.5}$ +5.6\,\%, 0.2--11.4; PM$_{10}$ +5.7\,\%, 1.7--9.9); Wuhan echocardiography per SD (septal thickness +1.85\,\%, mitral excursion $-3.55$\,\%); LASI cognition ($-0.04$ SD per 61\,$\mu$g/m$^3$); Emory visual memory (WQS $\beta$ $-0.06$); PIAMA FVC and FEV$_1$ $z$; Maryland first-trimester birthweight per 1\,$\mu$g/m$^3$ ($-3.0$\,g Black, $-1.9$\,g non-Black mothers); ENVIRONAGE rDNA copy number ($-34.8$ newborn, $-71.2$ childhood, per SD).}}{}
+
+\vspace{2mm}
+\noindent\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ architecture, pooled. The largest cells are exposure-assessment measurement campaigns (19), sensing modelling (14) and exposure modelling (11); sensing and exposure also hold 17 of the 31 metadata-only records (9 and 8). Burden is led by modelling (9) and ecological evaluations (8); mechanistic toxicology is experimental (9); neuro (8) and reproductive (7) are cohort-anchored; respiratory splits between cross-sectional and acute (4 each); the two sensor co-location records sit in sensing and occupational \& indoor, which also holds the week's one trial.}
+
+\vspace{4mm}
+
+% -------------------------------------------------------------- exposure basis and funnel
+\par\vskip 0pt plus 14\baselineskip\penalty-200\vskip 0pt plus -14\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Exposure basis and the effect funnel}
+\vspace{-1.5mm}{\color{Teal}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\textbf{Exposure basis (x1).} 18 of 220 records rest on a low-cost sensor or network (8\,\%), against 5 (3\,\%) last
+week and 15 of 523 (3\,\%) in October; 3 rest on a personal or wearable monitor (ECHO New York pregnancies, artificial-stone
+workers' fit-testing, a metadata-only diesel-worker study) and 38 on reference or regulatory monitors. On the health
+side, where a basis is recoverable (n=124), \textbf{52\,\% measured, 40\,\% modelled or satellite-fused, 8\,\% proxy},
+against 46/48/6 last week and the October baseline of 36/42/22. Measured exposure gained because the week's
+time-series and case-crossover studies (Kuwait radon progeny, Xinjiang influenza, Giresun pulmonary embolism, Lanzhou
+mumps, Korea pollen) use station data; the long-term cohorts (NIH-AARP, Medicare, Sister Study, LASI, Whitehall II,
+PIAMA, the Swedish registers) remain on modelled surfaces. \emph{None of the 47 estimates rests on a low-cost sensor
+exposure}; the two AirQo health analyses report none.
+
+\vspace{1.5mm}
+\textbf{Increments and precision (x2).} Of the 32 ratio estimates, 11 are per IQR or SD, 6 per 10\,$\mu$g/m$^3$,
+6 categorical contrasts, and \textbf{9 are classed ``increment not recorded''} --- 28\,\%, against 24\,\% last week.
+Of these, the Xinjiang influenza ORs are per 100\,$\mu$g/m$^3$ and the two Sister Study smoke-day HRs per 21 smoke
+days (no class for either); Giresun, Qingdao, the Portuguese CKD cohort and the 34-country DHS analysis state none.
+28 of 32 exclude the null. The Egger intercept is \textbf{2.62 (SE 0.63, n=32)}, against 2.60 (SE 1.12, n=38) last
+week: the same small-study asymmetry, now estimated more tightly. The 32 come from 20 sources with nested sets of
+2--3, so the intercept is descriptive. The funnel is \textbf{not} a pooled estimate: increments, contrasts and
+endpoints differ, and many estimates share a sample.
+
+\vspace{1.5mm}
+\textbf{Within-family heterogeneity.} \textbf{No family qualifies, and no I$^2$ is reported.} The only repeated
+endpoint across independent studies is adverse birth outcome (Yunnan twin preterm birth OR 1.81 per IQR; Maryland
+birthweight per 1\,$\mu$g/m$^3$; Swedish grandmaternal exposure) --- different scales, increments and generations.
+Lung cancer appears twice inside one cohort (NIH-AARP squamous: sulfate HR 1.15, 1.04--1.27; black carbon 1.09,
+1.01--1.17), which is a within-study contrast of components, not heterogeneity.
+
+\vspace{4mm}
+
+% -------------------------------------------------------------- venues + trials
+\par\vskip 0pt plus 14\baselineskip\penalty-200\vskip 0pt plus -14\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Venues, groups, trial watch, and what the pipeline did}
+\vspace{-1.5mm}{\color{Teal}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\textbf{Venues.} \textit{Atmospheric Environment} leads at \textbf{14}, then Research Square \textbf{13},
+\textit{Atmos Chem Phys} and \textit{Environ Health Perspect} 7 each, \textit{J Environ Sci (China)} 6,
+\textit{Scientific Reports}, \textit{Atmosphere} and \textit{Environ Pollut} 5 each. Research Square again carried
+the most sensing-relevant preprints (the forward model, the response-kernel calibration theory, the Bengaluru
+air-quality Markov decomposition).
+
+\vspace{1.5mm}
+\textbf{Recurring groups.} The \texttt{affil} field is empty or ``not stated'' for 72 of 220 records (33\,\%),
+mostly Crossref deposits without affiliations. \textbf{Two clusters reach three records.}
+\textbf{Rajamangala University of Technology Lanna} (Thailand): the optical-sensor forward model, a Monte Carlo
+uncertainty budget for the US filter-based PM$_{2.5}$ reference method at 9\,$\mu$g/m$^3$ (24-h expanded uncertainty
+6.1\,\%) and the response-kernel theory of mass calibration --- one programme on what a PM mass number means, from
+reference method to sensor, all single-group and two of three preprints. \textbf{Queensland University of
+Technology}: Brisbane office infiltration with paired sensors, a classroom indoor-air roadmap for the Indo-Gangetic
+Plain and a spatial regression-discontinuity at China's Qinling--Huaihe heating line --- no shared theme beyond the
+group. Fudan University (East China Sea organic aerosol; EESI-TOF-MS on cooking aerosol) recurs on chemistry. Scite
+counts were not retrieved; for records days old they would be uninformative.
+
+\vspace{1.5mm}
+\textbf{Trial watch.} Two windows touched the week. \textbf{24--30 November} (ClinicalTrials.gov
+\texttt{LastUpdatePostDate} 3 hits; Amass TrialCore 25) added four, reported in W48: NCT07462715 Statins Against
+Bushfire Smoke, NCT05953233 classroom HEPA, NCT07670117 HAIQU and NCT07523659. \textbf{1--11 December}
+(ClinicalTrials.gov 8 hits; Amass TrialCore 25 by last update) added \textbf{five}: \textbf{NCT07966608} EXPAIR
+(IRD, Cotonou; cluster-randomised personalised air-pollution alerts plus therapeutic education and filtering masks
+for 522 asthmatic adolescents in the A4A cohort, not yet recruiting); \textbf{NCT07261423} PIKAS (University of
+Pittsburgh; EPA-AQI vs commercial-AQI information in children's asthma action plans, n=351, recruiting);
+\textbf{NCT07815652} (University of Colorado Denver; stepped-wedge DIY box-fan air cleaners in San Luis Valley and
+West Denver, n=550, indoor PM and biomarkers); \textbf{KCT0012329} (Ulsan University Hospital; school and home
+fine-dust education, ventilation and purifier maintenance, n=1,350); and \textbf{NCT07975123} (three-centre
+retrospective cohort of air pollution and pulmonary-hypertension prognosis at different altitudes, n=920,
+completed). INTERLUNG (NCT07540000, Bhaktapur) is carried. Three of the five new registrations test
+\emph{information} (alerts, AQI choice, education) rather than exposure reduction; none states a measured
+personal-exposure endpoint in its summary. \texttt{trials.json} holds \textbf{41 trials} over 52 query windows;
+\texttt{analyze\_endpoints} was not run.
+
+\vspace{1.5mm}
+\textbf{What the harvesting legs did.} \textbf{PubMed E-utilities} health 2--37/day (2 on Saturday 5 December);
+\textbf{Europe PMC} 5--55/day; \textbf{Crossref-by-ISSN} 32--61/day; the \textbf{PubMed connector} (EDAT 30
+November--3 December, 80 PMIDs; 4--10 December, 90 PMIDs) appended 1--9/day. The \textbf{OpenAlex publication-date
+leg} (public API with the filter the connector accepts) was added on 4 December and appended 10--31 records/day after
+an off-topic title screen --- most of this week's growth. Cross-day candidate sets removed 16--22 earlier-day
+duplicates per day. \textbf{arXiv} had nothing in window; the OpenAlex created-date harvester still returns 403.
+\textbf{medRxiv} (epidemiology category) was queried once on the 11 December run and appears truncated (30 preprints
+for 4--10 December). \textbf{Wiley Scholar Gateway, Consensus, Scite} and the scholar\_mcp cross-checks were not run.
+Build defects: the OpenAlex leg attached a preprint's PMID to a journal DOI twice (1 and 8 December; PMIDs blanked);
+a Greek $\mu$ in a harvested title stopped pdflatex (now mapped in \texttt{\_src.py}); \texttt{plots.py} still aborts on
+unknown design labels and leaves Kabul and Craiova unmapped.
+
+\vspace{2mm}
+% -------------------------------------------------------------- gaps
+\section*{\sffamily\bfseries\color{Deep}Open gaps}
+\vspace{-1.5mm}{\color{Teal}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+\item \textbf{Sensor health estimates without slopes.} Kampala and Lagos put calibrated low-cost networks under health
+analyses for the first time, but neither yields a concentration--response estimate with an interval. A per-10\,$\mu$g/m$^3$
+estimate on a site-held-out sensor surface is the missing object.
+
+\item \textbf{Validation reporting.} Lagos shows random splits inflate $R^2$ by about 0.24; two IoT prototypes this week
+report $R^2$ 0.999. Site- or period-held-out skill should be the default reported number.
+
+\item \textbf{Composition beyond mass.} Particle-bound radon progeny (Kuwait), PM$_{2.5}$ sulfate and black carbon
+(NIH-AARP squamous carcinoma), and filter-bound water (SPARTAN) all act through quantities an optical mass sensor
+cannot see.
+
+\item \textbf{Trials test information, not exposure.} Three of five new registrations (EXPAIR, PIKAS, KCT0012329)
+intervene on alerts and education; only the Colorado DIY air-cleaner trial measures indoor PM as an outcome.
+
+\item \textbf{Increment classes.} 28\,\% of ratio estimates carry no recorded increment; per-5, per-100\,$\mu$g/m$^3$ and
+smoke-day contrasts have no class in x2.
+\end{itemize}
+
+\vspace{1.5mm}
+\textbf{Research direction.} Over three weeks the sensing literature has moved from mapping its failure envelope, to
+instrument physics, to quantifying how much its own validation flatters it --- and this week it began supplying
+exposure to health analyses, in exactly the settings (Kampala, Lagos) where regulatory monitors are absent. The health
+side keeps scaling on modelled surfaces with small slopes. \textbf{Test for W50}: a health estimate with a confidence
+interval whose exposure comes from a corrected low-cost network validated site-held-out, or a field (not simulated)
+RH correction published with co-located reference data.
+
+\clearpage
+
+% -------------------------------------------------------------- digest
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest --- the week by subtopic}
+\vspace{-1.5mm}{\color{Teal}\rule{\linewidth}{1.1pt}}\vspace{1mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Every record that appeared in a daily issue
+keeps that issue's critical summary verbatim; nothing here is re-written or re-assessed.
+Records surfaced without an abstract are shown as such. Ordered by subtopic, then by the
+date of the issue that first carried the record.\par}
+
+\input{digest_body}
+
+% -------------------------------------------------------------- register
+\section*{\sffamily\bfseries\color{Deep}Pooled corpus register}
+\vspace{-1.5mm}{\color{Teal}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{4mm}
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Period \textbf{29 November -- 5 December 2026}, Sunday to Saturday, \textbf{seven daily issues},
+\textbf{220 records}, \textbf{220 unique DOIs}, no record without a DOI. This rollup is
+\textbf{aggregation only}: it re-reads \texttt{state/corpus/*.json}, \texttt{state/metrics.csv} and
+\texttt{state/trials.json} over the period and \textbf{queries no literature API}; every record was gated by
+\texttt{check\_dois.py} at daily-issue time. Tier mix \textbf{22 A, 99 B, 99 C}. The 29 November daily was built on
+the 1 December run, 30 November--3 December on the 4 December run, and 4--5 December (with 6--10 December) and this
+rollup on the \textbf{11 December run}. Effect estimates are transcribed verbatim from the daily issues on
+heterogeneous contrasts and are \textbf{not} meta-analysed; no within-family I$^2$ qualified this week. Abstracts
+remain the copyright of their respective publishers.\par}
+\end{keybox}
+
+\end{document}
