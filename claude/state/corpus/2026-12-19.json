@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-19",
+ "entry_window": "2026-12-19 -> 2026-12-19",
+ "PAPERS": [
+  {
+   "pmid": "",
+   "doi": "10.1186/s12889-026-30907-7",
+   "journal": "BMC Public Health",
+   "title": "Air pollution as a modifier of heat-related mortality in Brazil",
+   "tier": "A",
+   "basis": "Model (CTM / LUR / ML)",
+   "sub": "Cardiovascular & metabolic",
+   "affil": "Fundacao Getulio Vargas, Brazil; Universidade de Sao Paulo, Brazil",
+   "short": "Brazil 2003-2017, 2.87 million deaths: heat (75th to 99th temperature percentile) raises all-cause mortality 53.7% (20.8-86.6) on high-PM2.5 days vs 31.6% (-22.7 to 85.9) on low-PM2.5 days; respiratory 63.0% vs -23.0%",
+   "design": "Multi-city time-series + random-effects meta-analysis",
+   "pm": "Regional daily PM2.5 and O3, stratified at the 25th/50th/75th percentiles of each region's distribution",
+   "geo": "Brazil (national, five regions)",
+   "endpoint": "All-cause, circulatory and respiratory mortality during the warm season",
+   "n": "Region-specific GAMs over 2,873,806 deaths (2003-2017) estimated the warm-season heat effect (75th to 99th percentile of local temperature) at low, medium and high pollutant levels, then pooled nationally by random-effects meta-analysis. At high PM2.5 the heat effect on all-cause mortality was +53.7% (95% CI 20.8-86.6) versus +31.6% (-22.7 to 85.9) at low PM2.5; circulatory +52.0% (22.7-81.2) versus +36.3%; respiratory +63.0% (26.0-100.1) versus -23.0% (-34.7 to -11.2). Ozone showed no consistent modification. Weakness: the low- and high-PM strata have overlapping intervals for all-cause and circulatory mortality, so formal interaction is not shown, and PM2.5 strata are region-wide percentiles that track season and fire activity, which also co-vary with heat. Relevance: heat-PM joint exposure is co-local and sub-daily; dense sensor networks resolve it, regional averages do not."
+  },
+  {
+   "pmid": "43216753",
+   "doi": "10.1016/j.envres.2026.126483",
+   "journal": "Environ Res",
+   "title": "Comparison of spatial linkage approaches for environmental exposure assessment.",
+   "tier": "A",
+   "basis": "Model (CTM / LUR / ML)",
+   "sub": "Exposure assessment & modelling",
+   "affil": "Helmholtz Munich, Germany; Helmholtz Munich, Germany",
+   "short": "NAKO, 204,674 participants: residential PM2.5-BMI beta 0.10 kg/m2 (0.07-0.13) with a 50 m buffer vs 0.02 (-0.02 to 0.07) with a 2000 m buffer; small buffers and short-range interpolation preserve exposure extremes",
+   "design": "Design resampling + cohort analysis",
+   "pm": "Long-term PM2.5 surface (with NDVI, Lden noise, air temperature) linked to geocoded addresses by point extraction, buffers (50-2000 m), bilinear interpolation and focal operations",
+   "geo": "Germany (German National Cohort, NAKO)",
+   "endpoint": "Exposure distributions; BMI and self-reported diabetes as test outcomes",
+   "n": "Within the German National Cohort (N = 204,674), four approaches for assigning long-term environmental exposures to residential addresses were compared: point extraction, buffering, bilinear interpolation and focal operations at 50-2000 m. Small buffers and short-distance interpolation (50-500 m) preserved exposure variability; 1000-2000 m buffers and coarse focal operations removed extremes. Associations with BMI and diabetes were broadly robust, but PM2.5 effect sizes shrank with buffer size: BMI beta 0.10 kg/m2 (95% CI 0.07-0.13) at 50 m versus 0.02 (-0.02 to 0.07) at 2000 m. The increment behind the beta is not stated in the abstract. Weakness: all variants derive from one underlying exposure surface, so the comparison measures linkage-induced smoothing, not exposure error relative to truth. Relevance: the attenuation with spatial averaging is the quantitative argument for address-scale measurement that sensor networks can supply."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1007/s00198-026-08366-y",
+   "journal": "Osteoporosis International",
+   "title": "Air pollution and forearm fracture risk in children: a nationwide Norwegian study",
+   "tier": "A",
+   "basis": "Model (CTM / LUR / ML)",
+   "sub": "Other clinical endpoints",
+   "affil": "University of Oslo, Norway; University of Oslo, Norway",
+   "short": "Norway, 85,841 forearm fractures in children 5-18 y: PM2.5 IRR 1.022 (1.019-1.026) per 1 ug/m3 age-adjusted, lost after climate adjustment; colder regions IRR 1.035 (1.025-1.044)",
+   "design": "Nationwide cohort",
+   "pm": "Modelled residential-area PM2.5 and NO2 (NordicWelfAir, DEHM/UBM chain)",
+   "geo": "Norway (nationwide)",
+   "endpoint": "Incident forearm fracture, ages 5-18 years (Norwegian Patient Registry, 2008-2018)",
+   "n": "Nationwide registry cohort of Norwegian children aged 5-18 years with 85,841 forearm fractures (2008-2018), linking NordicWelfAir modelled PM2.5 and NO2 at residential-area level with demographic, geographic and climate data. Age-adjusted, each 1 ug/m3 PM2.5 gave IRR 1.022 (95% CI 1.019-1.026) and NO2 1.008 (1.007-1.009); both attenuated to non-significance after adjustment for annual temperature and precipitation. In regions below the median annual temperature, PM2.5 IRR was 1.035 (1.025-1.044) per 1 ug/m3. Weakness: exposure, climate and urbanisation are strongly collinear at area level, and the cold-region result is a post-hoc stratum in which ice-related falls dominate the outcome, so bone-mediated effects cannot be separated from injury opportunity. Relevance: a null after climate adjustment shows how much area-level modelled PM inherits geography; individual-level measurement would be needed to test the hypothesis."
+  },
+  {
+   "pmid": "43216023",
+   "doi": "10.1021/acs.est.6c11117",
+   "journal": "Environmental Science & Technology",
+   "title": "Airport Emissions and Pulmonary Inflammation: Comparative Effect of Particulate Matter from Airport and Urban Sources on the Human Alveolar Epithelium",
+   "tier": "B",
+   "basis": "Lab / research instrument",
+   "sub": "Mechanistic toxicology",
+   "short": "Gatwick: particle number 4.0-fold higher downwind of the airport (7.95e4 cm-3, 96.9% UFP); airport PM raised IL-6 by 57% in TT-1 alveolar cells, urban PM raised IL-8 2-fold and mitochondrial respiration 8%",
+   "design": "Field measurement + in vitro",
+   "pm": "Ambient particle number concentration (UFP-dominated) and 4-h filter PM samples segregated by wind sector, 1.5 km from London Gatwick",
+   "geo": "UK (London Gatwick Airport)",
+   "endpoint": "IL-6 and IL-8 release and mitochondrial respiration in human alveolar epithelial TT-1 cells",
+   "n": "Ambient particle number was measured 1.5 km north-east of London Gatwick and 4-h PM samples were collected by wind sector for offline exposure of TT-1 human alveolar epithelial cells. Particles were 96.9% ultrafine by number; with winds from the airport (180-240 degrees) PN was 7.95 +/- 6.43 x 10^4 cm-3, 4.0-fold higher than urban-sector air, and PN correlated with flight movements (r = 0.55). Airport PM raised IL-6 release by 57% over control (p < 0.001); urban PM raised IL-8 2-fold and mitochondrial respiration 8%. Weakness: few short samples, mass-normalised in vitro doses that need not reflect deposited dose, and wind-sector classification that cannot exclude road traffic on the same bearing. Relevance: near-airport burdens are number-dominated and invisible to mass-based low-cost sensors; condensation-particle counting is the metric that matters here."
+  },
+  {
+   "pmid": "43214444",
+   "doi": "10.1016/j.lana.2026.101723",
+   "journal": "Lancet Reg Health Am",
+   "title": "Mapping the hidden burden: a geospatial analysis of environmental and social determinants and their association with pancreatic cancer incidence and mortality in the United States.",
+   "tier": "B",
+   "basis": "Model (CTM / LUR / ML)",
+   "sub": "Other clinical endpoints",
+   "short": "US counties (n = 1683): pancreatic cancer incidence beta 0.87 (0.62-1.12) and mortality beta 0.46 (0.21-0.71) per unit county PM2.5, alongside obesity, SVI and urbanity; models explain 16-18% of geographic variation",
+   "design": "Ecological / spatial",
+   "pm": "County-level PM2.5 from the CDC Environmental Public Health Tracking Network",
+   "geo": "USA (1683 counties)",
+   "endpoint": "Age-adjusted pancreatic cancer incidence and mortality (2017-2022)",
+   "n": "County-level ecological analysis of age-adjusted pancreatic cancer incidence and mortality (2017-2022, NIH State Cancer Profiles and CDC Tracking Network); 1683 of 3143 counties had non-suppressed data for complete-case regression, with hotspot analysis and geographically weighted regression. Incidence clustered in the Deep South, Appalachia and Midwest (Moran's I 0.47). In multivariable models incidence rose with PM2.5 (beta 0.87 per 100,000, 95% CI 0.62-1.12), obesity, social vulnerability and urban status; mortality likewise with PM2.5 (beta 0.46, 0.21-0.71). The PM2.5 increment is not stated. Models explained 16-18% of geographic variation. Weakness: ecological design with 46% of counties dropped by data suppression, which removes rural low-count counties non-randomly; smoking is absent from the listed covariates. Relevance: county means are the coarsest exposure unit in use; nothing in this design tests a particle effect."
+  },
+  {
+   "pmid": "43216699",
+   "doi": "10.1016/j.toxlet.2026.113249",
+   "journal": "Toxicol Lett",
+   "title": "Co-exposure to PM(2.5) and a high-fat high-sugar diet aggravates cognitive impairment and alters gut microbiota in rats: association with circulating LPS and TLR4/NF-kappaB signaling.",
+   "tier": "B",
+   "basis": "Lab / research instrument",
+   "sub": "Neuro / mental health",
+   "short": "Wistar rats: PM2.5 plus high-fat high-sugar diet worsens spatial memory and recognition; interaction not significant for behaviour (P 0.65, 0.08, 0.11) but supra-additive for serum LPS (P 0.023) and hippocampal NF-kappaB (P 0.008)",
+   "design": "Animal exposure study",
+   "pm": "PM2.5 administered to rats (dose and route not stated in the abstract), alone and with a high-fat high-sugar diet",
+   "geo": "China (laboratory)",
+   "endpoint": "Morris water maze and novel-object recognition; gut microbiota; serum LPS; hippocampal and colonic TLR4/NF-kappaB proteins",
+   "n": "Factorial experiment in male Wistar rats exposed to PM2.5, a high-fat high-sugar diet, both, or neither. Each factor alone impaired cognition and induced gut dysbiosis; combined exposure produced the largest behavioural deficits, but the PM2.5 x diet interaction was not significant for any behavioural index (P = 0.653, 0.077, 0.114) and the effects were numerically sub-additive. Interaction was supra-additive for serum lipopolysaccharide (P = 0.023) and hippocampal NF-kappaB abundance (P = 0.008). The authors state that TLR4/NF-kappaB activation was not directly demonstrated. Weakness: PM2.5 dose, source and route are not given in the abstract, so human relevance cannot be judged, and the mechanistic chain rests on correlated protein abundances rather than intervention. Relevance: no bearing on sensing; diet as an effect modifier is a covariate epidemiological studies with measured exposure rarely carry."
+  },
+  {
+   "pmid": "43216118",
+   "doi": "10.1002/smll.77173",
+   "journal": "Small",
+   "title": "Exosomal ADAM10 Contributes to EMT-Associated Epithelial Phenotypic Changes and Airway Remodeling Following Biomass Smoke-Derived PM(2.5) Exposure.",
+   "tier": "B",
+   "basis": "Lab / research instrument",
+   "sub": "Mechanistic toxicology",
+   "short": "Biomass-smoke PM2.5 makes macrophages release ADAM10-rich exosomes that drive EMT-like changes in bronchial epithelium via NOTCH1; direct PM2.5 on epithelium did not; exosome blockade attenuated airway remodelling in vivo",
+   "design": "Animal + in vitro",
+   "pm": "Biomass smoke-derived PM2.5 applied to macrophages and bronchial epithelial cells; biomass smoke exposure in vivo",
+   "geo": "China (laboratory)",
+   "endpoint": "EMT-associated epithelial phenotype, N1ICD accumulation, airway remodelling (COPD model)",
+   "n": "Mechanistic study of biomass smoke-associated airway remodelling. Biomass smoke-derived PM2.5 stimulated macrophages to release exosomes enriched in ADAM10; these exosomes induced EMT-associated phenotypic changes and NOTCH1 intracellular domain accumulation in bronchial epithelial cells, reversed by the gamma-secretase inhibitor DAPT and by ADAM10 silencing in macrophages. Direct PM2.5 exposure of epithelial cells produced no detectable EMT changes. In vivo, exosomes from PM2.5-stimulated macrophages reproduced airway-remodelling features, and inhibiting exosome release attenuated smoke-induced pulmonary alterations. No doses or effect sizes are given in the abstract. Weakness: in vitro particle doses are typically far above alveolar deposition at ambient levels, and the EMT readout is a marker panel rather than lineage tracing. Relevance: household biomass smoke exposure is where indoor low-cost sensors already define exposure classes for COPD cohorts."
+  },
+  {
+   "pmid": "43215225",
+   "doi": "10.1021/acs.analchem.6c05794",
+   "journal": "Anal Chem",
+   "title": "Nontarget Molecular Profiling of Particle-Phase Carbonyl Compounds via Integration of Chemical Isotope Labeling and High-Resolution Mass Spectrometry: Seasonal Origins and Health Implications.",
+   "tier": "B",
+   "basis": "Lab / research instrument",
+   "sub": "Exposure assessment & modelling",
+   "short": "Beijing PM2.5: isotope-labelled Girard P derivatisation + HRMS identifies 3670 particle-phase carbonyl formulas; summer dominated by terpene-derived SOA, winter by carbonyl-PAHs and redox-active quinones",
+   "design": "Analytical method validation",
+   "pm": "Urban PM2.5 filter samples, particle-phase carbonyls by chemical isotope labelling and nontarget high-resolution mass spectrometry",
+   "geo": "China (Beijing)",
+   "endpoint": "Carbonyl molecular composition by season; quinone occurrence as a toxicity indicator",
+   "n": "Analytical method using native and deuterated Girard's Reagent P to derivatise particle-phase carbonyls, giving each analyte a dual-isotope barcode (delta m/z 5.03138) that filters isobaric interferences in nontarget electrospray HRMS. Applied to Beijing PM2.5, the workflow identified 3670 carbonyl formulas. Summer samples were dominated by highly oxygenated biogenic SOA (terpene oxidation products); winter samples accumulated unsaturated and condensed aromatic carbonyls (carbonyl-PAHs) attributed to fossil-fuel combustion and low-temperature partitioning, with widespread redox-active quinones. Weakness: nontarget formula assignment is semi-quantitative, the number of filters and seasons is not given in the abstract, and toxicity is inferred from compound class without an oxidative-potential assay. Relevance: composition-resolved toxicity of this kind is out of reach of optical sensors; it argues for pairing sensor networks with periodic filter speciation."
+  },
+  {
+   "pmid": "",
+   "doi": "10.3390/atmos17121265",
+   "journal": "Atmosphere",
+   "title": "Spatiotemporal Dynamics and Health Implications of Ambient Air Pollution in Shandong Province, China",
+   "tier": "B",
+   "basis": "Reference / regulatory monitor",
+   "sub": "Burden, policy & mitigation",
+   "short": "Shandong, 16 cities 2015-2022: PM2.5 -30.7% and PM10 -28.9% between 2015-19 and 2020-22 while O3 rose 7.6%; total excess risk 1.09% to 0.54%; attributable deaths 7286 to 3733",
+   "design": "Statistical analysis of monitoring data",
+   "pm": "Online monitoring of six criteria pollutants (PM2.5, PM10, SO2, NO2, CO, O3) in 16 cities; AQI, aggregate AQI and a health-risk-based AQI",
+   "geo": "China (Shandong Province, 16 cities)",
+   "endpoint": "Excess mortality risk and attributable deaths (exposure-response functions)",
+   "n": "Analysis of online monitoring data for six criteria pollutants across 16 Shandong cities, 2015-2022, comparing 2015-2019 with the 2020-2022 pandemic-control period. Annual mean PM2.5 fell 30.7%, PM10 28.9%, SO2 52.9%, NO2 16.2% and CO 27.8%, while O3 rose 7.6%. Aggregate and health-risk-based AQIs regressed on the standard AQI with slopes above 1, so the single-pollutant AQI understates multi-pollutant risk. Total excess risk fell from 1.09% to 0.54%, with the O3 share rising from 15.7% to 37.1%; attributable deaths fell from 7286 to 3733. Weakness: attributable deaths come from literature exposure-response coefficients applied to city means, with no uncertainty reported in the abstract and no adjustment for the pandemic's direct effect on mortality. Relevance: city-mean regulatory data are adequate for trend accounting; within-city gradients behind the western Shandong hotspots need denser monitoring."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1038/s41598-026-83953-x",
+   "journal": "Scientific Reports",
+   "title": "Comparative atmospheric pollution biomonitoring using white stork feathers, lichens and spider webs in an industrially complex region (Opole, Poland)",
+   "tier": "C",
+   "basis": "Lab / research instrument",
+   "sub": "Exposure assessment & modelling",
+   "short": "Opole region, Poland: white stork feathers, transplanted lichens and spider webs at 6-8 sites (ICP-MS, SEM-EDX); only feather-web contrasts significant; no cross-matrix concordance; exploratory",
+   "design": "Biomonitoring transplant",
+   "pm": "Deposited particles and nine trace elements in biomonitors (resident feathers; lichens and webs transplanted for about one month)",
+   "geo": "Poland (Opole region)",
+   "endpoint": "Trace-element concentrations and particle mineralogy across biomonitor matrices",
+   "n": "Exploratory comparison of three passive biomonitors of atmospheric pollution at eight localities in the industrial Opole region: resident white stork feathers (8 sites), transplanted lichens (6) and transplanted spider webs (7). Nine trace elements were measured by ICP-MS and deposited particles were characterised by SEM-EDX. Site-blocked tests with Holm correction found matrix differences for eight elements (not Hg), but only feather-web contrasts remained significant, with higher concentrations in webs at all seven paired sites. Cross-matrix rank correlations showed no concordance, and the particle-class test was not significant. Weakness: the authors list the limits themselves: unwashed feathers, different exposure durations and rain shielding, six to eight sites, low power and no certified reference materials. Relevance: biomonitors give time-integrated deposition, not airborne concentration, and do not substitute for calibrated particle sensors."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1038/s43856-026-02109-0",
+   "journal": "Communications Medicine",
+   "title": "Size distribution of nanoplastics and tyre wear particles in human tonsils",
+   "tier": "C",
+   "basis": "Lab / research instrument",
+   "sub": "Exposure assessment & modelling",
+   "short": "Human tonsils (n = 15), TD-PTR-MS: polystyrene, polyethylene, PVC and tyre wear particles present; concentrations span four orders of magnitude; mean 20-200 nm nanoplastic 350 ng/mg dry weight",
+   "design": "Laboratory measurement",
+   "pm": "Micro- and nanoplastic and tyre wear particle mass in tonsil tissue by thermal desorption proton-transfer-reaction mass spectrometry",
+   "geo": "Not stated",
+   "endpoint": "Polymer type, size class and mass concentration of particles in tonsil tissue",
+   "n": "Tonsil tissue from 15 individuals was digested and analysed by thermal desorption proton-transfer-reaction mass spectrometry with a 40-ion fingerprint for polymer identification and quantification. Polystyrene, polyethylene, polyvinyl chloride and tyre wear particles were detected; polymer mix and size class varied widely between samples, with concentrations spanning more than four orders of magnitude. The mean nanoplastic concentration in the 20-200 nm class was 350 ng/mg dry weight. Weakness: 15 samples, no procedural blank or contamination data in the abstract, mass-spectrometric fingerprints that can overlap with biological matrix pyrolysates, and no information on whether particles were inhaled or ingested. Relevance: nanosized tyre wear is a non-exhaust traffic PM component that optical sensors cannot see; this is tissue burden, not an exposure metric, and no exposure-response is implied."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1016/j.atmosenv.2026.122581",
+   "journal": "Atmospheric Environment",
+   "title": "Interactions between Synoptic Weather Systems and Complex Terrain Shaping Air Pollution Events over Taiwan: Insights from KPEx Observations and Modeling",
+   "tier": "C",
+   "basis": "Model (CTM / LUR / ML)",
+   "sub": "Exposure assessment & modelling",
+   "short": "Metadata only: synoptic weather-complex terrain interactions shaping air pollution events over Taiwan, KPEx observations and modelling",
+   "design": "Metadata only (no abstract)",
+   "pm": "Not stated (air pollution events; KPEx field observations and modelling)",
+   "geo": "Taiwan",
+   "endpoint": "Not stated",
+   "n": "Metadata only: no abstract was available from Crossref, Europe PMC or PubMed at issue time. The title reports a study of how synoptic weather systems interact with Taiwan's complex terrain to shape air pollution events, combining observations from the KPEx field campaign with modelling. No finding is asserted here: pollutant species, the period, the model and any quantitative result are unknown until the full record is indexed. The record is kept because event-scale meteorological control of particulate episodes is directly relevant to interpreting sensor-network time series in mountainous coastal basins. Weakness: cannot be assessed without the abstract or the full text. Relevance: terrain-driven stagnation is the regime in which sparse regulatory sites misrepresent neighbourhood exposure and dense low-cost networks add most value."
+  }
+ ],
+ "EFFECTS": [
+  {
+   "label": "Child forearm fracture,\nPM2.5 (age-adjusted)",
+   "exposure": "Per 1 ug/m3 residential-area PM2.5 (NordicWelfAir), age-adjusted, before climate adjustment; Norwegian children 5-18 y",
+   "est": 1.022,
+   "lo": 1.019,
+   "hi": 1.026,
+   "metric": "IRR",
+   "src": "Norway paediatric forearm fracture cohort",
+   "inc": "per 1 µg/m³ / unit"
+  },
+  {
+   "label": "Child forearm fracture,\nPM2.5 (colder regions)",
+   "exposure": "Per 1 ug/m3 residential-area PM2.5, regions below median annual temperature, fully adjusted",
+   "est": 1.035,
+   "lo": 1.025,
+   "hi": 1.044,
+   "metric": "IRR",
+   "src": "Norway paediatric forearm fracture cohort",
+   "inc": "per 1 µg/m³ / unit"
+  },
+  {
+   "label": "BMI, PM2.5\n50 m buffer (NAKO)",
+   "exposure": "Residential long-term PM2.5 assigned with a 50 m buffer; beta in kg/m2 (increment not stated in abstract)",
+   "est": 0.1,
+   "lo": 0.07,
+   "hi": 0.13,
+   "metric": "beta",
+   "src": "NAKO spatial linkage comparison"
+  },
+  {
+   "label": "BMI, PM2.5\n2000 m buffer (NAKO)",
+   "exposure": "Residential long-term PM2.5 assigned with a 2000 m buffer; beta in kg/m2 (increment not stated in abstract)",
+   "est": 0.02,
+   "lo": -0.02,
+   "hi": 0.07,
+   "metric": "beta",
+   "src": "NAKO spatial linkage comparison"
+  }
+ ],
+ "LIFECOURSE": [
+  {
+   "n": 0,
+   "note": ""
+  },
+  {
+   "n": 1,
+   "note": "Norwegian forearm\nfractures (5-18 y)"
+  },
+  {
+   "n": 1,
+   "note": "Norwegian forearm\nfractures (5-18 y)"
+  },
+  {
+   "n": 1,
+   "note": "NAKO adults\n(BMI, diabetes)"
+  },
+  {
+   "n": 0,
+   "note": ""
+  }
+ ]
+}

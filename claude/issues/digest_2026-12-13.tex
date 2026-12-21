@@ -1,0 +1,242 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{13 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-13\;\;\textcolor{Amber}{\textbar}\;\;Entry window 13 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;13 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{13}{RECORDS IN SCOPE\\(35 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{7}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}Road-level PM$_{2.5}$ by commuting period in Hong Kong: fusing regulatory monitors, Landsat/Sentinel-2 reflectance and mobile measurements gives leave-one-station-out R$^2$ 0.83 (morning) and 0.80 (evening), and evening roads run 2--3.4\,$\mu$g\,m$^{-3}$ dirtier than morning ones.}\\[1.4mm]
+\footnotesize
+\textit{Remote Sens.} Two stages, 2017--2025: kriging-informed LUR with geographically and temporally weighted regression on monitors, adding top-of-atmosphere reflectance when a valid morning overpass exists; then XGBoost on road-aggregated mobile PM$_{2.5}$. TOA reflectance raised morning station R$^2$ from 0.82 to 0.87 and cut RMSE from 4.70 to 3.99\,$\mu$g\,m$^{-3}$; road-grouped validation R$^2$ 0.89 (morning) and 0.83 (evening). Evening concentrations were 1.96--3.39\,$\mu$g\,m$^{-3}$ higher and more spatially variable, peaking along dense corridors.
+\textbf{Where it is weak:} satellite information exists only for morning overpasses, so the evening surface is LUR plus mobile data; the mobile instruments and route design are not described in the abstract.
+\textbf{Why it matters here:} the mobile stage is the part that low-cost sensors on vehicles or commuters can scale; the satellite term adds about 0.05 R$^2$ and only in the morning.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Gestational windows for epigenetic marks.} In a Guangzhou birth-cohort nested case-control study, an ST-LUR prenatal pollutant mixture lowered cord-blood STAT6 methylation (WQS $\beta$ $-$1.11, $-$1.68 to $-$0.53), driven by PM$_{2.5}$ and O$_3$, with the canalicular stage (16--24 weeks) critical for PM$_1$ and PM$_{2.5}$ (\textit{Pediatr.\ Res.}). Methylation did not predict childhood asthma or wheeze --- the mechanistic chain breaks at its last link.
+
+\item \textbf{Kidney ageing at near-guideline PM$_{2.5}$.} A bioRxiv preprint exposed mice to real-world ambient PM$_{2.5}$ (mean 13.9\,$\mu$g\,m$^{-3}$) for 18 months: plasma creatinine rose, glomeruli and tubules enlarged, and lipid (PPAR$\alpha$, peroxisomal) and mitochondrial complex I/II programmes shifted, without fibrosis or inflammation. A metadata-only Dutch cohort of 103,119 adults on long-term ultrafine particles and incident CKD (\textit{Environ.\ Int.}) lands the same day.
+
+\item \textbf{Network operations and uncertainty.} A 40-station, 1.05-million-station-hour testbed: a stacked ensemble forecasts one-hour-ahead PM$_{2.5}$ at RMSE 6.58\,$\mu$g\,m$^{-3}$ (R$^2$ 0.446), no better than gradient boosting alone, but the alarm engine with Isolation-Forest fault screening reproduces oracle alarm states at $\kappa$ 0.825 and cuts operator alerts by 39\,\% (\textit{Environ.\ Ind.\ Lett.}). Separately, conformal intervals on a PACE hyperspectral dust-AOD retrieval reach nominal 0.90 coverage only with group-disjoint calibration and fall to 0.29 in the worst granule group (\textit{Remote Sens.}) --- the same exchangeability failure afflicts sensor calibrations validated on random splits.
+
+\item \textbf{Occupational dust without dust measurements.} The Birbhum District Silicosis Board confirmed silicosis in 299 of 1,499 screened workers (stone crushing 71\,\%, active silicotuberculosis 12.4\,\%; \textit{Ann.\ Glob.\ Health}); a hard-rock roadway study reports 57\,\% (total) and 65\,\% (optical $\leq$10\,$\mu$m) dust reduction with combined spray and extraction (\textit{Appl.\ Sci.}). Neither reports gravimetric respirable silica.
+
+\item \textbf{Exposure basis (x1).} Of the 6 health-side records with a recoverable exposure basis, 3 are measured --- all of them animal exposure systems (coal fly ash, 18-month ambient PM$_{2.5}$, organic dust) --- 2 are modelled, including the Guangzhou ST-LUR, and 1 is a job-category proxy (Birbhum silica). The only low-cost-sensor record (an LED--phototransistor UAV payload) detects particles of 100\,$\mu$m and above, so no record today measures human PM exposure with a sensor.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Built on the \textbf{21 December 2026} run (15:51 CST), the second of nine owed dailies (12--20 December; scheduled runs for those days did not fire). All nine windows were harvested in this run and assembled into one cross-day candidate set with each record assigned to its earliest day (\texttt{\_xday\_1221.py}); \textbf{9} of this day's candidates had already surfaced on 12 December and were assigned there. A Sunday window: PubMed and Crossref deposits are thin, Europe PMC and the OpenAlex publication-date leg carry most of the day. \textbf{13 December is covered in full.}\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 13 records: seven of ten bands occupied. Sensing, forecasting \& instrumentation 3 (UAV optical payload, alarm-management network, conformal dust-AOD retrieval) and occupational \& indoor 3 (Birbhum silicosis, roadway dust control, organic-dust rats); exposure assessment \& modelling 2 (Hong Kong commuting PM$_{2.5}$, Hangzhou green spaces) and respiratory 2 (coal fly ash asthma, Guangzhou STAT6); mechanistic, cardiovascular (metadata only) and other clinical (Dutch UFP--CKD, metadata only) 1 each.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture of the 13 records: modelling / inventory 3, experimental / toxicology 3 (the three animal studies), observational cross-sectional 2, measurement campaign 2, metadata only 2, chamber / laboratory 1. Right --- all 13 endpoints are singletons.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 3, PM$_{2.5}$ and PM$_{10}$ jointly 2, optical properties 3 (including the dust-AOD retrieval and the optical drone payload), unspeciated PM or dust 3, size-resolved 1 and ultrafine 1 (Dutch CKD cohort). Right --- geography: Global / multi-region 8 (mostly records that state no location, plus the Sahara--Mediterranean--Europe retrieval), China 3 (Hong Kong, Guangzhou, Hangzhou), South Asia 1 (West Bengal), Europe 1 (the Netherlands).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. In utero two records (Guangzhou cord-blood methylation; prenatal exposure and cardiometabolic health, metadata only); infancy/childhood two (childhood asthma/wheeze follow-up; childhood-to-early-adult cardiometabolic outcomes); adolescence none; working-age adults two (Birbhum silica workers, Dutch adult cohort); older adults none.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Occupational \& indoor spans cross-sectional, toxicology and field-measurement designs; sensing is modelling and laboratory work; every other band is a single cell, and the two metadata-only records sit in cardiovascular and other clinical endpoints.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{One estimate on the difference scale. Guangzhou birth-cohort nested case-control: per WQS quantile of the prenatal PM$_1$/PM$_{2.5}$/PM$_{10}$/O$_3$/NO$_2$ mixture (ST-LUR), cord-blood STAT6 methylation $\beta$ $-$1.11 ($-$1.68 to $-$0.53). No ratio-scale estimate was reported today.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Cardiovascular \& metabolic\hfill 1 record}{Teal}
+
+\paperentry{Metadata only: prenatal built-environment and air-pollution exposure patterns and cardiometabolic health from childhood to early adulthood (Environ. Int.)}
+{Prenatal built environment and air pollution exposure patterns in relation to cardiometabolic health from childhood to early adulthood}
+{Environment International}
+{\textsc{metadata only.} Metadata only: no abstract was available at harvest. The title reports prenatal built-environment and air-pollution exposure patterns in relation to cardiometabolic health from childhood to early adulthood (Environment International). Cohort, pollutants (whether PM is included), exposure model and effect sizes cannot be stated from the record, and no finding is asserted. Weakness: unverifiable from metadata; inclusion rests on air pollution in the title. Relevance: exposome-style 'pattern' analyses depend on residential exposure models whose spatial error is shared across co-pollutants; the full text should be checked for which PM model was used.}
+{10.1016/j.envint.2026.110658}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Respiratory \& allergic\hfill 2 records}{Sky}
+
+\paperentry{Guangzhou birth-cohort nested case-control: prenatal pollutant mixture (WQS) lowers cord-blood STAT6 methylation, beta -1.11 (-1.68 to -0.53), PM$_{2.5}$ and O$_3$ main contributors, canalicular window 16-24 GW; methylation not linked to childhood asthma/wheeze}
+{Associations of prenatal air pollution exposure with cord blood STAT6/FOXP3 methylation and childhood asthma/wheezing.}
+{Pediatr Res}
+{Nested case-control study within a Guangzhou birth cohort; prenatal PM$_{1}$, PM$_{2.5}$, PM$_{10}$, O$_3$ and NO$_2$ were estimated by spatiotemporal land-use regression and analysed by GLM, weighted quantile sum and GAMs over gestational windows. Higher exposure to the pollutant mixture was associated with cord-blood STAT6 hypomethylation (beta -1.11, 95\% CI -1.68 to -0.53), with O$_3$ and PM$_{2.5}$ the main contributors; an IQR increase in each of PM$_{1}$, PM$_{2.5}$, PM$_{10}$, O$_3$ and NO$_2$ individually lowered STAT6 methylation. The canalicular stage (16-24 gestational weeks) was the critical window for PM$_{1}$ and PM$_{2.5}$ and the mixture; saccular stage for PM$_{10}$ and NO$_2$, embryonic for O$_3$. Exploratory analyses found no association of STAT6 or FOXP3 methylation with childhood asthma or wheezing. Weakness: case and control counts are not given in the abstract, and window-specific estimates from correlated LUR series are prone to spurious window selection. Relevance: window-resolved exposure needs time-resolved residential series, which LUR approximates and home sensors measure.}
+{10.1038/s41390-026-05691-0}
+
+\paperentry{OVA-asthma BALB/c mice: coal fly ash raises airway hyperresponsiveness, inflammation and mucus with lung iron loading, lipid peroxidation and ferroptosis-protein changes; ferrostatin-1 attenuates (doses not in abstract)}
+{Exposure to Coal Fly Ash Exacerbates Allergic Asthma and Is Associated with Pulmonary Ferroptosis-Related Alterations.}
+{Biology}
+{Coal fly ash was characterised for physicochemical and iron-bearing properties and given to female BALB/c mice in an ovalbumin-induced allergic asthma model. Exposure worsened airway hyperresponsiveness, pulmonary inflammation, mucus hypersecretion and goblet-cell hyperplasia, together with higher lung iron, weaker antioxidant defences, more lipid peroxidation and altered ferroptosis-related proteins. The ferroptosis inhibitor ferrostatin-1 attenuated hyperresponsiveness, inflammation and other pathology and partly reversed the ferroptosis-associated changes. The authors restrict the conclusion to 'the present experimental exposure conditions'. Weakness: dose, route and particle size are not in the abstract; ferrostatin-1 has off-target antioxidant effects, so rescue supports oxidative injury broadly rather than ferroptosis specifically. Relevance: iron-rich combustion particles are a component optical sensors cannot distinguish; no measurement content.}
+{10.3390/biology15232281}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Mechanistic toxicology\hfill 1 record}{Violet}
+
+\paperentry{bioRxiv preprint: male mice under real-world ambient PM$_{2.5}$ (mean 13.9 $\mu$g\,m$^{-3}$) for 18 months vs filtered air: higher plasma creatinine, glomerular and tubular enlargement, PPAR-alpha/peroxisomal lipid remodelling and complex I/II loss; no fibrosis or inflammation}
+{Integrated multi-omics reveals kidney metabolic remodeling following chronic exposure to real-world PM$_{2.5}$ during aging}
+{bioRxiv (Cold Spring Harbor Laboratory)}
+{Preprint. Male mice were exposed to real-world ambient PM$_{2.5}$ or filtered air for 18 months, from early adulthood to old age, at a mean PM$_{2.5}$ of 13.9 $\mu$g\,m$^{-3}$. Kidney function, electron microscopy, AI-based quantitative histopathology and integrated transcriptomic, lipidomic and metabolomic profiling were combined. Exposure increased plasma creatinine and was associated with glomerular and tubular enlargement without more proteinuria, urinary injury biomarkers, interstitial fibrosis or macrophage infiltration. Multi-omics linked tubular enlargement to altered lipid metabolism (more phosphatidylethanolamine and ether-linked PE, PPAR-alpha and peroxisomal pathway enrichment), downregulated translation programmes, mitochondrial ultrastructural abnormalities and lower complex I and II subunit abundance. Weakness: not peer reviewed; creatinine magnitude and group sizes are not given in the abstract, and male-only. Strength: an ambient-relevant 13.9 $\mu$g\,m$^{-3}$ over most of the lifespan, unlike typical instillation doses. Relevance: supports CKD epidemiology at near-guideline concentrations.}
+{10.64898/2026.12.08.772213}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 2 records}{Clay}
+
+\paperentry{Hong Kong 2017-2025 road-level PM$_{2.5}$ by commuting period: K-LUR-GTWR plus Landsat/Sentinel-2 TOA reflectance, then XGBoost on mobile data; LOSO R2 0.83/0.80, TOA lifts morning R2 0.82 to 0.87 (RMSE 4.70 to 3.99 $\mu$g\,m$^{-3}$); evening 1.96-3.39 $\mu$g\,m$^{-3}$ higher}
+{Fine-Scale Estimation of PM$_{2.5}$ During Morning and Evening Commuting Periods Using Satellite TOA Reflectance and Mobile Measurements}
+{Remote Sensing}
+{Two-stage model of morning and evening commuting-period PM$_{2.5}$ on Hong Kong roads, 2017-2025. Stage 1: kriging-informed land-use regression with geographically and temporally weighted regression (K-LUR-GTWR) on regulatory monitoring, adding Landsat 8/9 and Sentinel-2 top-of-atmosphere reflectance when a valid morning overpass existed. Stage 2: XGBoost fitted to road-aggregated mobile PM$_{2.5}$ using stage-1 estimates and local predictors. Leave-one-station-out R2 was 0.83 (morning) and 0.80 (evening); for satellite-matched morning observations TOA reflectance raised R2 from 0.82 to 0.87 and cut RMSE from 4.70 to 3.99 $\mu$g\,m$^{-3}$; road-grouped validation R2 0.89 and 0.83. Evening concentrations were 1.96-3.39 $\mu$g\,m$^{-3}$ higher and more spatially variable, peaking along dense corridors. Weakness: satellite information enters only for morning overpasses, so the evening model is LUR plus mobile data; mobile sampling routes and instruments are not described in the abstract. Relevance: a template for fusing mobile and fixed sensors into commute-period exposure surfaces.}
+{10.3390/rs18244302}
+
+\paperentry{Hangzhou, four urban green-space types monitored for microclimate and six pollutants: 3D green volume positively associated with PM$_{2.5}$ reduction rate but negatively with PM$_{10}$ and AQI improvement; type differences not significant after Bonferroni}
+{Joint Effects of Vegetation Attributes and Microclimate on the Reduction in Air Pollutants Across Different Types of Urban Green Spaces: A Case Study of Hangzhou}
+{Atmosphere}
+{Field campaign in central Hangzhou across four green-space types (urban park, neighbourhood, roadside, under-viaduct) with simultaneous monitoring of microclimate and six air pollutants, analysed with ANOVA, Spearman correlation and multiple linear regression. Three-dimensional green volume was positively associated with the PM$_{2.5}$ reduction rate but strongly negatively with the PM$_{10}$ reduction rate and the comprehensive AQI improvement rate; shrub-layer diversity was positively associated with AQI improvement, herb-layer diversity with PM$_{10}$ and AQI improvement. Temperature was negatively associated with O$_3$ reduction; RH positively with NO$_2$ reduction. After Bonferroni correction, no difference between green-space types was significant. Weakness: instrument types, campaign length and number of sites are not given in the abstract, and opposite-sign associations of green volume with PM$_{2.5}$ and PM$_{10}$ within a few sites suggest noise rather than mechanism. Relevance: within-park gradients of a few $\mu$g\,m$^{-3}$ are at the edge of what uncalibrated low-cost sensors can resolve.}
+{10.3390/atmos17121246}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 3 records}{Amber}
+
+\paperentry{40-station, 3-year hourly network (1.05 million station-hours): stacked ensemble 1-h-ahead PM$_{2.5}$ RMSE 6.58 $\mu$g\,m$^{-3}$ (R2 0.446), unseen stations 6.46 (0.493), 19.4\% below persistence but not better than gradient boosting; alarm engine kappa 0.825, alerts cut 39\%}
+{A Hybrid Machine Learning Framework using Big-Data Analytics for Environmental Automated Alarm Management in Air Quality Monitoring Networks}
+{Environmental Industry Letters}
+{Machine-learning alarm-management framework for air-quality monitoring networks, tested on 1,052,160 station-hours from 40 stations over three years (six criteria pollutants, five meteorological covariates). For one-hour-ahead PM$_{2.5}$, a stacked ensemble achieved RMSE 6.58 $\mu$g\,m$^{-3}$ (R2 0.446) on a temporal hold-out and 6.46 (R2 0.493) on unseen stations, 19.4\% below persistence, but not significantly better than gradient boosting alone (Wilcoxon p=0.99). Forecasts fed a four-tier WHO-referenced alarm engine with hysteresis, debounce, Isolation-Forest sensor-fault screening and spatial-temporal flood suppression, which matched oracle alarm states with 93.98\% accuracy (kappa 0.825), a 4.12\% false-alarm rate, and cut operator alerts by 39.3\% (420 to 255). Weakness: network location and instrument type are not given, and an R2 below 0.5 for one-hour-ahead PM$_{2.5}$ is weak relative to persistence-dominated benchmarks. Relevance: fault screening plus alarm deduplication is directly portable to dense low-cost networks, where nuisance alarms scale with node count.}
+{10.15157/eil.2026.4.2.148-173}
+
+\paperentry{PACE-OCI hyperspectral dust AOD retrieval (81,824 cells, 123 groups) vs CAMS EAC4: row-wise conformal calibration gives 0.860 coverage at nominal 0.90, group-disjoint 0.899; coverage 0.677 in the top dust quartile, 0.292 in the worst group}
+{Grouped Dependence Breaks Conformal Coverage in Hyperspectral Aerosol Retrieval: A Closed-Form Diagnostic and Locality-Aware Repair}
+{Remote Sensing}
+{Uncertainty-quantification study for a machine-learning mineral-dust AOD retrieval from hyperspectral top-of-atmosphere reflectance of the PACE Ocean Color Instrument: 145 granules, 81,824 grid cells in 123 spatiotemporal groups over the Sahara, Mediterranean and Europe, referenced to CAMS EAC4 dust AOD at 550 nm. Conformal calibration on randomly drawn rows gave 0.860 empirical coverage at nominal 0.90; group-disjoint calibration 0.899. A closed-form approximation in the intra-group correlation predicted the loss to within 0.012. Marginal validity hid conditional failure: coverage 0.677 in the highest dust quartile, 0.292 in the worst group and 0.597 on withheld southern groups; conformalised quantile regression and a geographic-kernel variant recovered 0.763 and 0.879. Weakness: the reference is a reanalysis, not AERONET, so 'coverage' is agreement with another model. Relevance: the same exchangeability failure affects any sensor calibration validated with random rather than site-held-out splits.}
+{10.3390/rs18244307}
+
+\paperentry{LED-phototransistor transmission sensor (<400 g) on a UAV detects single airborne particles down to \textasciitilde{}200 um on the bench and \textasciitilde{}100 um in flight; estimates particle cross-section; far above PM$_{10}$ range}
+{In-Flight Detection of Airborne Particles Using a Low-Cost Optical Drone Payload.}
+{Sensors (Basel, Switzerland)}
+{Proof-of-concept optical payload using an LED and phototransistor in a simple transmission geometry to detect airborne particles. Bench characterisation showed reliable detection of particles as small as 200 um, with indications of smaller sizes; a prototype under 400 g mounted on an unmanned aerial vehicle detected particles down to about 100 um under near-field conditions and estimated each particle's cross-sectional area. The authors present it as a scalable low-cost solution for small UAVs. Weakness: detection thresholds of 100-200 um are two orders of magnitude above PM$_{10}$, so this is a large-particle (spray, pollen aggregate, debris) counter, not a PM instrument; no comparison with an OPC or counting-efficiency curve is reported. Relevance: drone-borne sensing is relevant to vertical profiling, but this design cannot see respirable particles; cited here to mark the gap rather than as PM sensing.}
+{10.3390/s26237537}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 3 records}{Amber}
+
+\paperentry{Birbhum, West Bengal: District Silicosis Board confirmed silicosis in 299 of 1,499 screened workers (2025-2026); stone crushing 71\%, >20 y exposure 45\%, active silicotuberculosis 12.4\%, restrictive defect 55\%}
+{Silica Dust Exposure Pattern, Job Categorization, and Severity of Silicosis and Silicotuberculosis Amongst Silica-Exposed Population in Birbhum District, West Bengal, India.}
+{Ann Glob Health}
+{Cross-sectional study across four blocks of Birbhum district, West Bengal (May 2025-January 2026): frontline screening, block camps and referral to the District Silicosis Diagnosis Board, with ILO 2021 radiograph criteria, HRCT and spirometry. The Board confirmed silicosis in 299 of 1,499 workers; 80.3\% male, stone crushing the dominant exposure (71.2\%), exposure over 20 years in 44.5\%. Active silicotuberculosis was confirmed in 12.4\% and 66.6\% had any TB history; severe breathlessness (mMRC 3-4) in 72.2\% (92.4\% in Mohammed Bazar); restrictive defect was the dominant pattern (55.2\%); small rounded opacities predominated (84.9\%). Weakness: no dust measurements, so exposure-response cannot be estimated, and referral-based case finding inflates severity relative to the exposed population. Relevance: informal stone-crushing clusters are a setting where cheap respirable-dust monitors could provide the exposure data that compensation boards lack.}
+{10.5334/aogh.5331}
+
+\paperentry{Hard-rock roadway, CFD-DPM plus field test: particles >10 um stay in the lower 0-1 m; combined spray-and-extraction cut total dust \textasciitilde{}57\% and optical fine (<=10 um) dust \textasciitilde{}65\% vs no control, \textasciitilde{}41\% and \textasciitilde{}55\% vs extraction alone}
+{CFD–DPM Simulation of Particle-Size-Dependent Dust Migration and Preliminary Field Evaluation of Combined Spray-and-Extraction Dust Control in a Hard-Rock Roadway}
+{Applied Sciences}
+{Three-dimensional CFD with a discrete-phase model simulated particle-size-dependent dust migration from roadheader cutting in a hard-rock roadway, followed by field tests of no control, extraction alone and a combined spray-and-extraction layout. Simulations showed highly non-uniform dust near the roadheader with downstream transport; particles larger than 10 um settled within the lower 0-1 m, finer particles were carried higher. The migration-informed layout placed spray suppression low and extraction in the middle and upper zones. Relative to no control it reduced average total dust by about 57\% and optical fine particles (<=10 um) by about 65\%; relative to extraction alone by about 41\% and 55\%. Weakness: the field comparison appears to be single conditions without replication or variance, the optical instrument is not named, and optical counters are known to undercount crystalline silica mass. Relevance: optical fine-dust monitors carry the evaluation; their calibration to gravimetric respirable dust is what makes the 65\% figure meaningful.}
+{10.3390/app162412367}
+
+\paperentry{Wistar rats, organic dust 1-10 um at 15 mg/m3 for 60 days then 30 days clean: persistent inflammatory pulmonary fibrosis, leukocytosis 12.3 to 16.6 x10e9 per L, transient 15\% fall in thymocyte mitochondrial activity}
+{Hematological and mitochondria-related alterations in the thymus and spleen of rats subjected to prolonged exposure to organic dust}
+{Medical Immunology (Russia)}
+{Male Wistar rats were exposed to organic dust (particles 1-10 um, mean 15 +/- 4 mg/m3 daily) for 60 days and then kept dust-free for 30 days. By day 60 the rats showed inflammatory pulmonary fibrosis that did not resolve in the recovery period, with diffuse and focal leukocytic infiltration. Leukocytosis rose from 12.30 to 16.64 x 10e9 per L by day 90 (p=0.016), with a higher lymphocyte index. Thymocyte mitochondrial energy activity fell 15.2\% by day 30 (p=0.016) and recovered; splenocyte changes were not significant. Weakness: dust source and composition are not specified, group sizes are small (Mann-Whitney on a few animals), no unexposed parallel control is described, and 15 mg/m3 is an extreme occupational concentration. Relevance: organic-dust workplaces (agriculture, grain, textiles) are where respirable-dust sensing is scarce; the study itself has no measurement value.}
+{10.15789/1563-0625-ham-3474}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 1 record}{Slate}
+
+\paperentry{Metadata only: long-term ultrafine particles and NO$_2$ and incident chronic kidney disease, prospective study of 103,119 adults in the Netherlands (Environ. Int.)}
+{Long-term exposure to ultrafine particles and nitrogen dioxide and incident chronic kidney disease: a prospective study of 103,119 adults in the Netherlands}
+{Environment International}
+{\textsc{metadata only.} Metadata only: no abstract was available at harvest. The title reports a prospective study of 103,119 adults in the Netherlands relating long-term exposure to ultrafine particles and nitrogen dioxide to incident chronic kidney disease (Environment International). The UFP exposure model, follow-up, case numbers and effect estimates are not in the record, and no finding is asserted. Weakness: unverifiable from metadata; Dutch national UFP surfaces are typically mobile-monitoring-based land-use regression, with correspondingly modest explained variance. Relevance: UFP is a metric low-cost optical sensors cannot measure at all; national UFP cohorts depend on mobile campaigns with research-grade counters, which is the honest boundary of low-cost sensing.}
+{10.1016/j.envint.2026.110665}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{13 December 2026}, single day (Sunday). Harvester legs: \textbf{PubMed} health \textbf{6}, sensing \textbf{1}; \textbf{Europe PMC} \textbf{33}; \textbf{Crossref by ISSN} \textbf{11}; arXiv returned no record dated in the window; OpenAlex HTTP harvester 403 (known). 51 raw, 1 already carried, 5 removed by cross-source dedupe $\rightarrow$ 45 fresh. \textbf{PubMed connector} (EDAT 12--20 December, 98 PMIDs bucketed by entry date; 1 for this day; \texttt{\_conn\_1221.py}): 1 appended. \textbf{OpenAlex} publication-date leg (public API; sensing 8, health 49): 37 off-topic titles, 3 seen, rejected or without DOI, \textbf{11 appended} (OpenAlex PMIDs dropped). Cross-day assignment moved 9 records to 12 December $\rightarrow$ \textbf{48 screened}. Abstracts: efetch filled 3 of 4; Environment International and Building and Environment deposits without abstracts were screened on metadata.
+\textbf{13 admitted}, \textbf{35 rejected} with logged reasons (\texttt{\_rej\_1221\_13.py}), including two Zenodo policy essays that restate published evidence without new analysis. bioRxiv/medRxiv, alphaXiv, Consensus and scholar/paper-search cross-checks not run; trial watch is run once for the 12--20 December backfill.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}

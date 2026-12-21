@@ -1,0 +1,331 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{12 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-12\;\;\textcolor{Amber}{\textbar}\;\;Entry window 12 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;26 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{26}{RECORDS IN SCOPE\\(62 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{9}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{4}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{4}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}A backpack walked through New York City reads higher street-level PM$_{2.5}$ than every network, model and satellite product it was compared with --- and the citizen-science PurpleAir network sits closest to it.}\\[1.4mm]
+\footnotesize
+\textit{J.\ Geophys.\ Res.\ Atmos.} The Portable Atmospheric Composition Kit (PACK) was carried on walks and bike, bus and subway rides for four weeks (22 July--16 August 2023). Outdoor PM$_{2.5}$ medians ran 5--35\,$\mu$g\,m$^{-3}$; underground subway platforms reached 80\,$\mu$g\,m$^{-3}$. Against PACK, EPA AQS, three air-quality models (4, 12, 25\,km) and a geostationary surface PM$_{2.5}$ product all read low, by up to $-$8\,$\mu$g\,m$^{-3}$ ($-$53\,\%); PurpleAir by $-$3\,$\mu$g\,m$^{-3}$ ($-$16\,\%). The 4\,km model was not consistently better than the coarser ones.
+\textbf{Where it is weak:} one summer, one instrument, route-chosen sampling, and no reported reference check of the PACK optical sensor itself --- part of ``everything reads low'' may be PACK reading high in humid air.
+\textbf{Why it matters here:} the ordering (personal $>$ PurpleAir $>$ regulatory monitors and models) is the case for dense low-cost networks as the exposure layer between fixed monitors and people.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Atrial fibrillation: a pooled HR of 1.08 that rests on two cohorts.} A meta-analysis of seven independent cohorts (37.8 million adults, 5.3 million incident AF events; \textit{Ecotoxicol.\ Environ.\ Saf.}) gives HR 1.08 (1.03--1.13) per 10\,$\mu$g\,m$^{-3}$ long-term PM$_{2.5}$. Two administrative cohorts carry 88\,\% of the weight and dropping either puts the interval across 1; I$^2$ falls from 61\,\% to 0.3\,\% without GOT-MONICA. Certainty moderate, not high.
+
+\item \textbf{Constituent mixtures move apolipoproteins in a 59-person panel.} South China students with 24-h on-site speciated PM$_{2.5}$ over six visits: a quartile increase in the water-soluble ion mixture lowered ApoA-I by 2.35\,\% ($-$3.90 to $-$0.76); the metalloid/non-metal mixture raised LDL-C by 6.62\,\% (3.31--10.04). No methylation mediation survived FDR. Small $n$ and many mixture groupings; Si and Mg weights may index crustal dust.
+
+\item \textbf{Low-cost network agreement, measured rather than assumed.} An IoT node study (36,650 paired observations) finds near-perfect inter-node agreement for temperature and RH (CCC 0.984, 0.975) but poor agreement and positive bias for PM$_{2.5}$ and PM$_{10}$ that survives hourly averaging (\textit{EASI}). A Sensors paper adds a Byzantine-fault-tolerant edge architecture for PM$_{10}$ networks, evaluated only in simulation; its single-station XGBoost forecast reaches R$^2$ 0.594 (RMSE 17.7\,$\mu$g\,m$^{-3}$).
+
+\item \textbf{Indoor removal measured in the room.} An electrostatic portable air cleaner tested in an occupied office reached apparent in situ CADR 227--979\,m$^3$\,h$^{-1}$, highest below 0.1\,$\mu$m and close to the rating; accumulation-mode half-lives were 5.3--5.7\,min with 63--72\,\% reduction, ozone $<$4\,ppb (\textit{Atmosphere}). One session per condition. A full-scale train mock-up protocol finds whole-HVAC ePM1 filtration better than local purifiers (\textit{Atmos.\ Environ.\ X}).
+
+\item \textbf{Exposure basis (x1).} Of the 10 health-side records with a recoverable primary exposure, 8 are measured --- six of them laboratory exposure systems in animal or cell studies, plus the on-site sampled lipid panel and the Shenyang city monitors behind the influenza series --- one is modelled (TAP constituent surfaces behind the adolescent aggression study) and one is a questionnaire proxy. No health record today rests on a low-cost sensor; the low-cost-sensor evidence is all on the sensing side (IoT node agreement, PurpleAir as comparator in New York).
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+This issue is built on the \textbf{21 December 2026} run (started 15:51 CST). Scheduled runs for 12--20 December did not fire; \texttt{last\_entry\_date} stood at 11 December. Before 22:00 CST the newest buildable day is 20 December, so this run owes nine dailies (\textbf{12--20 December}) and the W50 (6--12 Dec) and W51 (13--19 Dec) weeklies. Candidates for the nine days were assembled into one cross-day set first, with each record assigned to its earliest day (\texttt{\_xday\_1221.py}); 12 December lost none to an earlier day and 1 to the rejected log. Three PubMed records with entry date 11 December, entered after that issue was harvested, are folded into this window. \textbf{12 December is covered in full.}\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 26 records: nine of ten bands occupied (no burden record). Sensing, forecasting \& instrumentation leads with 6 (PACK backpack, IoT node agreement, BFT edge architecture, ESP32 review, forecasting design, LIBS filters); exposure assessment \& modelling 5 (Delhi dispersion model, Holi/Diwali chemistry, amine uptake, SEM-EDS filters, Chengdu--Chongqing morphology); cardiovascular \& metabolic 4; respiratory 3; occupational \& indoor 3; neuro 2; reproductive, mechanistic and other clinical 1 each.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture of the 26 records: experimental / toxicology 7 (four animal or cell studies, the amine-uptake kinetics experiment and the SEM-EDS and LIBS filter methods), review / synthesis 5 (AF meta-analysis and four narrative reviews), metadata only 4; 2 each for observational acute (Shenyang influenza series, student lipid panel), cross-sectional (adolescent aggression, dust-behaviour scale), modelling (BFT network simulation, forecasting-system design) and chamber / laboratory (office air cleaner, train mock-up); one measurement campaign (PACK) and one sensor co-location (IoT nodes). Right --- all 26 endpoints are singletons.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 11, unspeciated PM or emissions 8, PM$_{2.5}$ and PM$_{10}$ jointly 3, PM$_{10}$ only 2 (the Santiago forecasting station and the Shenyang influenza series), size-resolved number 1 and optical properties 1. Right --- geography: Global / multi-region 15 (reviews and the many records that state no location), China 4, and 2 each for South Asia (Delhi; Indian festival cities), Latin America (Santiago; Tucum\'an) and North America (New York; US classrooms); Middle East \& North Africa 1 (south-eastern T\"urkiye).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. In utero one record (the prenatal birth-outcome review); infancy/childhood two (Shenyang paediatric ALRI, elementary classrooms); adolescence one (aggression, age 10--18); working-age adults two (student lipid panel, T\"urkiye pulmonary clinic); older adults none.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Sensing spans co-location, measurement, modelling and laboratory method cells; cardiovascular combines review, toxicology and panel designs; the remaining health bands are single-design cells, and the four metadata-only records sit in exposure assessment and occupational \& indoor.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, two estimates from two studies. Incident atrial fibrillation, per 10\,$\mu$g\,m$^{-3}$ long-term PM$_{2.5}$: pooled HR 1.08 (1.03--1.13). Shenyang paediatric influenza PCR positivity at PM$_{10}$ 25\,$\mu$g\,m$^{-3}$ versus the median: cumulative OR 4.40 (1.73--11.16) --- an inverse association (lower PM$_{10}$, higher positivity) that tracks season rather than toxicity.}\end{minipage}
+
+\vspace{2mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest_2.png}
+\figcap{Difference scale, two estimates from one panel (59 South China students). Per quartile increase in all constituents of a mixture: water-soluble inorganic ions, ApoA-I $-$2.35\,\% ($-$3.90 to $-$0.76); metalloids and non-metal elements, LDL-C +6.62\,\% (3.31--10.04). Increments differ across panels; nothing is pooled.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Neuro / mental health\hfill 2 records}{Deep}
+
+\paperentry{Cross-sectional, 19,852 adolescents in five Chinese provinces: PM$_{2.5}$ constituents (TAP) associated with aggression more strongly in males; mixture driven by organic matter, ammonium and sulfate; no effect sizes in abstract}
+{Sex differences in the associations between exposure to fine particulate matter constituents and aggression.}
+{Pediatr Res}
+{Cross-sectional survey (April-December 2021) of 19,852 adolescents aged 10-18 recruited by multi-stage cluster sampling in five Chinese provinces; 25.2\% met the aggression criterion on the Chinese Buss-Warren Aggression Questionnaire. Residential PM$_{2.5}$ and constituents came from the TAP machine-learning dataset. PM$_{2.5}$ and its constituents were more strongly associated with aggression in males than in females; mixture models attributed the association mainly to organic matter, ammonium and sulfate. The abstract reports no effect estimates or intervals. Weakness: single time point, self-reported behaviour, and constituent surfaces that are highly collinear at TAP resolution; attributing a behavioural outcome to OM versus sulfate from modelled, correlated fields is not identifiable, and school-level clustering of exposure and social environment is a strong confounder. Relevance: no measured exposure; adds nothing a sensing network could test without personal composition data.}
+{10.1038/s41390-026-05690-1}
+
+\paperentry{BALB/c mice: pre-conception PM plus gestational house-dust-mite challenge raises placental IL-4/IL-5 and skews p15 offspring hippocampal cytokines (pro-inflammatory up, IL-10 down) with lower microglial density}
+{A novel model of pre-pregnancy particulate matter exposure and house dust mite-induced maternal allergen-induced airway inflammation leading to altered maternal immune activation and increased neuroimmune responses in the offspring.}
+{J Neuroinflammation}
+{Mouse model of maternal immune activation: BALB/c dams received PBS, house dust mite (HDM) or PM before conception, then HDM or PBS challenge on gestational days 12.5 and 15.5 (groups PBS, PM, HDM, HDM+PM). HDM and HDM+PM dams showed elevated pro-inflammatory and Th2 serum cytokines and lung inflammation. Placental IL-4 and IL-5 were increased in the HDM+PM group. Fetal brains (GD15.5) showed lower MIP-2, MCP-1 and G-CSF with HDM and HDM+PM; at postnatal day 15 the hippocampus showed higher pro-inflammatory cytokines and lower IL-10, and the HDM+PM group had lower microglial density and soma size, with altered cortical and cerebellar cytokines. Weakness: PM type, dose and route are not reported in the abstract, PM-alone effects appear null, and no behavioural outcomes are given, so the combinatorial claim rests on cytokine panels with many comparisons. Relevance: mechanistic; no exposure-measurement content.}
+{10.1186/s12974-026-04045-1}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Cardiovascular \& metabolic\hfill 4 records}{Teal}
+
+\paperentry{Meta-analysis of 7 cohorts (37.8 million adults, 5.3 million events): incident atrial fibrillation HR 1.08 (1.03-1.13) per 10 $\mu$g\,m$^{-3}$ long-term PM$_{2.5}$; two administrative cohorts carry 88\% of weight, dropping either crosses the null}
+{Long-term exposure to fine particulate matter (PM(2.5)) and incident atrial fibrillation in adults: A systematic review and meta-analysis.}
+{Ecotoxicol Environ Saf}
+{Systematic review (MEDLINE, Embase, Web of Science, CINAHL to 31 August 2026; ROBINS-E; GRADE) of 15 reports, of which seven independent cohorts (37.8 million adults, 5.3 million incident AF events) entered a DerSimonian-Laird meta-analysis. Pooled HR 1.08 (95\% CI 1.03-1.13) per 10 $\mu$g\,m$^{-3}$ long-term PM$_{2.5}$; point estimates stable across variance estimators (1.02-1.08) and leave-one-out (1.06-1.11). I-squared fell from 60.8\% to 0.3\% when the GOT-MONICA cohort was omitted. Certainty moderate. Weakness: two administrative cohorts carry 88.2\% of the weight and omitting either leaves an interval spanning 1, so the pooled estimate is effectively two studies with outcome ascertainment from billing codes, which under-detects paroxysmal AF. Relevance: AF onset is acute; cohort-mean exposure cannot separate long-term from short-term triggering, which personal or dense-network sensing could.}
+{10.1016/j.ecoenv.2026.121183}
+
+\paperentry{South China panel, 59 students, 6 visits: per-quartile mixture increase, water-soluble ions -2.35\% ApoA-I (-3.90 to -0.76), metalloids/non-metals +6.62\% LDL-C (3.31-10.04); no methylation mediation survives FDR}
+{PM$_{2.5}$ chemical constituent mixtures and lipid biomarker responses in young adults: A repeated-measures panel study.}
+{Ecotoxicol Environ Saf}
+{Repeated-measures panel of 59 healthy college students from three South China campuses (baseline plus five visits, 2023), with 24-h on-site PM$_{2.5}$ sampling resolved into ions, metals, non-metal elements and carbonaceous species. Linear mixed-effects models and quantile g-computation: each quartile increase in all constituents of a mixture was associated with 2.35\% lower apolipoprotein A-I (95\% CI -3.90 to -0.76) for water-soluble inorganic ions and 6.62\% higher LDL cholesterol (3.31 to 10.04) for metalloids and non-metal elements; F- and Mg2+ (ApoA-I) and Si (LDL-C) carried the largest weights. No constituent-methylation association or indirect effect survived FDR. Weakness: 59 participants, multiple mixture groupings and outcomes give wide scope for chance; campus-level on-site samples, not personal, and Si/Mg weights may index crustal dust rather than causal species. Relevance: constituent attribution needs filter chemistry; optical sensors can only supply the mass time series.}
+{10.1016/j.ecoenv.2026.121182}
+
+\paperentry{Mice under real-ambient PM$_{2.5}$ exposure: metal deposition in the vessel wall, VSMC senescence/SASP via ROS-driven Wnt/beta-catenin suppression, elastic-fibre degradation and arterial stiffening; lycopene attenuates (no doses in abstract)}
+{Real-ambient PM(2.5) exposure accelerates arterial stiffness through Wnt/beta-catenin pathway-mediated cellular senescence.}
+{Ecotoxicol Environ Saf}
+{Mice exposed to real-world ambient PM$_{2.5}$ and vascular smooth muscle cells exposed in vitro. Exposure led to deposition of toxic metal constituents in the vascular wall, increased VSMC reactive oxygen species, elastic-fibre degradation and extracellular-matrix remodelling, and arterial stiffening; atomic force microscopy showed higher VSMC stiffness. Mechanistically, PM$_{2.5}$ induced VSMC senescence and a senescence-associated secretory phenotype; oxidative stress downregulated Wnt/beta-catenin signalling and stimulated versican and pro-inflammatory secretion. The antioxidant lycopene reduced ROS, senescence and SASP in vitro and attenuated stiffening in exposed mice. Weakness: the abstract gives no exposure concentration, duration or stiffness magnitudes, and in vitro doses for PM-extract experiments are typically far above inhaled deposition; the lycopene arm supports oxidative stress generally rather than the Wnt pathway specifically. Relevance: mechanistic support for vascular endpoints; no bearing on exposure measurement.}
+{10.1016/j.ecoenv.2026.121184}
+
+\paperentry{Narrative review: NADPH oxidase ROS, NF-kB/MAPK/NLRP3 signalling and eNOS uncoupling link inhaled PM$_{2.5}$ to endothelial dysfunction; causal role of endothelial injury in human PM$_{2.5}$ atherosclerosis judged unresolved}
+{Inhaled PM$_{2.5}$-Induced Endothelial Dysfunction and Atherosclerosis: Molecular Mechanisms of Oxidative Stress, Vascular Inflammation, and Impaired Nitric Oxide Signaling.}
+{Int J Mol Sci}
+{Narrative review of experimental, clinical and epidemiological evidence linking inhaled PM$_{2.5}$ to endothelial dysfunction and atherosclerosis. Experimental work implicates NADPH oxidase-dependent ROS, mitochondrial dysfunction and altered antioxidant responses; these interact with NF-kB, MAPK and NLRP3-inflammasome signalling to drive leukocyte recruitment, while oxidative NO inactivation and eNOS dysregulation lower NO bioavailability. Human studies associate particulate exposure with impaired vascular function and structural atherosclerosis. The authors state that findings vary across exposure conditions, models and endpoints, that molecular changes do not establish functional injury or plaque progression, and that the causal role of endothelial dysfunction in human PM$_{2.5}$ atherosclerosis remains unresolved. Weakness: no systematic search or appraisal; the call for environmentally relevant inhalation models implicitly concedes that much of the mechanistic base uses supra-ambient instillation doses. Relevance: none for sensing.}
+{10.3390/ijms272310559}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Respiratory \& allergic\hfill 3 records}{Sky}
+
+\paperentry{Shenyang, 15,543 paediatric ALRI admissions 2023-2024, DLNM on daily influenza PCR positivity: lower PM$_{10}$ (25 vs median $\mu$g\,m$^{-3}$) cumulative OR 4.40 (1.73-11.16); inverse pollutant associations track season, not toxicity}
+{Association of meteorological factors and air pollutants with influenza test positivity among hospitalized pediatric acute lower respiratory infection cases in Liaoning Province, China, 2023–2024}
+{One Health}
+{Two-hospital series of 15,543 paediatric acute lower respiratory infection episodes in Shenyang (2023-2024); 15.1\% influenza-positive (PCR stratum 18.0\%). Quasi-binomial GLMs with distributed-lag non-linear terms (lags 0-30 d) linked daily city-level environmental data to daily positivity. After FDR correction, temperature, wind, sunshine, CO, NO$_2$, O$_3$, PM$_{10}$ and SO$_2$ showed overall associations. Relative to medians, cumulative ORs were raised at low temperature (4.60, 1.13-18.78), short sunshine (9.08), high wind (7.87) and at LOWER CO (3.17), O$_3$ (4.19, 1.51-11.62), PM$_{10}$ at 25 $\mu$g\,m$^{-3}$ (4.40, 1.73-11.16) and SO$_2$ (2.97). Weakness: positivity among admitted children is a ratio driven by epidemic timing; two seasons give a handful of influenza waves, so 30-day lag structures and 'protective' low-pollution ORs mostly encode seasonality and post-COVID rebound, not exposure effects. Relevance: no inference about particle toxicity is possible; city-mean monitors are not the limiting factor.}
+{10.1016/j.onehlt.2026.101690}
+
+\paperentry{Research Square preprint: agricultural-soil PM (mostly <10 um, reported glyphosate/AMPA content) co-administered during OVA sensitisation raises eosinophilia, IL-5, mucus and OVA-IgE in mice and activates dendritic cells; PM alone not allergenic}
+{Agricultural soil-derived particulate matter as an environmental adjuvant in allergic airway inflammation}
+{Research Square}
+{Preprint. Female BALB/c mice were sensitised intranasally with ovalbumin with or without rural particulate matter (PMr) generated from agricultural soil, then challenged with OVA. PMr consisted of heterogeneous, mostly sub-10 um particles previously reported to contain glyphosate and AMPA. Co-exposure during sensitisation increased eosinophilic airway inflammation, pulmonary infiltrates, mucus production, allergen-stimulated IL-5 from lung cells and OVA-specific IgE; PMr alone did not induce an allergic phenotype. In bone-marrow dendritic cells PMr raised CD80, CD86, MHC II and IL-6. Weakness: not peer reviewed; dose relative to realistic dust deposition is not given, intranasal bolus is not inhalation, and the contributions of mineral matrix, endotoxin and the herbicide residues are not separated. Relevance: agricultural dust is coarse and episodic, a regime where optical low-cost sensors undercount; the adjuvant hypothesis would need PM$_{10}$ measurement.}
+{10.21203/rs.3.rs-11943601/v1}
+
+\paperentry{Turkish short form of the Dust Exposure Reduction Behavior Scale: 382 pulmonary outpatients, 9 items, 2 factors (avoidance; health protection/information) explaining 60.6\% of variance; borderline CFA absolute fit}
+{Development and Preliminary Psychometric Evaluation of a Turkish Short Form of the Dust Exposure Reduction Behavior Scale}
+{Healthcare}
+{Cross-cultural adaptation of the Dust Exposure Reduction Behavior Scale for Turkiye: 32 candidate items were reduced to 20 after expert review and two pilot rounds and field-tested in 382 adults attending a pulmonary outpatient clinic of a tertiary hospital in south-eastern Turkiye. Exploratory factor analysis supported a nine-item, two-factor structure (exposure avoidance behaviours; health protection and information management) explaining 60.56\% of variance; internal consistency was acceptable, and confirmatory factor analysis showed acceptable incremental but borderline absolute fit, with preliminary convergent and discriminant validity. Weakness: EFA and CFA were run in the same sample, which inflates fit; no test-retest reliability and no link to measured exposure. Relevance: behaviour scales could be paired with personal sensors to test whether reported avoidance actually lowers dose; that test is not done here.}
+{10.3390/healthcare14244350}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 1 record}{Sage}
+
+\paperentry{Systematic-review-informed narrative review (2022-2025 evidence) of prenatal PM$_{2.5}$, PM$_{10}$ and gases with adverse birth, neonatal and pregnancy outcomes; mixed results, calls for personal high-resolution monitoring and window-specific analysis}
+{Recent advances in understanding air pollutants and adverse birth outcomes with mechanistic and population perspectives.}
+{Ecotoxicol Environ Saf}
+{Narrative review informed by a systematic search of 2022-2025 cohort studies, umbrella reviews, systematic reviews and meta-analyses on prenatal ambient PM$_{2.5}$, PM$_{10}$, CO, ozone, NO, NO$_2$ and SO$_2$ and adverse birth, neonatal and pregnancy outcomes. It summarises pollutant-specific associations, pathways (inflammation, oxidative stress, epigenetic change, placental dysfunction, fetal-sex differences), critical exposure windows and seasonal variation, and susceptibility in low-SES women, those with pre-existing disease and assisted-reproduction pregnancies. It notes mixed results and no consensus, and argues that the field must move to personalised, high-resolution monitoring and identification of susceptibility windows. Weakness: no pooled estimates or risk-of-bias grading are reported, so it does not resolve the inconsistency it describes. Relevance: an explicit call, from the reproductive-epidemiology side, for personal sensor-grade exposure series across gestation.}
+{10.1016/j.ecoenv.2026.121179}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Mechanistic toxicology\hfill 1 record}{Violet}
+
+\paperentry{Human Tenon fibroblasts and rats (3 months concentrated ambient PM$_{2.5}$ before trabeculectomy): THBS2/SMAD2 activation, raised fibrotic markers, more subconjunctival collagen and inflammation, lower MMP-9}
+{PM(2.5) exposure accelerates conjunctival fibrosis via HTF activation and modulation of THBS2 and SMAD2 signaling.}
+{Eye Vis (Lond)}
+{Human Tenon's fibroblasts from strabotomy tissue were exposed to PM$_{2.5}$, and rats were exposed to concentrated ambient PM$_{2.5}$ for three months before trabeculectomy. Low-dose PM$_{2.5}$ was not cytotoxic but accelerated fibroblast migration; RNA-seq showed thrombospondin-2 (THBS2) upregulation and ECM-receptor pathway activation, confirmed as THBS2-SMAD2 activation with higher alpha-SMA, fibronectin and collagen expression. Exposed rats showed more collagen deposition and inflammatory infiltration in the conjunctiva and subconjunctival space after surgery, with lower MMP-9. Weakness: the abstract gives no concentrations or exposure-chamber levels, the causal role of THBS2 is not shown by knockdown in vivo, and post-surgical scarring in rats is a narrow model of human pterygium or bleb failure. Relevance: the eye is directly exposed, but nothing here bears on measurement.}
+{10.1186/s40662-026-00523-y}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 5 records}{Clay}
+
+\paperentry{Quadrant-based large-area SEM-EDS mapping of 13 PM$_{2.5}$ filters (Tucuman 2023) agrees with single-particle analysis in elemental trends; Si-rich Al-Fe-Si signature and soot-like aggregates during the sugarcane burning season}
+{Development of a Quadrant-Based Large Area Mapping SEM-EDS Workflow for Environmental Analysis of PM(2.5).}
+{Molecules}
+{Development of a quadrant-based large-area mapping (LAM) SEM-EDS workflow for heterogeneous PM deposits, demonstrated on 13 PM$_{2.5}$ filter samples from Tucuman, Argentina (2023). Against conventional single-particle analysis on two fibreglass filters, LAM reproduced overall elemental-composition trends, with element-specific differences examined by parity and Bland-Altman plots. Low-voltage high-magnification imaging resolved clustered, fluffy soot-like aggregates during the active burning period. Seasonally, Al-Fe-Si ternary analysis shifted toward Si-rich compositions in burning months versus mixed mineral-dust profiles outside harvest. Weakness: 13 filters and a two-filter method comparison; SEM-EDS is semi-quantitative for light elements on fibreglass substrates (which are themselves Si-rich), so the Si shift could partly reflect substrate exposure as loading changes. Relevance: an inexpensive source-signature check for biomass-burning seasons that could ground-truth what low-cost optical sensors record as mass.}
+{10.3390/molecules31234305}
+
+\paperentry{Flow-tube uptake of dimethylamine on ammonium sulfate mixed with sucrose, citric or oxalic acid: solid AS uptake 10x below liquid; AS-oxalic acid lowest gamma (1.37e-4) via gel formation; viscosity offsets acidity}
+{Initial Phase State and Chemical Characteristics of Inorganic–Organic Mixed Particles Simultaneously Affect Heterogeneous Uptake of Dimethylamine}
+{Environmental Science \& Technology}
+{Laboratory study of how relative humidity-dependent phase state (viscosity) and acidity jointly control dimethylamine (DMA) reactive uptake on particles of ammonium sulfate (AS) alone and mixed with sucrose, citric acid or oxalic acid. At equal RH, solid AS showed uptake coefficients ten times lower than liquid AS. AS-oxalic acid gave the lowest observed coefficient, (1.37 +/- 0.03) x 10\textasciicircum{}-4, attributed to gel-like formation, with a phase transition at the onset of uptake. Viscosity partly offset the acidity enhancement for both oxalic and citric acid mixtures, and non-reactive but viscous sucrose also lowered uptake through diffusion limitation. Weakness: binary surrogate mixtures at fixed RH do not capture ambient organic complexity, and the RH range is not given in the abstract. Relevance: amine uptake contributes to secondary aerosol mass and hygroscopicity, which govern the humidity artefacts low-cost optical sensors must correct.}
+{10.1021/acs.est.6c10642}
+
+\paperentry{Metadata only: performance evaluation of a line-source dispersion model for traffic-related air pollution in Delhi (Atmos. Pollut. Res.)}
+{Performance evaluation of a line source dispersion model for predicting traffic-related air pollution in Delhi}
+{Atmospheric Pollution Research}
+{\textsc{metadata only.} Metadata only: no abstract was available from Crossref, Europe PMC or PubMed at harvest. The title reports a performance evaluation of a line-source dispersion model for predicting traffic-related air pollution in Delhi, published in Atmospheric Pollution Research. Which pollutants (PM$_{2.5}$, PM$_{10}$, NOx, CO) were modelled, the evaluation dataset and the performance statistics cannot be stated from the record, and no finding is asserted here. Weakness: content unverifiable from metadata; inclusion rests on the title. Relevance: near-road dispersion models in Delhi are a natural comparator for dense low-cost sensor deployments along corridors, so the full text is worth retrieving if it evaluates against monitors.}
+{10.1016/j.apr.2026.103319}
+
+\paperentry{Metadata only: contrasting chemical drivers of episodic PM$_{2.5}$ during Holi and Diwali in inland and coastal Indian cities (Atmos. Pollut. Res.)}
+{Contrasting chemical drivers of episodic PM$_{2.5}$ during holi and diwali for inland and coastal Indian cities}
+{Atmospheric Pollution Research}
+{\textsc{metadata only.} Metadata only: no abstract was available at harvest. The title describes a comparison of the chemical drivers of episodic PM$_{2.5}$ during the Holi and Diwali festivals in inland versus coastal Indian cities (Atmospheric Pollution Research). Cities, sampling methods, species measured and magnitudes are not stated in the record, and no finding is asserted. Weakness: unverifiable from metadata. Relevance: festival fireworks and biomass episodes produce extreme, short, compositionally unusual PM peaks where optical low-cost sensor mass calibrations derived for background aerosol are most likely to fail; composition data from such episodes are useful calibration context.}
+{10.1016/j.apr.2026.103321}
+
+\paperentry{Metadata only: urban morphology, land surface temperature and PM$_{2.5}$ via ventilation-related pathways with nonlinear patterns in Chengdu and Chongqing (Sustain. Cities Soc.)}
+{Linking urban morphology to land surface temperature and PM$_{2.5}$: Ventilation-related pathways and nonlinear patterns in Chengdu and Chongqing}
+{Sustainable Cities and Society}
+{\textsc{metadata only.} Metadata only: no abstract was available at harvest. The title describes an analysis linking urban morphology to land surface temperature and PM$_{2.5}$ through ventilation-related pathways, with nonlinear patterns, in Chengdu and Chongqing (Sustainable Cities and Society). The PM$_{2.5}$ data source (monitors, satellite-derived surface or model), spatial resolution and methods are not stated, and no finding is asserted. Weakness: unverifiable from metadata. Relevance: morphology-dependent ventilation is the main reason fixed monitors misrepresent neighbourhood exposure in basin cities, which is the case for dense sensor siting.}
+{10.1016/j.scs.2026.108211}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 6 records}{Amber}
+
+\paperentry{NYC PACK backpack, 4 weeks of walks, bike, bus and subway: street PM$_{2.5}$ medians 5-35 $\mu$g\,m$^{-3}$, subway platforms up to 80; EPA AQS, models and GOES product all read lower (to -8 $\mu$g\,m$^{-3}$, -53\%), PurpleAir closest (-3 $\mu$g\,m$^{-3}$, -16\%)}
+{Street- to Space-Based Observations for Quantifying Air Pollution in New York City: Insights From Portable Instruments, Satellites, and Numerical Models}
+{Journal of Geophysical Research Atmospheres}
+{The Portable Atmospheric Composition Kit (PACK) backpack was carried on walks and bike, bus and subway rides across New York City for four weeks (22 July-16 August 2023). Outdoor PM$_{2.5}$ medians ranged 5-35 $\mu$g\,m$^{-3}$ and ozone medians 10-65 ppbv; underground subway platforms reached 80 $\mu$g\,m$^{-3}$ at high time resolution. Against the PACK outdoor data, every comparator read low for PM$_{2.5}$: EPA AQS, three models (4, 12, 25 km) and a geostationary surface product by up to -8 $\mu$g\,m$^{-3}$ (-53\%), PurpleAir by -3 $\mu$g\,m$^{-3}$ (-16\%). Ozone datasets read high by up to 13 ppbv (41\%); the 4 km model was not consistently better. Weakness: one summer, one instrument and route-chosen sampling; the PACK optical sensor's own humidity and composition bias is not reported against a reference, so 'everything reads low' may partly be PACK reading high. Relevance: direct evidence that dense low-cost networks sit closer to street-scale exposure than regulatory monitors or 4-25 km models.}
+{10.1029/2026jd047768}
+
+\paperentry{IoT node network, 36,650 paired observations (Jul-Nov 2025): temperature/RH agree (CCC 0.984/0.975), PM$_{2.5}$ and PM$_{10}$ show poor inter-node agreement with positive mean differences (Wilcoxon p<0.001); redundancy does not ensure consistency}
+{Statistical assessment of agreement among IoT sensor nodes for monitoring environmental variables and air quality}
+{EASI: Ingeniería y Ciencias Aplicadas en la Industria}
+{Agreement study of redundant IoT environmental nodes using 36,650 paired observations of temperature, relative humidity, CO$_2$, PM$_{2.5}$ and PM$_{10}$ (July-November 2025), with Lin's concordance correlation coefficient, Bland-Altman limits, two-sided Wilcoxon tests and hourly aggregation as sensitivity analysis. Temperature and RH agreed closely (CCC 0.984 and 0.975, near-zero bias). CO$_2$ agreed poorly despite similar means (limits of agreement -63 to +63 ppm). PM$_{2.5}$ and PM$_{10}$ differed significantly between nodes (p<0.001) with poor agreement and positive mean differences, and the pattern persisted after hourly averaging, with residual temporal dependence. Weakness: sensor model, node spacing and any reference instrument are not given in the abstract, so inter-node disagreement cannot be split into unit-to-unit bias, siting and humidity artefact; with 36,650 serially correlated pairs, the p-values are uninformative. Relevance: a direct reminder that unit-level calibration, not node redundancy, is what makes a low-cost PM network quantitative.}
+{10.53591/easi.v3i2.3626}
+
+\paperentry{Conceptual Byzantine-fault-tolerant edge/IoT architecture for PM$_{10}$ networks; leader election converges <5 s in 10-15 node simulations; retrospective XGBoost on one Santiago station R2 0.594, RMSE 17.7 $\mu$g\,m$^{-3}$}
+{BFT-PM$_{10}$: A Resilient Distributed Architecture for Real-Time Air Quality Forecasting.}
+{Sensors (Basel)}
+{Proof-of-concept architecture for fault-tolerant urban PM$_{10}$ monitoring that layers IoT sensors, edge nodes and cloud analytics with a Byzantine-fault-tolerant leader-election protocol. In simulated topologies of 10-15 nodes, leader selection converged within 5 s under crash and omission faults with balanced follower energy overhead. Separately, five forecasters were trained retrospectively on daily PM$_{10}$ lags and cumulative rainfall from the O'Higgins Park station in Santiago; XGBoost gave the lowest test error (R2 0.594, RMSE 17.68 $\mu$g\,m$^{-3}$), barely ahead of linear regression (R2 0.586, RMSE 17.87). Weakness: no physical deployment and no low-cost sensor data; the network and the forecaster are evaluated on different data, and forecasting from one regulatory station says nothing about handling malicious or drifting nodes. Relevance: fault tolerance for distributed PM networks is a real gap, but here it is addressed in simulation only.}
+{10.3390/s26237388}
+
+\paperentry{Review of ESP32-based indoor air quality monitors: laser-scattering PM, NDIR/photoacoustic CO$_2$ and MOS gas sensors, calibration evidence, regression-to-LSTM prediction and TinyML; open problems sensor drift, short indoor datasets, offline-vs-device accuracy gap}
+{Intelligent Indoor Air Quality Monitoring and Prediction System Using ESP32: A Review}
+{Zenodo (CERN European Organization for Nuclear Research)}
+{Literature review (Zenodo deposit) of indoor air quality monitoring and prediction systems that can be built on the ESP32 microcontroller. It covers indoor pollutants and guideline values, the sensor classes used in student and research prototypes (NDIR and photoacoustic CO$_2$, laser-scattering particulate sensors, metal-oxide gas sensors) and published evidence on their accuracy and calibration, compares reported IoT systems by controller, measured parameters and data platform, and reviews prediction from linear regression and random forests to LSTM and GRU, including quantised on-device TinyML models. Open problems named: sensor drift, a lack of long indoor datasets, and the gap between offline-reported and on-device prediction accuracy; a localhost-server ESP32 design is proposed. Weakness: non-peer-reviewed, no systematic search or quantitative synthesis of calibration performance, so it cannot be used to benchmark sensor error. Relevance: maps the hobbyist-to-research hardware stack but adds no new performance data.}
+{10.5281/zenodo.25099850}
+
+\paperentry{Design proposal for an urban air-quality forecasting system (PM$_{2.5}$, PM$_{10}$, NO$_2$, SO$_2$, CO): acquisition, validation, forecasting engine (persistence, RF, GBT, LSTM), GIS front end; no data or skill reported}
+{DEVELOPMENT OF A COMPUTER SYSTEM FOR FORECASTING AIR QUALITY IN URBAN AREAS}
+{Asian Journal of Multidisciplinary Research}
+{Architecture paper proposing a computer-based urban air-quality forecasting system that combines pollutant measurements (PM$_{2.5}$, PM$_{10}$, NO$_2$, SO$_2$, CO) with meteorological, temporal and location variables. Layers: data acquisition, validation and preprocessing, a forecasting engine, geospatial visualisation and a decision-support interface. Persistence and statistical baselines, random forest, gradient-boosted trees and LSTM are considered, and a hybrid in which machine-learning predictions are assessed against meteorological and spatial information is recommended. No dataset, validation period or forecast skill is reported. Weakness: a design description without implementation or evaluation; it cannot be compared with operational forecasting systems or with the many published ML benchmarks. Relevance: none beyond confirming that sensor-data validation is treated as a pipeline stage; no evidence is offered.}
+{10.5281/zenodo.25114017}
+
+\paperentry{LIBS for Pb, Cd, Ni on loaded filters: internal standard, PLS and PCA-PLS calibrations; calibration-free LIBS and SEM-EDS agree on Pb enrichment vs nominal composition but disagree quantitatively for Cd and Ni}
+{Quantification of Atmospheric Particulate Matter Collected on Filters by Laser-Induced Breakdown Spectroscopy}
+{Photonics}
+{Feasibility study of laser-induced breakdown spectroscopy for quantifying Pb, Cd and Ni on particle-loaded filters. Single-element calibrations compared internal standardisation, partial least squares and PCA-PLS; multi-element deposits were analysed by calibration-free LIBS with sequential high-resolution spectral windows. CF-LIBS and SEM-EDS both showed marked Pb enrichment relative to the nominal precursor composition and reproduced the expected rise in Ni between mixtures, but Cd and Ni showed quantitative discrepancies. The authors describe the results as preliminary and the basis for a field procedure. Weakness: laboratory-generated deposits only, no ambient filters and no recovery against ICP-MS or XRF reference values, so accuracy is not established; spatial heterogeneity of deposits is acknowledged as a dominant error source. Relevance: rapid, reagent-free filter metals analysis would help speciate the mass that low-cost networks report, but this is not yet a validated method.}
+{10.3390/photonics13121181}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 3 records}{Amber}
+
+\paperentry{Office field test of an electrostatic + prefilter portable air cleaner: apparent in situ CADR 227-979 m3/h, highest for <0.1 um particles (near the 850-1000 m3/h rating); 0.1-1 um half-lives 5.3-5.7 min, 63-72\% reduction; ozone <4 ppb}
+{Exploratory Field Evaluation of a Portable Air Cleaner Using Size-Resolved and Fluorescent Aerosol Decay Metrics}
+{Atmosphere}
+{Exploratory field evaluation of a portable air cleaner combining electrostatic precipitation and mechanical prefiltration in a mechanically ventilated office, using one PAC-OFF and one PAC-ON session after occupancy. Size-resolved particle number and fluorescent particle counts were fitted with plateau-corrected exponential decay; CO$_2$ decay characterised dilution and ozone was monitored as a by-product. Valid paired models gave PAC-associated removal of 1.3-5.6 h-1, i.e. apparent in situ CADR 227-979 m3/h, the highest for particles below 0.1 um and close to the manufacturer's 850-1000 m3/h. For 0.1-1 um, PAC-OFF fits were invalid; PAC-ON half-lives were 5.3-5.7 min with 63-72\% initial-to-plateau reduction. Ozone stayed below the 4 ppb reporting threshold. Weakness: n=1 session per condition with invalid control fits for the accumulation mode; ozone measured at one point. Relevance: decay-based CADR in real rooms is measurable with optical counters, but needs replicated sessions.}
+{10.3390/atmos17121243}
+
+\paperentry{Full-scale train mock-up with a controlled outdoor-particle mini-chamber: reproducible HVAC filtration tests; global ePM1 HVAC filtration outperforms local air purifiers with or without ePM10 filters (no numbers in abstract)}
+{Development of a controlled full-scale train mock-up protocol for particle filtration and dispersion investigation}
+{Atmospheric Environment: X}
+{Method paper: a purpose-built mini-chamber generated reproducible 'outdoor' particle concentrations at the air intake of a real full-scale train mock-up so that HVAC filtration and in-cabin dispersion could be compared across filter types without the drifting ambient background of in-service measurements. The protocol produced reproducible, comparable filtration efficiencies, and particle distributions under stable conditions revealed the local influence of air diffusers and stand-alone purifiers. Whole-HVAC filtration with an ePM1 filter performed better than local air purifiers used alone or combined with an ePM10 HVAC filter. The abstract gives no efficiencies, size ranges or particle source. Weakness: generated test aerosol may not represent ambient or brake/rail-wear particles, and no occupancy or door-opening dynamics are simulated. Relevance: a controlled reference setting for testing in-cabin low-cost sensors would be a natural use of this rig.}
+{10.1016/j.aeaoa.2026.100545}
+
+\paperentry{Metadata only: portable air cleaner usage and impacts in elementary-school classrooms in a state-level air-cleaner distribution programme (Build. Environ.)}
+{Portable air cleaner usage and impacts in elementary school classrooms participating in a state-level air cleaner distribution program}
+{Building and Environment}
+{\textsc{metadata only.} Metadata only: no abstract was available at harvest. The title reports usage and impacts of portable air cleaners in elementary-school classrooms participating in a state-level air-cleaner distribution programme (Building and Environment). The state, number of classrooms, particle metric and effect sizes are not in the record, and no finding is asserted. Weakness: unverifiable from metadata; whether usage was logged objectively or by teacher report is unknown. Relevance: programme-scale evaluations of classroom cleaners commonly rely on low-cost PM sensors to measure both use and effect, so the full text likely bears on sensor-based intervention evaluation.}
+{10.1016/j.buildenv.2026.115712}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 1 record}{Slate}
+
+\paperentry{Review of PM$_{2.5}$, ozone, Asian dust, VOCs, tobacco smoke, blue light and UV in dry eye and allergic conjunctivitis via oxidative stress and inflammaging; proposes tear oxidative-stress biomarkers}
+{Oxidative Stress, Inflammaging, and Environmental Exposures in Ocular Surface Diseases.}
+{Cells}
+{Narrative review of environmental exposures at the ocular surface, covering PM$_{2.5}$, ozone, Asian dust, volatile organic compounds, tobacco smoke, blue light and UV radiation, organised around redox homeostasis, inflammatory signalling and antioxidant defences. It links these exposures, oxidative stress, immune responses and inflammaging (chronic low-grade age-associated inflammation) to dry eye disease and allergic conjunctivitis, and discusses tear oxidative-stress biomarkers and preventive strategies (exposure reduction, antioxidants, anti-inflammatory control). The authors conclude that interactions are plausible but that relationships and the clinical utility of tear biomarkers remain to be established. Weakness: no quantitative synthesis, and particulate effects are not separated from co-exposures that share the same oxidative pathway, so the review cannot rank PM against UV or smoke. Relevance: the ocular surface is directly exposed, which makes personal near-eye monitoring a meaningful exposure metric, but the review does not address measurement.}
+{10.3390/cells15232150}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{12 December 2026}, single day (Saturday). Harvester legs: \textbf{PubMed} health \textbf{10}, sensing \textbf{1}; \textbf{Europe PMC} \textbf{43} (42 after the AGRICOLA filter); \textbf{Crossref by ISSN} \textbf{29}; arXiv returned no record dated in the window; the OpenAlex HTTP harvester leg returned 403 (known). 82 raw, 9 already carried $\rightarrow$ 69 fresh. \textbf{PubMed connector} (EDAT 12--20 December, health and instrumentation axes, 98 PMIDs bucketed by entry date; 14 for this day including 3 with EDAT 11 December folded in; \texttt{\_conn\_1221.py}): 1 seen, 7 appended. \textbf{OpenAlex} publication-date leg (public API, sensing and health axes; sensing 12, health 50 of 76): 41 off-topic titles, \textbf{13 appended} (OpenAlex PMIDs dropped). Cross-day assignment removed 1 record already rejected $\rightarrow$ \textbf{88 screened}. Abstracts: efetch filled 13 of 13; Elsevier and Building and Environment deposits without abstracts were screened on metadata.
+\textbf{26 admitted}, \textbf{62 rejected} with logged reasons (\texttt{\_rej\_1221\_12.py}). Affiliations from OpenAlex for 1 of 26. bioRxiv/medRxiv, alphaXiv, Consensus and scholar/paper-search cross-checks not run this run; trial watch is run once for the whole 12--20 December backfill.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}

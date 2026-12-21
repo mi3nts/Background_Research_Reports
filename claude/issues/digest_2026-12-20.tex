@@ -1,0 +1,209 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{20 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-20\;\;\textcolor{Amber}{\textbar}\;\;Entry window 20 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;8 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{8}{RECORDS IN SCOPE\\(18 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{7}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{0}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}Neither the satellites nor the monitors see US dust: the best GOES-16 dust product flags only 9\,\% of hours with elevated coarse PM, and over 90\,\% of the plumes it does see pass more than 10\,km from any PM$_{\mathrm{coarse}}$ monitor.}\\[1.4mm]
+\footnotesize
+\textit{J.\ Geophys.\ Res.\ Atmos.} Four longwave GOES-16 dust-detection algorithms were scored against hourly PM$_{\mathrm{coarse}}$ (2.5--10\,$\mu$m) at US monitors. Tuned to balance false positives and negatives, the pink dust index identified 9\,\% of daytime, cloud-free hours with elevated PM$_{\mathrm{coarse}}$ (2020--2023). Satellite-detected plumes (2018--2023) were most frequent in the Southwest but largest ($>$10,000\,km$^2$) and longest ($>$5\,h) in the South Central US.
+\textbf{Where it is weak:} PM$_{\mathrm{coarse}}$ is computed by difference at a sparse set of co-located samplers, so the reference is itself noisy; longwave detection misses low, thin and nocturnal dust by construction.
+\textbf{Why it matters here:} the gap is spatial and coarse-mode; sensor networks could fill it only if their optical sensors counted supermicron particles, which most low-cost units under-count.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Persistence beats deep learning for daily AQI.} In Antalya, a naive yesterday-equals-today forecast reached R$^2$ 0.981, ahead of SVR (0.979), random forest (0.979) and a hybrid RF--Bi-LSTM (0.976); linear regression trailed at 0.889 (\textit{PeerJ}). R$^2$ on an autocorrelated daily series is the wrong skill score; any forecasting claim should report skill over persistence and on exceedance days.
+
+\item \textbf{Ambient overtakes household air pollution in modelled dementia burden.} A GBD 2023 secondary analysis (\textit{Environ.\ Health Prev.\ Med.}) ranks air pollution the leading modelled risk for Alzheimer disease and other dementias in 165 of 204 countries; between 1990 and 2023 the household share of risk-attributable DALYs fell from 13.8\,\% to 5.5\,\% while the ambient share rose from 20.7\,\% to 23.8\,\%. Point estimates only, with GBD uncertainty not propagated.
+
+\item \textbf{Low-flow area sampling plus a sentinel organism.} In two ceramic workshops in Deruta, 2--8-week PM$_{10}$ sampling with silent very-low-flow instruments separated crustal lathe dust, Pb/Bi/Tl-rich kiln air and Co/Zr/Sn-bearing decoration air; co-located \textit{Drosophila} took up the site-specific elements and showed matching metabolomic stress signatures (\textit{Chemosphere}). A pilot with no personal sampling, but a cheap composition-resolving design for small workplaces.
+
+\item \textbf{Exposure basis (x1).} Of the 4 health-side records with a recoverable primary exposure, 2 are measured (trophoblast PM$_{2.5}$ extracts and the ceramic-workshop PM$_{10}$ samplers) and 2 are modelled (the GBD dementia burden and the metadata-only breast-cancer cohort). No record today rests on a low-cost sensor; the one sensing result (the signal) shows what the existing satellite and regulatory layers miss.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+This issue is built on the \textbf{21 December 2026} run (started 15:51 CST). Scheduled runs for 12--20 December did not fire; \texttt{last\_entry\_date} stood at 11 December. Before 22:00 CST the newest buildable day is 20 December, so this run owes nine dailies (\textbf{12--20 December}) and the W50 (6--12 Dec) and W51 (13--19 Dec) weeklies; 20 December is the last daily of the backfill. Candidates for the nine days were assembled into one cross-day set first, with each record assigned to its earliest day (\texttt{\_xday\_1221.py}); 20 December lost 7 records to earlier days and 1 to the rejected log. A Sunday entry day: the smallest window of the backfill. \textbf{20 December is covered in full.}\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 8 records: seven of ten bands occupied. Sensing, forecasting \& instrumentation 2 (GOES-16 dust detection, Antalya AQI forecasting); one each for occupational \& indoor (ceramic workshops), reproductive (trophoblast PM$_{2.5}$), neuro (GBD dementia), burden (waste and agricultural PM review), other clinical (breast-cancer prognosis) and cardiovascular (urban exposome commentary).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture of the 8 records: modelling / inventory 2 (the two sensing records), metadata only 2, and one each for measurement campaign (ceramic workshops), experimental / toxicology (trophoblast), observational ecological (GBD) and review / synthesis. Right --- all 8 endpoints are singletons.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 3, and one each for unspeciated PM, coarse PM (dust detection), a composite air-quality index (Antalya), PM$_{10}$ only (ceramic workshops) and PM$_{2.5}$ with PM$_{10}$ jointly (the review). Right --- geography: Global / not stated 3, China 2, and one each for Middle East \& North Africa (Antalya), Europe (Deruta) and North America (US dust).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. Working-age adults one record (ceramic workshop workers); older adults one (GBD dementia, adults 40 and over); no record addresses in utero, childhood or adolescence.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Every band is a single cell; the two sensing records share the modelling column and the two metadata-only records sit in cardiovascular and other clinical endpoints.}\end{minipage}
+
+\vspace{2mm}
+
+\noindent{\footnotesize\itshape No effect estimate with a confidence interval was reported in today's records; the forest plot is omitted.}
+
+\vspace{4mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Neuro / mental health\hfill 1 record}{Deep}
+
+\paperentry{GBD 2023, adults 40+ in 204 countries: air pollution is the leading modelled risk for Alzheimer disease and other dementias in 165 countries (89.4\% of the population); ambient share of DALYs rose 20.7\% to 23.8\% while household fell 13.8\% to 5.5\%}
+{Geographic and temporal patterns of GBD-estimated dementia burden attributable to air pollution and other risks.}
+{Environ Health Prev Med}
+{Descriptive secondary analysis of GBD 2023 point estimates for Alzheimer disease and other dementias in adults 40 and over across 204 countries, 1990-2023, comparing five Level-2 risks with age-standardised rates. Air pollution was the leading risk in 165 countries holding 89.4\% of the population aged 40 and over. Its risk-to-total DALY-rate ratio fell from 34.4\% to 29.2\%; the household component fell from 13.8\% to 5.5\% while the ambient component rose from 20.7\% to 23.8\%. In the reference scenario air pollution stayed the leading risk to 2050, but not under the alternative specification. Weakness: GBD uncertainty is not propagated, and the ranking inherits GBD's dementia exposure-response function, which rests on few cohorts. Relevance: the shift from household to ambient attribution moves the exposure problem outdoors, where network monitoring can be built.}
+{10.1265/ehpm.26-00216}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Cardiovascular \& metabolic\hfill 1 record}{Teal}
+
+\paperentry{Metadata only: commentary on the urban exposome and ischaemic heart disease, arguing beyond single-exposure analyses (Lancet Regional Health - Europe)}
+{The urban exposome and ischaemic heart disease: beyond one exposure at a time.}
+{The Lancet regional health. Europe}
+{\textsc{metadata only.} Metadata only: no abstract is available; the record is a single-author piece in The Lancet Regional Health - Europe on the urban exposome and ischaemic heart disease, framed as moving beyond one exposure at a time. No finding is asserted here. Whether it accompanies a specific study, and which exposures it discusses, cannot be confirmed from the metadata; it is kept because the exposome framing for cardiovascular disease routinely includes ambient particulate matter. Weakness: no data, and the content cannot be checked without the full text. Relevance: multi-exposure models depend on exposures measured at comparable spatial resolution; PM from sparse monitors next to address-level noise and greenness biases which exposure appears to matter.}
+{10.1016/j.lanepe.2026.101956}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 1 record}{Sage}
+
+\paperentry{HTR-8/SVneo trophoblasts: Fuzhou PM$_{2.5}$ IC50 10.7 ug/mL vs Xiamen 19.2 ug/mL; both reduce proliferation and migration and raise IL-1beta and NLRP3-associated proteins, with no consistent between-city difference in function}
+{Comparative toxicity of PM$_{2.5}$ from two coastal cities in human trophoblast cells: functional impairment and NLRP3 inflammasome-associated signaling.}
+{Drug Chem Toxicol}
+{PM$_{2.5}$ collected in two coastal Chinese cities was applied to HTR-8/SVneo human trophoblast cells. Viability fell with concentration over 24 h, with fitted IC50 19.16 ug/mL for Xiamen and 10.68 ug/mL for Fuzhou PM$_{2.5}$. At 1/5, 1/2 and 1 times each sample's IC50, both samples reduced proliferation and migration, increased IL-1beta mRNA and NLRP3-associated proteins, and altered ultrastructure. Between-city differences were absent for EdU proliferation, Transwell migration and inflammasome proteins; wound closure was lower for Xiamen PM$_{2.5}$ at two levels. Weakness: dosing at sample-specific IC50 fractions removes the potency difference the study set out to compare, composition is not reported in the abstract, and inflammasome activation was not functionally shown. Relevance: city-level toxicity differences of this kind need composition data that mass-only sensor networks do not supply.}
+{10.1080/01480545.2026.2780065}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 2 records}{Amber}
+
+\paperentry{GOES-16 longwave dust products vs hourly PMcoarse, contiguous US 2020-2023: best product (pink dust index) flags only 9\% of elevated PMcoarse hours; >90\% of satellite-detected plumes lie >10 km from any PMcoarse monitor}
+{Evaluating Satellite Dust-Detection Products in the United States and Estimating the Frequency, Size, and Duration of Satellite-Detected Dust Plumes}
+{Journal of Geophysical Research Atmospheres}
+{Four GOES-16 longwave dust-detection algorithms were evaluated against hourly coarse PM (2.5-10 um) at US monitors. Tuned to balance false positives and negatives, the best product (pink dust index) identified only 9\% of daytime, cloud-free hours with elevated PMcoarse in 2020-2023. Conversely, more than 90\% of satellite-detected dust plumes occurred over 10 km from the nearest PMcoarse monitor, so the network under-detected even the plumes the satellite saw. Plumes (2018-2023) were most frequent in the Southwest but largest (>10,000 km2) and longest (>5 h) in the South Central US. Weakness: PMcoarse is derived by difference at a sparse set of co-located sites, so the reference itself is noisy, and longwave products miss low, optically thin or nocturnal dust by construction. Relevance: neither layer sees dust; low-cost sensors with coarse-mode channels are the obvious gap-filler, though optical sensors under-count coarse particles.}
+{10.1029/2026jd046824}
+
+\paperentry{Antalya daily AQI forecasting: naive persistence R2 0.981 beats SVR 0.979, RF 0.979 and hybrid RF-Bi-LSTM 0.976; MLR 0.889; lag-1 AQI dominates}
+{Evaluating the predictive skill of machine learning, deep learning, and persistence models for air quality forecasting in Antalya, Turkey.}
+{PeerJ}
+{Benchmark of MLR, random forest, SVR, ANN, Bi-LSTM, a hybrid RF-Bi-LSTM and a naive persistence baseline (AQI(t) = AQI(t-1)) for daily AQI in Antalya, using temperature, humidity, wind, rainfall, dew point and five days of lagged AQI. Persistence achieved the highest R2 (0.9808), ahead of SVR (0.9790), RF (0.9788) and the hybrid model (0.9761); MLR was markedly worse (0.8889). Lag-1 AQI was the dominant predictor. Weakness: R2 on a highly autocorrelated daily series rewards persistence and says nothing about skill on exceedance days; no event-based metrics, no out-of-period test and an AQI that blends pollutants are reported in the abstract. Relevance: a useful negative control for the forecasting literature: any sensor-network forecasting claim should report skill over persistence, which here is effectively zero.}
+{10.7717/peerj.22022}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 1 record}{Amber}
+
+\paperentry{Deruta ceramic workshops: 2-8-week very-low-flow PM$_{10}$ sampling plus co-located Drosophila; PM$_{10}$ chemistry differs by station (Pb, Bi, Tl at kilns; Co, Zr, Sn in decoration) and tracks fly elemental uptake and metabolomic stress signatures}
+{Model organisms as a promising tool for studying health effects of occupational exposure: a pilot study in artistic ceramic laboratories.}
+{Chemosphere}
+{Pilot in two artistic ceramic plants in Deruta, Italy, pairing 2-8-week PM$_{10}$ sampling with silent very-low-flow instruments and co-located exposure of Drosophila melanogaster. PM$_{10}$ composition differed by environment: lathe areas were crustal (Rb, Al, Fe), kilns enriched in Pb, Bi and Tl, decoration areas carried pigment and opacifier elements (Co, Zr, Sn), with outdoor air as reference. Flies accumulated site-specific elements, and integrated ionome-metabolome analysis showed oxidative-stress, mitochondrial and energy-metabolism signatures, strongest where toxic elements accumulated most. No concentrations or effect sizes are given in the abstract. Weakness: two plants, an invertebrate sentinel with no validated dose translation to workers, and no personal sampling to anchor area PM$_{10}$ to breathing-zone exposure. Relevance: long-integration, low-flow area samplers are cheap and quiet but resolve composition, which optical low-cost sensors cannot.}
+{10.1016/j.chemosphere.2026.145181}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 1 record}{Coral}
+
+\paperentry{Integrative review of 42 studies: PM from open waste burning, landfill dust, crop-residue burning and tillage carries metals, PAHs and bioaerosols; burden falls on waste pickers, smallholders and children in LMICs; size-resolved toxicity and longitudinal exposure data missing}
+{Particulate matter pollution from waste management and agricultural activities: an integrative review of health and ecosocial impacts on vulnerable populations}
+{Environmental Sciences Europe}
+{PRISMA-informed integrative review of 42 peer-reviewed studies on particulate matter from waste management (open burning, landfill dust resuspension) and agriculture (crop-residue burning, intensive tillage). The synthesis reports PM$_{2.5}$ and PM$_{10}$ enriched with trace metals, PAHs and bioaerosols, and links them to respiratory, cardiovascular, neurodevelopmental and carcinogenic effects concentrated in children, pregnant women, informal waste workers and smallholder farmers, alongside soil, water and food-chain contamination. Gaps named: size-resolved toxicity, longitudinal exposure data and representation of rural and informal settings. Weakness: no quantitative synthesis or effect sizes, and the evidence base mixes source-apportionment, occupational and ecological studies of very different quality. Relevance: rural and informal settings are exactly where regulatory monitors are absent and low-cost sensors are the only feasible exposure measurement.}
+{10.1186/s12302-026-01627-x}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 1 record}{Slate}
+
+\paperentry{Metadata only: long-term PM$_{2.5}$ exposure and prognosis in breast cancer patients, retrospective Chinese cohort}
+{Association of long-term PM$_{2.5}$ exposure with prognosis in breast cancer patients: a retrospective cohort study based on a Chinese population}
+{Environment International}
+{\textsc{metadata only.} Metadata only: no abstract was available from Crossref, Europe PMC or PubMed at issue time. The title reports a retrospective cohort study of long-term PM$_{2.5}$ exposure and prognosis among breast cancer patients in a Chinese population, published in Environment International. No finding is asserted here; cohort size, exposure model, outcome definitions (overall or disease-specific survival, recurrence) and any effect estimate are unknown until the record is indexed. It is kept because post-diagnosis survival is an under-studied PM endpoint and the journal suggests a full exposure-model analysis. Weakness: cannot be assessed without the abstract; a retrospective clinical cohort risks confounding by stage, treatment and socioeconomic position. Relevance: exposure assignment at diagnosis address for survivors who relocate or spend time in treatment facilities is a known error source that measurement cannot fix retrospectively.}
+{10.1016/j.envint.2026.110673}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{20 December 2026}, single day (Sunday). Harvester legs: \textbf{PubMed} health \textbf{8}, sensing \textbf{1}; \textbf{Europe PMC} \textbf{27}; \textbf{Crossref by ISSN} \textbf{7}; arXiv returned no record dated in the window; the OpenAlex HTTP harvester leg returned 403 (known). 43 raw $\rightarrow$ 28 unique and fresh after cross-source deduplication. \textbf{PubMed connector} (EDAT 12--20 December, health and instrumentation axes, 98 PMIDs bucketed by entry date; 2 for this day; \texttt{\_conn\_1221.py}): 1 appended. \textbf{OpenAlex} publication-date leg (public API, sensing and health axes; sensing 1, health 11): 6 off-topic titles, \textbf{5 appended} (OpenAlex PMIDs dropped). Cross-day assignment removed 7 records already assigned to earlier days and 1 already rejected $\rightarrow$ \textbf{26 screened}. Abstracts: efetch filled 4 of 5; Crossref and Semantic Scholar had no abstract for the breast-cancer cohort, carried as metadata only.
+\textbf{8 admitted}, \textbf{18 rejected} with logged reasons (\texttt{\_rej\_1221\_20.py}). Affiliations from OpenAlex for the tier-A record. bioRxiv/medRxiv, alphaXiv, Consensus and scholar/paper-search cross-checks not run this run; trial watch is run once for the whole 12--20 December backfill.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}
