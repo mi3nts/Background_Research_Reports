@@ -1,0 +1,297 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{21 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-21\;\;\textcolor{Amber}{\textbar}\;\;Entry window 21 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;21 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{21}{RECORDS IN SCOPE\\(58 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{10}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{11}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{3}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}The cost of a calibrated low-cost network is the co-location budget, not the algorithm: with monthly recalibration, about half of every deployment month has to sit beside a reference analyser before gas sensors reach EU indicative quality.}\\[1.4mm]
+\footnotesize
+\textit{Atmos.\ Meas.\ Tech.} CO, NO$_2$, O$_3$ and SO$_2$ low-cost sensors were calibrated in the field against reference analysers with several ML algorithms. Random forest was best for every sensor. Training on 2-min instead of 1-h data improved normalised RMSE and relative expanded uncertainty by 11--21\,\%. Monthly recalibration needed about 50\,\% of the period as co-located training data to meet the 2008/50/EC indicative criterion; 3- or 6-monthly continuous training blocks needed about 60\,\%.
+\textbf{Where it is weak:} gas sensors only, one site and climate, and no out-of-site transfer test in the abstract, so the fractions are site-specific.
+\textbf{Why it matters here:} the same accounting (training fraction $\times$ recalibration interval) sets the operating cost of optical PM networks, and is rarely reported.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Fibrotic ILD: a pooled PM$_{2.5}$ slope that is too steep to take at face value.} A systematic review of 37 studies (\textit{Ann.\ Am.\ Thorac.\ Soc.}) pools HR 1.14 (1.12--1.17) for ILD incidence, 1.06 (1.01--1.10) for exacerbation and 1.12 (1.08--1.16) for mortality \emph{per 1\,$\mu$g/m$^3$}. Against ambient-mortality slopes of roughly 1.01 per 1\,$\mu$g/m$^3$ this looks like increment harmonisation across heterogeneous IPF cohorts; 17 of 37 studies used misclassification-prone exposure.
+
+\item \textbf{Monitor-assigned mobility buys little.} In the RE-BUILD ILD app pilot (50 patients, 3,942 records, \textit{JMIR Form.\ Res.}), location-based and residential PM$_{2.5}$ came from the same regulatory monitor in 82.5\,\% of participant-hours; where they differed, the median gap was 3.5\,$\mu$g/m$^3$ (limits of agreement $-$13.0 to 12.1). Both exposures come from one sparse network, so concordance is largely by construction.
+
+\item \textbf{UK Biobank metabolomics and MACE.} Per IQR of modelled PM$_{2.5}$, 5-point MACE HR 1.09 (1.01--1.17) and CV death 1.34 (1.12--1.61) in 103,582 adults over 13.6 years; a MetS metabolomic signature mediates 2.8--19.6\,\% (\textit{Environ.\ Res.}). Baseline-only metabolomics cannot order exposure, metabolite and outcome.
+
+\item \textbf{Exposure basis (x1).} Of the 7 health-side records with a primary exposure, 4 are modelled (UK Biobank PCM, Fujian CHAP, the schizophrenia component model, the labour-productivity scenarios), 1 is monitor-assigned (RE-BUILD) and 2 are laboratory exposures (engineered-stone dust, diesel particles); the three meta-analyses inherit modelled exposure from their inputs. Three records rest on low-cost or personal sensing, none with a health outcome: the Indonesian kiln station (one multi-pollutant unit, no calibration reported), the HEATS bedroom-sensing protocol and the gas-sensor calibration study.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+This issue is built on the \textbf{22 December 2026} run (started 19:28 CST, 01:28 UTC 23 Dec). \texttt{last\_entry\_date} stood at 20 December; before 22:00 CST the newest buildable day is 21 December, so this run owes one daily (\textbf{21 December}, a Monday) and no rollup. The Crossref leg was run in two ISSN slices (\texttt{\_xrchunk\_1222.py}) because device calls are cut at 180\,s. \textbf{21 December is covered in full.}\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 21 records: all ten bands occupied. Exposure assessment \& modelling 6; sensing, forecasting \& instrumentation 3; respiratory, occupational \& indoor, neuro / mental health and mechanistic toxicology 2 each; cardiovascular, reproductive, other clinical and burden 1 each.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture of the 21 records: measurement campaign 6 (BC at Zhoushan and eastern China, Athens dust metrics, the Indonesian kiln station, soil-fire emission factors, the HEATS protocol), review / synthesis 4, observational cohort 4, modelling / inventory 3, experimental / toxicology 3 and metadata only 1 (Cunningham correction). Right --- endpoints are almost all singletons.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 7, unspeciated PM / emissions 5, PM$_{2.5}$ with PM$_{10}$ jointly 4, composition / speciation 3 and optical properties 2 (the two black-carbon records). Right --- geography: Global / multi-region 6, China 5, Southeast Asia 3 (two Indonesian records, Singapore), Europe 2 (UK, Greece), Oceania 2 (Australia), and one each for East Asia excluding China (South Korea), North America (Canada) and Middle East \& North Africa (the Cyprus gas-sensor site).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. In utero one record (Fujian SGA births); working-age adults three (UK Biobank adults, pregnant and postpartum women, schizophrenia patients); older adults one (ILD patients, mean age 66.9); no record addresses childhood or adolescence.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Exposure assessment is the only band with more than three records and is dominated by measurement campaigns; the four reviews spread across respiratory, neuro and mechanistic bands; the four cohorts sit in cardiovascular, reproductive, neuro-adjacent and other clinical endpoints.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, eleven estimates from five records. Fibrotic ILD meta-analysis per 1\,$\mu$g/m$^3$: incidence HR 1.14 (1.12--1.17), exacerbation 1.06 (1.01--1.10), mortality 1.12 (1.08--1.16). UK Biobank per IQR: 5-point MACE 1.09 (1.01--1.17), CV death 1.34 (1.12--1.61), AMI 1.18 (1.05--1.33). Perinatal meta-analysis per 10\,$\mu$g/m$^3$: pregnancy depression OR 1.31 (1.15--1.48), anxiety 1.11 (1.02--1.20). Fujian SGA per 1\,$\mu$g/m$^3$: 1.018 (1.006--1.030) whole pregnancy, 1.008 (1.002--1.015) first trimester. Dementia preprint meta-analysis per 1\,$\mu$g/m$^3$: 1.03 (1.02--1.05). Increments differ; nothing is pooled.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Neuro / mental health\hfill 2 records}{Deep}
+
+\paperentry{Systematic review/meta-analysis, 22 studies (3.1 M participants): per 10 $\mu$g\,m$^{-3}$ whole-pregnancy PM$_{2.5}$, pregnancy depression OR 1.31 (1.15-1.48) and perinatal anxiety OR 1.11 (1.02-1.20); PM$_{10}$ OR 1.27 (1.09-1.48)}
+{Ambient air pollution and temperature and the risk of perinatal depression and anxiety: a systematic review and meta-analysis}
+{Environmental Research Communications}
+{PROSPERO-registered review of studies to 21 November 2026: 22 studies (17 air pollution, 5 temperature; 3,110,816 participants, mostly US and China), rated low-to-moderate risk of bias; random-effects meta-analysis on standardised increments. Per 10 $\mu$g\,m$^{-3}$ across whole pregnancy, PM$_{2.5}$ was associated with pregnancy depression (OR 1.31, 95\% CI 1.15-1.48), PM$_{10}$ likewise (1.27, 1.09-1.48), NO$_2$ 1.10 (1.05-1.14); postpartum depression with O$_3$ (1.04, 1.02-1.06) and anxiety with PM$_{2.5}$ (1.11, 1.02-1.20). Temperature effects were synthesised narratively. Weakness: few studies per pooled estimate, heterogeneity not quantified in the abstract, screening-tool outcomes and residential modelled exposure dominate, and confounding by deprivation is hard to exclude. Relevance: pregnancy cohorts are a feasible setting for personal PM sensing, which would sharpen whole-pregnancy exposure contrasts.}
+{10.1088/2515-7620/aed1c2}
+
+\paperentry{Preprint systematic review (72 studies, six evidence streams): dementia HR 1.03 (1.02-1.05) per 1 $\mu$g\,m$^{-3}$ PM$_{2.5}$ across 12 studies and 91 M participants; 1.42 (1.00-2.02) per 2 $\mu$g\,m$^{-3}$ with active case ascertainment; proposes an iPSC neurovascular-unit chip}
+{Fine Particulate Matter and Nitrogen Dioxide in Blood–Brain Barrier Injury and Dementia: A Systematic Review and a Human iPSC Neurovascular-Unit Framework for Testing Reversal}
+{Research Square}
+{Research Square preprint: PRISMA 2020 review of 72 studies across six evidence streams with adapted GRADE. Pooled dementia HR 1.03 (95\% CI 1.02-1.05) per 1 $\mu$g\,m$^{-3}$ PM$_{2.5}$ across 12 studies and 91 million participants, rising to 1.42 (1.00-2.02) per 2 $\mu$g\,m$^{-3}$ where cases were actively ascertained. Mechanistic evidence converged on oxidative loss of claudin-5 and occludin, endothelial LOX-1 induction and TLR4-NF-kB-NLRP3 microglial priming; certainty was high for the epidemiological association, moderate for barrier failure and absent for reversal. All pooled estimates come from 4.5-26.9 $\mu$g\,m$^{-3}$, far below Delhi levels (96-100 $\mu$g\,m$^{-3}$), motivating a proposed iPSC neurovascular-unit chip. Weakness: not peer reviewed, the active-ascertainment estimate barely excludes the null, and the second half is a protocol, not data. Relevance: extrapolation beyond the observed exposure range is the gap high-burden sensor networks could inform.}
+{10.21203/rs.3.rs-11828628/v1}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Cardiovascular \& metabolic\hfill 1 record}{Teal}
+
+\paperentry{UK Biobank, 103,582 adults with NMR metabolomics, 13.6 y: per-IQR PM$_{2.5}$ HR 1.09 (1.01-1.17) for 5-point MACE and 1.34 (1.12-1.61) for CV death; MetS metabolomic signature mediates 2.8-19.6\%}
+{Cardiovascular Event Spectrum Associated With Long-Term Ambient Air Pollution Exposure: Mediation by Metabolomic Profiles and Metabolic Syndrome Signatures.}
+{Environ Res}
+{UK Biobank participants free of CVD with NMR metabolomics (n=103,582; 168 biomarkers) were followed for a median 13.6 years (5,864 MACE). Per IQR of 3-year modelled residential PM$_{2.5}$: 5-point MACE HR 1.090 (95\% CI 1.013-1.172), CV death 1.343 (1.117-1.614), IHD 1.084 (1.013-1.161), AMI 1.184 (1.051-1.333), angina 1.124 (1.016-1.244); PM$_{10}$, NO$_2$ and NOx were similar. Elastic net picked 85 MetS-related metabolites (62\% lipoprotein); the MetS signature mediated 2.8-19.6\% of associations, abdominal-obesity signature 4.9-27.5\%. Weakness: single-time-point metabolomics at baseline cannot order exposure, metabolite and disease; the IQR is not stated in the abstract; PCM annual maps at 1 km carry Berkson-type error in a low-contrast UK setting. Relevance: mediation claims need within-person exposure variation that modelled annual means cannot supply.}
+{10.1016/j.envres.2026.126487}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Respiratory \& allergic\hfill 2 records}{Sky}
+
+\paperentry{Systematic review/meta-analysis, 37 studies of air pollution and fibrotic ILD: per 1 $\mu$g\,m$^{-3}$ PM$_{2.5}$, incidence HR 1.14 (1.12-1.17), exacerbation HR 1.06 (1.01-1.10), mortality HR 1.12 (1.08-1.16); 17 of 37 studies used misclassification-prone exposure}
+{Air pollution and interstitial lung disease outcomes: A systematic review and meta-analysis.}
+{Ann Am Thorac Soc}
+{Systematic review of 37 studies (from 9,736 screened) on air pollution and interstitial lung abnormalities or fibrotic ILD; risk of bias by Newcastle-Ottawa. 32 studies reported at least one harmful pollutant association. Pooled per 1 $\mu$g\,m$^{-3}$ PM$_{2.5}$: ILD incidence HR 1.14 (95\% CI 1.12-1.17), acute exacerbation HR 1.06 (1.01-1.10), mortality HR 1.12 (1.08-1.16); sulfate and ammonium constituents were generally adverse. Seventeen studies used exposure methods prone to misclassification, twenty used multimodal models. Weakness: a 14\% hazard per 1 $\mu$g\,m$^{-3}$ is implausibly steep against the ambient-mortality literature and likely reflects increment harmonisation of heterogeneous, mostly IPF end-stage cohorts; heterogeneity and small-study tests are not given in the abstract; LMIC data are scarce. Relevance: fILD patients are a natural target group for personal or home sensing, where exposure contrast is better measured than modelled.}
+{10.1093/annalsats/aaoag390}
+
+\paperentry{RE-BUILD ILD app (Australia, 50 patients, 6 mo, 3,942 app records): location-based and residential PM$_{2.5}$ came from the same nearest regulatory monitor in 82.5\% of participant-hours; where different, median difference 3.5 $\mu$g\,m$^{-3}$ (LoA -13.0 to 12.1)}
+{Near Real-Time PM(2.5) Monitoring, Exposure Concordance, and Clinical Associations in Interstitial Lung Disease: Descriptive Pilot Study.}
+{JMIR Form Res}
+{Nested in the 6-month RE-BUILD smartphone pilot, 50 adults with ILD (mean age 66.9) generated 3,942 app records showing near real-time PM$_{2.5}$ (median 41.5 per participant, on a median 34 days). Location-based and residential PM$_{2.5}$ were both taken from the nearest fixed-site monitor; they came from the same monitor in 82.5\% of participant-hours, and where monitors differed the median difference was 3.5 $\mu$g\,m$^{-3}$ (IQR 1.6-6.1; 95\% limits of agreement -13.0 to 12.1). Exploratory models found no association of PM$_{2.5}$ with pulmonary function or patient-reported outcomes. Weakness: both exposures come from the same sparse network, so concordance is largely by construction and indoor time is ignored; app records sample exposure only when opened. Relevance: the study shows what monitor-assigned mobility buys (little); a personal sensor arm is what would have tested misclassification.}
+{10.2196/107608}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 1 record}{Sage}
+
+\paperentry{41,397 singleton births, Fujian 2015-2019 (CHAP exposure): per 1 $\mu$g\,m$^{-3}$ PM$_{2.5}$, SGA OR 1.018 (1.006-1.030) whole pregnancy and 1.008 (1.002-1.015) first trimester; SO$_2$ dominates later-pregnancy mixture weights}
+{Association between prenatal air pollution exposure and risk of small for gestational age: an integrated study combining epidemiology, network toxicology, and molecular docking}
+{BMC Pregnancy and Childbirth}
+{Retrospective cohort of 41,397 singleton births (Fujian Maternity and Child Health Hospital, 2015-2019; SGA 6.2\%) with residential CHAP estimates. Per 1 $\mu$g\,m$^{-3}$ PM$_{2.5}$, odds of SGA rose in the first trimester (OR 1.008, 95\% CI 1.002-1.015) and over the whole pregnancy (1.018, 1.006-1.030). SO$_2$ associations were larger (whole pregnancy 1.070, 1.037-1.103) and survived adjustment for PM$_{2.5}$. PM$_{2.5}$ carried the largest first-trimester WQS weight (33.8\%); qgcomp first-trimester mixture OR 1.118 (1.010-1.236). DLNM found no significant week-specific PM$_{2.5}$ window. Network-toxicology and docking analyses addressed gases only. Weakness: single hospital, residential address at delivery, no individual smoking or nutrition data in the abstract, and the in silico arm adds no causal evidence. Relevance: per-1-$\mu$g\,m$^{-3}$ effects this small need exposure error well below the CHAP grid scale to be resolved.}
+{10.1186/s12884-026-10396-7}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Mechanistic toxicology\hfill 2 records}{Violet}
+
+\paperentry{Primary nasal epithelial cultures from persistent allergic rhinitis: diesel exhaust particles lower ZO-1 and claudin-1; only claudin-1 recovers significantly after washout (p=0.031); TSLP stays raised 24 h and falls by 72 h (p=0.027)}
+{Diesel exhaust particles' impact on allergic rhinitis epithelial cell cultures: the damage and its subsequent repair}
+{Medical Journal of Indonesia}
+{Primary human nasal epithelial cells from patients with persistent allergic rhinitis were exposed to diesel exhaust particles and followed through exposure and two washouts (24 h, 72 h). Cultures showed AR-type junctions (apical ZO-1, cytoplasmic claudin-1). DEP reduced ZO-1 and claudin-1 expression, which partially recovered after washout, significantly only for claudin-1 (p=0.031). TSLP stayed elevated 24 h after washout and fell by 72 h (p=0.027). The authors report synergy of DEP with allergens. Weakness: the DEP dose, number of donors and a healthy-donor comparison are not given in the abstract, and the synergy claim is not supported by a factorial design described there. Relevance: mechanistic only; it indicates barrier injury is reversible on a days scale, which favours exposure metrics with short-term resolution.}
+{10.13181/mji.oa.268370}
+
+\paperentry{Review of deployment-related inhalational exposures (burn pits, PM, combustion products, diesel exhaust) in frontline occupational cohorts: proposes the RAGE axis (LPA, HMGB1) as a mechanism and therapeutic target}
+{Environmental exposure-induced pulmonary disease in frontline occupational cohorts: the receptor for advanced glycation end products and therapeutic insights.}
+{Expert Rev Respir Med}
+{Narrative review of toxic inhalational exposures among veterans, active-duty frontline personnel and nearby populations: burn-pit emissions, particulate matter, combustion products and diesel exhaust, linked to asthma and other lung disease. It argues that exposome components upregulate the receptor for advanced glycation end products and its ligands (lysophosphatidic acid, HMGB1), driving metabolic dysfunction, oxidative stress and tissue remodelling, and reviews RAGE-related biomarkers and therapeutic targets. No new data or effect estimates. Weakness: deployment exposures are rarely measured at the individual level, so exposure-disease links rest on proxies (deployment location, duration), and the RAGE evidence is largely from animal and in vitro work by the authors' field. Relevance: deployment cohorts are a case where wearable PM sensing would replace location proxies.}
+{10.1080/17476348.2026.2780336}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 6 records}{Clay}
+
+\paperentry{One low-cost multi-pollutant station, 365 days, beside 12 plastic-waste-fired limestone furnaces (Malang, Indonesia): CO and NO$_2$ medians 2.6x and 4.2x higher on furnace days; PM$_{2.5}$ differed less but exceeded the WHO 24-h guideline on 88\% of non-operating days}
+{Temporal Variability of Ambient Air Quality and Its Association with Furnace Activity in a Plastic Waste-Fueled Limestone Calcination Process}
+{International Journal of Environment Engineering and Education}
+{Low-cost sensors measured PM$_{2.5}$, PM$_{10}$, NO$_2$, SO$_2$ and CO for 365 days at one residential station in Bekur Hamlet, Malang Regency, beside 12 limestone calcination furnaces fuelled with plastic waste; daily values were paired with operating logs. On 132 furnace-active days median CO and NO$_2$ were 2.6 and 4.2 times the medians of the 233 non-operating days (which were below the sensors' limits of quantification); weekly furnace-days correlated with CO (rho 0.92) and NO$_2$ (rho 0.83). Particulate concentrations differed less, and PM$_{2.5}$ exceeded the WHO 24-h guideline on 88\% of non-operating days. Partial AQI exceeded 100 on 42\% of active vs 12\% of inactive days. Weakness: one station, unadjusted for meteorology, and no co-location or calibration against reference reported in the abstract. Relevance: a cheap source-attribution design where regulatory monitors do not exist, but PM numbers from uncalibrated units are indicative only.}
+{10.55151/ijeedu.v8i4.716}
+
+\paperentry{Year-long hourly BC at a regional-background site in eastern China: broad spectral peak near one week; Regional/slow flow 1.30 $\mu$g\,m$^{-3}$ vs NE/coastal 0.90 $\mu$g\,m$^{-3}$; 3-10-day BC component tracks transport-state persistence (rho 0.345)}
+{Synoptic-scale organization of multi-day black carbon variability in a regional-background environment over eastern China}
+{Atmospheric Chemistry and Physics}
+{One year of hourly black carbon at a regional-background site in eastern China was analysed with wavelet time-frequency methods, back trajectories, circulation-transition analysis and a 3-10-day band-pass component. BC showed a broad, intermittent spectral maximum near one week. Regional/slow flow carried higher BC (1.30 $\mu$g\,m$^{-3}$) with weaker wind (1.68 m/s) and shallower boundary layer (431 m) than northeastern/coastal flow (0.90 $\mu$g\,m$^{-3}$, 2.22 m/s, 593 m). Transitions toward regional/slow states preceded BC rises; the 3-10-day component correlated moderately with state persistence (Spearman rho 0.345, circular-shift p<0.001), a 0.315 $\mu$g\,m$^{-3}$ contrast. Weakness: one site and one year, so the weekly periodicity may be a single-season artefact, and instrument (aethalometer loading correction) details are absent from the abstract. Relevance: synoptic-state labels are a cheap covariate for separating transport from local signal in network data.}
+{10.5194/acp-26-18143-2026}
+
+\paperentry{Zhoushan Island BC 2020-2022: short-period (<=72 h) and long-period fluctuations carry 47.2\% and 52.8\% of variance; short share 56.2\% in summer vs 46.4\% in winter; annual BC down \textasciitilde{}20\% (19.1\% weather-normalised)}
+{Temporal variability of black carbon over the East China Sea: A timescale-resolved analysis.}
+{Mar Pollut Bull}
+{Hourly BC at Zhoushan Island (2020-2022), a shipping- and port-influenced East China Sea site, was partitioned by autocorrelation and discrete Fourier transform. Short-period (<=72 h) fluctuations carried 47.2\% of variance and long-period (>72 h) 52.8\%, little changed after detrending and removing the mean seasonal cycle. The short-period share was higher in summer (56.2\%) than winter (46.4\%), and the long-period share largest under westerly flow, consistent with local coastal emissions dominating summer and continental transport winter. Annual mean BC fell about 20\% (19.1\% after meteorological normalisation) with no monotonic trend in the short-period share. Weakness: three years at one site; the spectral split is descriptive and does not attribute sources; instrument type is not stated in the abstract. Relevance: timescale partitioning is a direct way to set averaging and sampling intervals for coastal sensor deployments.}
+{10.1016/j.marpolbul.2026.120746}
+
+\paperentry{WRF/CMAQ source-region decomposition of Jan-Mar PM$_{2.5}$ anomalies, South Korea 2015-2024: emission-related term 3.6-4.6 $\mu$g\,m$^{-3}$ lower in 2020-24; Chinese contribution down 27-29\%; meteorological component down 42-48\% at three receptors but up 39\% at Busan-Ulsan}
+{Opposing meteorological modulation of source-region impacts on winter PM(2.5) variability over South Korea from 2015 to 2024.}
+{Environ Pollut}
+{January-March PM$_{2.5}$ anomalies over 2015-2024 were decomposed by source region at four Korean receptors (Seoul metro, Chungcheong, Honam, Busan-Ulsan-Gyeongnam) using WRF/CMAQ with observation-constrained emissions and source-perturbation runs. Meteorology did not act uniformly: in 2019 it raised Beijing-Tianjin-Hebei and Shandong impacts while lowering Yangtze River Delta impact, and in four of ten years it pushed the domestic impact at Busan opposite to Seoul. The emission-related component was 3.6-4.6 $\mu$g\,m$^{-3}$ lower in 2020-24 than 2015-19; the combined Chinese impact fell 27-29\%. The mean absolute meteorological component fell 42-48\% at three receptors but rose 39\% at Busan. Weakness: the emission term is a model residual including emission-meteorology interaction, not a measured change, as the authors state. Relevance: receptor-specific meteorological modulation argues for dense networks over single national indicators.}
+{10.1016/j.envpol.2026.129740}
+
+\paperentry{Combustion of Ontario boreal organic soils: PM$_{2.5}$ metal emission factors scale with fuel metal content (R2 0.83 As, 0.76 Ga, 0.67 Ba); contaminated soils raise As and Fe EFs 3.5x and 1.7x; Yellowknife As emissions 130\% above a biome-mean estimate}
+{Fire-driven mobilisation of boreal organic soil metals and heavy metal contaminants into smoke particulate matter and post-fire ash}
+{Environmental Pollution}
+{Organic soils from Ontario forests, including arsenic- and iron-contaminated soils from the Wawa mining and sintering area, were burned in the laboratory; soils, emitted PM$_{2.5}$ and ash were analysed by ICP-OES. Particulate emission factors scaled with fuel metal concentration, most strongly for arsenic, gallium and barium (R2 0.83, 0.76, 0.67), and varied by more than an order of magnitude for As, Ba and Zn. Contaminated soils gave mean As and Fe emission factors 3.5 and 1.7 times background. A 'latent metal release factor' applied near Yellowknife raised As emission estimates 130\% above a biome-mean factor. Ash was enriched 2.1-5.7-fold. Weakness: smouldering of small samples in a chamber does not reproduce field fire behaviour or plume ageing, and no ambient validation is reported. Relevance: smoke toxicity can vary with soil chemistry at fixed PM$_{2.5}$ mass, which mass-only sensors cannot detect.}
+{10.1016/j.envpol.2026.129735}
+
+\paperentry{TROPOMI NO$_2$, Himawari-8 AOD and OMPS HCHO fused with a 12-instrument MAX-DOAS profiling network: 3-D daytime aerosol extinction and gases, Yangtze-Huaihe 2021-22, 0.1 deg x eleven 100 m layers; held-out profile-shape r 0.86-0.97; extinction vs surface PM r 0.68-0.75}
+{Fusion of Remote-Sensing Observations from Satellites and Ground-Based Network for Regional Three-Dimensional Reconstruction of Multiple Air Pollutants}
+{}
+{Satellite columns (TROPOMI NO$_2$, Himawari-8 AOD, OMPS HCHO) were fused with profiles from a 12-instrument ground-based hyperspectral remote-sensing network to reconstruct daytime 3-D aerosol extinction and NO$_2$, HCHO, HONO and O$_3$ over the Yangtze-Huaihe basin (2021-2022; 0.1 deg grid, eleven 100 m layers to 1.1 km). Median held-out-site profile-shape correlations were 0.859-0.965. At 202 surface stations, correlations were 0.74 for NO$_2$, 0.79 for O$_3$ and 0.68-0.75 between aerosol extinction and PM. Cropland HONO was high relative to NO$_2$, and primary HOx production at 300-1100 m remained 77\% of the near-surface rate. Weakness: extinction-to-PM conversion is uncharacterised (humidity growth, composition), daytime only, and a preprint. Relevance: vertical structure is the missing link when surface sensors are fused with AOD; this network supplies it regionally.}
+{10.5194/egusphere-2026-7718-v1}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 3 records}{Amber}
+
+\paperentry{Field ML calibration of CO, NO$_2$, O$_3$ and SO$_2$ low-cost sensors against reference: random forest best; 2-min vs 1-h training data improves nRMSE/expanded uncertainty 11-21\%; monthly recalibration needs \textasciitilde{}50\% of the period as co-located training data to reach EU indicative quality}
+{Machine learning calibration of low-cost air quality gas sensors}
+{Atmospheric Measurement Techniques}
+{Several ML algorithms were compared for field calibration of CO, NO$_2$, O$_3$ and SO$_2$ low-cost sensors against co-located reference analysers. Random forest performed best for every sensor. Moving training data from 1-h to 2-min resolution improved RF normalised RMSE and relative expanded uncertainty at the maximum observed concentration by 11-21\% depending on sensor. The required training fraction depended on co-location schedule: with monthly recalibration about 50\% of the deployment had to be co-located to meet the EU indicative-measurement criterion (2008/50/EC); with 3- or 6-monthly continuous training blocks about 60\%. Weakness: gas sensors only, one site and climate, and the abstract gives no out-of-site transfer test, so the fractions are site-specific upper bounds on effort. Relevance: the co-location budget, not the algorithm, sets the cost of a calibrated network; the same accounting applies to optical PM sensors.}
+{10.5194/amt-19-8547-2026}
+
+\paperentry{Saharan dust event detection at an Athens urban background station: coarse-to-total volume ratio >0.70 gives \textasciitilde{}88\% detection with \textasciitilde{}20\% false positives against SKIRON dust and XRF tracers; Angstrom exponents degraded by anthropogenic mixing}
+{Long term assessment of Saharan dust events in the Eastern Mediterranean by optical and microphysical aerosol metrics}
+{npj natural hazards.}
+{Long-term Saharan dust events at an Athens urban background station were identified from in situ aerosol optical measurements and particle size distributions, and candidate metrics (scattering, absorption and single-scattering-albedo Angstrom exponents; coarse-to-total volume ratio above 1 um) were scored against SKIRON modelled dust and XRF elemental tracers. A coarse-to-total volume ratio above 0.70 performed best, with about 88\% detection efficiency and about 20\% false positives, and ROC analysis supported it across timescales. Optical Angstrom metrics were strongly affected by anthropogenic mixtures and weak as standalone detectors. Weakness: the reference itself is a model plus tracers, the study period and n of events are not given in the abstract, and the threshold is tuned to one urban site. Relevance: a size-ratio rule is implementable on sensors that resolve supermicron particles, a recurring gap in optical low-cost PM sensing.}
+{10.1038/s44304-026-00325-1}
+
+\paperentry{Journal of Aerosol Science: a calibration-free Cunningham slip correction factor (metadata only; no abstract in Crossref at issue time)}
+{A calibration-free Cunningham correction factor}
+{Journal of Aerosol Science}
+{\textsc{metadata only.} Metadata only: no abstract was available from PubMed, Crossref or Semantic Scholar at issue time, so no finding is asserted. The title describes a calibration-free Cunningham slip correction factor, published in the Journal of Aerosol Science by authors at the University of Warwick. The Cunningham correction enters every mobility- and impactor-based size classification (DMA/SMPS, cascade impactors) and the Stokes-number cut-points of inertial samplers; current practice uses empirically fitted coefficients. Weakness: content unverified; whether the proposed form improves on existing fits in the transition regime, and by how much, cannot be judged from the title. Relevance: reference instruments used to co-locate and calibrate low-cost optical sensors depend on this correction for their submicron size cuts.}
+{10.1016/j.jaerosci.2026.106937}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 2 records}{Amber}
+
+\paperentry{HEATS protocol (Singapore, up to 150 adults, \textasciitilde{}60 days each): wearables, near-body temperature, smartwatch EMA and continuous bedroom sensing including particulate matter, CO$_2$ and formaldehyde; outcomes total sleep time and WASO}
+{HEATS exposure: protocol for wearable and in-home monitoring of indoor environment, sleep, and activity in Singapore.}
+{BMC Public Health}
+{Protocol for a longitudinal free-living study recruiting up to 150 healthy working-age adults in Singapore, each monitored for about 60 days at home. Data streams: smartwatch ecological momentary assessment, wearable physiology and activity, near-body temperature, and continuous bedroom sensing of air temperature, humidity, sound pressure, CO$_2$, formaldehyde and particulate matter, plus logged adaptive behaviours (air-conditioning, fan use). Primary outcomes are total sleep time and wake after sleep onset; secondary outcomes are activity, cardiovascular measures and self-reported thermal perception. No results. Weakness: heat is the primary exposure, PM is a covariate stream, and the abstract does not name the PM sensor or a calibration plan; 150 healthy adults limit generalisation. Relevance: a template for co-locating low-cost bedroom PM sensing with sleep outcomes, if sensor QA is reported.}
+{10.1186/s12889-026-29597-y}
+
+\paperentry{Twelve engineered and natural stone dusts, repeated dosing of 3-D A549 spheroids over 30 days: high-crystalline-silica engineered stone gives the strongest, most persistent ROS, viability loss and EMT markers; silica content alone does not explain response}
+{Associations between Physicochemical Characteristics of Engineered and Natural Stone Particulates and Cellular Responses Following Longer-Term Exposure in Lung Epithelial Spheroids}
+{Environmental Science \& Technology}
+{Twelve engineered-stone and natural-stone dust samples were characterised (surface, mineralogy, elements) and dosed repeatedly to three-dimensional A549 spheroids, with ROS, viability, E-cadherin, vimentin and alpha-SMA measured at several times over 30 days. High-crystalline-silica engineered stone produced the strongest and most persistent responses: elevated ROS, reduced viability, progressive E-cadherin loss and rising vimentin and alpha-SMA. Within-group variability was large, so crystalline silica content alone did not explain responses; early injury aligned with surface descriptors and later mesenchymal remodelling with mineralogy and elements. No doses or effect sizes in the abstract. Weakness: A549 is a carcinoma line with limited fidelity for fibrogenesis, and doses are not linked to workplace respirable concentrations. Relevance: occupational silica hazard depends on particle properties a mass or count sensor cannot report.}
+{10.1021/acs.est.6c12417}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 1 record}{Coral}
+
+\paperentry{Meta-analysed PM$_{2.5}$-presenteeism exposure-response functions fed into a global CGE model: lower PM$_{2.5}$ under SSP1-2.6 vs SSP3-7.0 raises global GDP 3.1\% by 2050 (East Asia 5.8\%, South Asia 4.1\%), offsetting about half of 2 degC mitigation cost}
+{Economic co-benefits of labour productivity gains from PM 2.5 reductions}
+{Environmental Research Letters}
+{Two-stage study: a meta-analysis derived new PM$_{2.5}$-labour productivity exposure-response functions focused on presenteeism, which were then applied to PM$_{2.5}$ trajectories under SSP1-2.6 and SSP3-7.0 and propagated through a global multi-region, multi-sector computable general equilibrium model. Reduced PM$_{2.5}$ exposure raised labour productivity and global GDP by 3.1\% by 2050, with East Asia (5.8\%) and South Asia (4.1\%) gaining most; these near-term co-benefits offset about half the mitigation cost of holding warming below 2 degC. Weakness: ERF uncertainty and the number of pooled productivity studies are not reported in the abstract; presenteeism ERFs rest on a thin, largely occupational evidence base, and CGE results are sensitive to substitution assumptions. Relevance: economic co-benefit claims hinge on ERF slopes estimated from exposure data far coarser than the productivity outcomes.}
+{10.1088/1748-9326/aecd97}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 1 record}{Slate}
+
+\paperentry{1,340 schizophrenia patients, 3,996 repeated measures (2017-2024): per IQR PM$_{2.5}$, uric acid +69.4 umol/L, BUN +0.56 mmol/L, eGFR -5.34 mL/min/1.73 m2 (all P<0.001); Tl, Pb, Cr, Ni and sulfate most consistent}
+{PM$_{2.5}$-bound metals, water-soluble ions, and renal function in schizophrenia: A longitudinal study}
+{Ecotoxicology and Environmental Safety}
+{Longitudinal cohort of 1,340 patients with schizophrenia contributing 3,996 renal-function measurements (2017-2024), with estimated PM$_{2.5}$ and 15 components. Per IQR increase in PM$_{2.5}$: uric acid 69.38 umol/L higher, BUN 0.56 mmol/L higher, eGFR 5.34 mL/min/1.73 m2 lower (all P<0.001; CIs not given in the abstract), roughly linear. Thallium, lead, chromium, nickel and sulfate were the most consistently adverse components; the mixture raised UA and lowered eGFR but not BUN; associations were stronger at 60 years and over. Inflammatory mediation was small (7.1\% Al-UA via SII; 6.5\% Mn-BUN via MLR). Weakness: antipsychotic nephrotoxicity and metabolic side-effects are strong time-varying confounders, the IQR and exposure model are not stated, and a 5 mL/min eGFR shift per IQR is large. Relevance: component-resolved exposure remains model-only; low-cost sensors give mass, not metals.}
+{10.1016/j.ecoenv.2026.121213}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{21 December 2026}, single day (Monday). Harvester legs: \textbf{PubMed} health \textbf{11}, sensing \textbf{2}; \textbf{Europe PMC} \textbf{10}; \textbf{Crossref by ISSN} \textbf{51} (two slices); arXiv returned no record dated in the window; the OpenAlex HTTP harvester leg returned 403 (known). 66 unique after cross-source deduplication, 5 already seen $\rightarrow$ 61 fresh. \textbf{PubMed connector} (EDAT 21 December, health and instrumentation axes separately, 8 PMIDs; \texttt{\_conn\_1222.py}): 1 seen, 1 merged, 1 appended. \textbf{OpenAlex} publication-date leg (public API, sensing 5, health 43): 25 off-topic titles, \textbf{17 appended} (OpenAlex PMIDs dropped). \textbf{medRxiv} epidemiology (connector, 21 Dec): 22 preprints, none on PM. Rejected-log screen removed 0 $\rightarrow$ \textbf{79 screened}. Abstracts: efetch filled 11 of 11; Crossref filled 0 of 17 remaining (carried as metadata-only where admitted).
+\textbf{21 admitted}, \textbf{58 rejected} with logged reasons (\texttt{\_rej\_1222\_21.py}). Affiliations for all 21 records from PubMed XML, Crossref and OpenAlex. Trial watch 21 Dec: CT.gov 0, Amass 25 $\rightarrow$ 1 new (NCT07107009 ClimAIr). Consensus, alphaXiv, Wiley, Scite and scholar/paper-search cross-checks not run this run.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}
