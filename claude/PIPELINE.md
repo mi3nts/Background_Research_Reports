@@ -3391,3 +3391,13 @@ rejected, 10 effect estimates, 12 pp, 0 LaTeX errors, 0 overfull.
 - Not run: bioRxiv/medRxiv, alphaXiv, Consensus, Wiley, Scite, scholar_mcp/paper-search cross-checks.
 - Next: 28-30 Dec dailies + 31 Dec daily, W53 (27 Dec-2 Jan) on Sat 2 Jan, December monthly and 2026 yearly on 31 Dec (≥22:00 CST).
 - Shipped as `21ed357`; Pages 200 for all 7 PDFs + reports.json (deploy took ~5 min; first check 404).
+
+## Run 2026-12-29 (05:10-05:3x UTC = 23:10 CST 28 Dec) — daily 28 Dec
+
+- ≥22:00 CST → newest buildable 28 Dec (Mon); owed one daily, no rollup. Next: 29-31 Dec dailies, December monthly + 2026 yearly on 31 Dec, W53 (27 Dec-2 Jan) on Sat 2 Jan.
+- Harvest 28 Dec: PubMed health 14, sensing 0; EPMC 4; Crossref 34 (`_xrchunk_1222.py` 0-20, 20-60); arXiv nothing; OpenAlex harvester 403. PubMed connector EDAT 28 Dec health 7 / instrumentation 0 (`_conn_1229.py`) → 0 appended. OpenAlex pub-date leg sensing 1, health 5 → 3 appended. medRxiv epidemiology 5, 0 PM. `_xday_1229.py` → 52 screened; efetch 13/13; 5 Elsevier deposits had no abstract anywhere (not yet in OpenAlex).
+- **16 admitted / 36 rejected** (`_rej_1229_28.py`): 1 CI-bearing effect (CHARLS OC beta -1.802, increment not stated), tier A 0, metadata-only 4, LCS 2 (Tashkent raw AQM-09 dataset; APPO indoor IoT prenatal metabolome). Signal: PNAS heatwave O3 + UFP co-production. `affil` 10/16 (OpenAlex 7, PubMed XML 3). DOI gate 0 FAIL 0 warn; 12 pp, 0 overfull, contact sheets proofed.
+- Trial watch 28 Dec: CT.gov 1 (NCT08009300 RISE wildfire-smoke infant intervention, added), Amass 25 → 0 → `trials.json` 45 / 57 windows (`_trials_1229.py`).
+- Fixes: Uzbekistan added to plots.py geo_group (Central Asia). rm still blocked (locks mv'd to `.git/stale-*`).
+- Not run: Consensus, alphaXiv, Wiley, Scite, scholar_mcp/paper-search cross-checks.
+- Shipped as `5dca36f`.
