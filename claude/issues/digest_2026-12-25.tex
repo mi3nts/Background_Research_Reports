@@ -1,0 +1,212 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{25 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-25\;\;\textcolor{Amber}{\textbar}\;\;Entry window 25 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;8 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{8}{RECORDS IN SCOPE\\(27 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{5}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{4}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}Preconception is a measurable window: in 11,504 Nanjing pregnancies, PM$_{2.5}$ in the month before conception tracked gestational hypothyroidism, and in a separate prospective cohort it tracked lower free thyroxine, with organic matter and black carbon carrying the mixture weight.}\\[1.4mm]
+\footnotesize
+\textit{Environ.\ Sci.\ Technol.} Retrospective cohort: first preconception month OR 1.161 (1.031--1.307), Holm-adjusted $P=0.042$, heterogeneity across monthly windows $P=0.009$. Prospective cohort ($n=577$): FT4 $\beta=-0.484$ ($-0.732$ to $-0.236$). 47 urinary metabolites were associated with both PM$_{2.5}$ and FT4 after FDR correction.
+\textbf{Where it is weak:} the exposure increment is not stated in the abstract, adjacent monthly windows are highly collinear, and a single significant month among several is fragile even after Holm correction.
+\textbf{Why it matters here:} month-resolved, constituent-resolved preconception exposure needs residential histories and speciation that annual model surfaces cannot supply.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Christmas Day is a holiday-thin window.} 51 candidates reached screening (16 more were earlier-day duplicates already assigned to 22--24 December); eight are admitted, one of them metadata-only; a ninth (incense-smoke deposition on contact lenses) was held out because its DOI does not resolve. No PubMed sensing-axis record was deposited.
+
+\item \textbf{Coarse dust and optical sensors.} A Texas Tech evaluation of Clarity Node-S low-cost sensors in a dust-affected semi-arid city adds a coarse-mode predictor to the calibration (\textit{Atmos.\ Pollut.\ Res.}; metadata only, no finding asserted). It is the day's only low-cost-sensor record and addresses the best-documented structural bias of optical PM$_{2.5}$ sensing.
+
+\item \textbf{PM$_{10}$ element mixtures and birth weight in Callao.} In 32,104 births the overall mixture was null (QGCOMP); only second-trimester crustal ($-14.1$\,g, $-26.4$ to $-1.9$) and V--Zn ($-20.8$\,g, $-40.0$ to $-1.6$) components lowered median birth weight, from two district-level exposure units.
+
+\item \textbf{Two Jakarta ecological studies point opposite ways.} Monthly PM$_{2.5}$ correlated with asthma incidence in Central Jakarta ($r=0.752$, 12 months) but not with ARI cases across DKI Jakarta ($R^2=0.013$). Neither adjusts for season; both are uninformative about causation.
+
+\item \textbf{Forecast skill against a model, not the ground.} An Indonesian XGBoost early-warning system cuts 6--24\,h MAE by up to 24.5\,\% and reaches CSI 0.939, but is trained and verified on CAMS PM$_{2.5}$.
+
+\item \textbf{Exposure basis (x1).} Of the five health-side records with a recoverable basis, three rest on measured PM (monitors in Callao and Jakarta) and two on modelled or satellite-fused surfaces (Nanjing, India); the single low-cost-sensor record is on the measurement side.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+This issue is built on the \textbf{28 December 2026} run (started 17:22 CST, 23:22 UTC). \texttt{last\_entry\_date} stood at 21 December; before 22:00 CST the newest buildable day is 27 December, so this run owes six dailies (22--27 December) and the W52 weekly (20--26 December). A cross-day candidate set was built first (\texttt{\_xday\_1228.py}) and each record assigned to its earliest day. \textbf{25 December is covered in full}; the window is thin because of the holiday, not because a leg failed.\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 8 records across five bands: reproductive \& developmental 2, respiratory \& allergic 2, sensing, forecasting \& instrumentation 2, and one each for exposure assessment \& modelling and burden, policy \& mitigation.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture of the 8 records: observational cohort 2 (Nanjing, Callao), modelling 2 (CAMS forecasting, Landsat PM$_{10}$ regression), ecological 2 (the two Jakarta studies), cross-sectional 1 (Indian survey with wind-direction instrument) and metadata only 1 (Clarity Node-S). Right --- endpoints are all singletons.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 6, PM$_{10}$ only 2 (Callao elements, Makassar). Right --- geography: Southeast Asia 4 (all Indonesian), and one each for China, Latin America (Peru), South Asia (India) and Global / not stated (the metadata-only sensor record).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. In utero / perinatal three records (Nanjing pregnancies, Callao births, Indian deliveries); working-age adults one (Jakarta residents, ecological); no record addresses childhood, adolescence or older adults.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture. Eight records spread thinly: both cohorts sit in reproductive \& developmental, both ecological studies in respiratory, the two modelling records split between sensing and exposure assessment.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{Ratio scale, one estimate: gestational hypothyroidism after first-month preconception PM$_{2.5}$, OR 1.161 (1.031--1.307), Nanjing; increment not stated in the abstract.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest_2.png}
+\figcap{Difference scale, three estimates on different units (not comparable with each other): free thyroxine $\beta=-0.484$ ($-0.732$ to $-0.236$) per unstated PM$_{2.5}$ increment (Nanjing prospective cohort); median birth weight $-14.1$\,g ($-26.4$ to $-1.9$) for the second-trimester crustal PM$_{10}$ component and $-20.8$\,g ($-40.0$ to $-1.6$) for the V--Zn component (Callao, sparse-PCA scores).}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Respiratory \& allergic\hfill 2 records}{Sky}
+
+\paperentry{Central Jakarta 2023, 12 monthly points: PM$_{2.5}$ (mean 33.4 $\mu$g\,m$^{-3}$) correlates with monthly asthma incidence r=0.752 (p=0.005)}
+{Association Between PM$_{2.5}$ Concentrations and Asthma Incidence among Residents of Central Jakarta in 2023: An Ecological Study}
+{Jurnal Nasional Kesehatan Lingkungan Global}
+{Ecological time-trend study of 12 monthly observations in Central Jakarta during 2023. Mean PM$_{2.5}$ was 33.36 $\mu$g\,m$^{-3}$ and mean asthma incidence 269 cases per month; Pearson correlation between monthly PM$_{2.5}$ and asthma incidence was r=0.752 (p=0.005). Weakness: twelve data points with no adjustment for season, respiratory viruses, temperature or reporting changes; the dry-season PM$_{2.5}$ peak coincides with other asthma drivers, so the correlation cannot be attributed to PM. No effect estimate per concentration increment is given. Relevance: illustrates the evidence gap in Indonesian megacities, where daily case-crossover designs need daily exposure series that sparse regulatory monitoring rarely supplies.}
+{10.7454/jnklg.v7i2.1068}
+
+\paperentry{DKI Jakarta 2024, monthly BMKG PM$_{2.5}$ (mean 45.2 $\mu$g\,m$^{-3}$) vs ARI cases (mean 33,515/month): no association (R2=0.013, p=0.724)}
+{Association Between Increased Air Pollutant PM$_{2.5}$ and ARI Cases in the Community of DKI Jakarta Province in 2024}
+{Jurnal Nasional Kesehatan Lingkungan Global}
+{Monthly BMKG PM$_{2.5}$ for DKI Jakarta in 2024 (mean 45.24 $\mu$g\,m$^{-3}$, peak in July) was regressed on Ministry of Health counts of acute respiratory infection (mean 33,515 cases per month, peaking at the start and end of the year). Simple linear regression showed no association (R2=0.013, p=0.724). Weakness: twelve monthly points, no control for season, rainfall or circulating viruses, and ARI seasonality is driven by the wet season when PM$_{2.5}$ is lowest, so confounding can mask any PM effect; the null is uninformative rather than reassuring. Relevance: read alongside the Central Jakarta asthma correlation in the same issue, the pair shows how monthly ecological designs give opposite signs for related outcomes.}
+{10.7454/jnklg.v7i2.1067}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 2 records}{Sage}
+
+\paperentry{Nanjing dual cohort (n=11,504 retrospective; 577 prospective): PM$_{2.5}$ in the first preconception month OR 1.161 (1.031-1.307) for gestational hypothyroidism; PM$_{2.5}$ inversely associated with FT4 (beta -0.484, -0.732 to -0.236); organic matter and BC carry most mixture weight}
+{Preconception PM$_{2.5}$ Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study.}
+{Environ Sci Technol}
+{Two Nanjing cohorts tested preconception PM$_{2.5}$ against maternal thyroid function. In the retrospective birth cohort (n=11,504), PM$_{2.5}$ in the first preconception month was associated with gestational hypothyroidism, OR 1.161 (95\% CI 1.031-1.307; Holm-adjusted P=0.042), with heterogeneity across monthly windows (P=0.009). In the prospective cohort (n=577), PM$_{2.5}$ was inversely associated with free thyroxine, beta -0.484 (-0.732 to -0.236). Organic matter and black carbon received the largest weights in the constituent mixture; 47 urinary metabolites tracked both PM$_{2.5}$ and FT4 after FDR correction (bile acid, TCA cycle). Weakness: the exposure increment is not stated in the abstract, monthly windows are strongly collinear, and one month out of several reaching significance invites a multiple-window artefact despite Holm correction. Relevance: month-resolved preconception windows need residential histories and constituent data that annual model surfaces smooth away.}
+{10.1021/acs.est.6c15897}
+
+\paperentry{Callao (Peru) registry cohort, 32,104 births: PM$_{10}$-bound element mixture not associated with birth weight (QGCOMP); second-trimester crustal component -14.1 g (-26.4 to -1.9) and V-Zn component -20.8 g (-40.0 to -1.6) at the median}
+{Prenatal exposure to airborne PM(10) chemical element mixtures and birth-weight distribution in an industrial Latin American setting: A registry-based cohort study.}
+{Environ Res}
+{Registry cohort of 32,104 singleton live births (2019-2025) in two industrial districts of Callao. Monthly district-level concentrations of 16 PM$_{10}$-bound elements from nine stations were assigned by trimester. Quantile g-computation found no mixture association in any window (first trimester psi 6.2 g, 95\% CI -15.4 to 27.8). In sparse PCA with quantile regression, second-trimester exposure to the crustal component (Fe, Al, Mn, Ti) was associated with lower median birth weight, -14.1 g (-26.4 to -1.9), and the vanadium-zinc component with -20.8 g (-40.0 to -1.6). Weakness: district-level monthly assignment gives two exposure units, so contrast is mostly temporal and confounded by season; component-level hits after a null mixture test are exploratory. Relevance: element-resolved exposure at district scale is exactly where dense low-cost PM networks with periodic filter speciation would add spatial contrast.}
+{10.1016/j.envres.2026.126515}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 1 record}{Clay}
+
+\paperentry{Makassar, 30 PM$_{10}$ points vs one Landsat 8 scene: best-fit regression (R2 0.582) had the worst test RMSE (23.3 $\mu$g\,m$^{-3}$); lowest RMSE 11.2 $\mu$g\,m$^{-3}$ from BSI+NBR2+LST with R2 0.352; VIF up to 52}
+{Estimation of Landsat 8 spectral indices and land surface temperature for estimating respirable particulate matter (PM$_{10}$) in Makassar, Indonesia}
+{Ecological Engineering \& Environmental Technology}
+{PM$_{10}$ was measured at 30 points in Makassar (102-263 $\mu$g\,m$^{-3}$, mean 193.9) and regressed on 14 Landsat 8 spectral indices and land surface temperature from a single scene (27 March 2025); 25 points trained, 5 tested. MNDWI+BSI+UI explained most variance (R2 0.582) but gave the largest test RMSE (23.3 $\mu$g\,m$^{-3}$); BSI+NBR2+LST had R2 0.352 and the smallest RMSE (11.2 $\mu$g\,m$^{-3}$). Variance inflation reached 52 in the first two scenarios. The authors note that high training R2 did not imply better prediction. Weakness: five test points cannot rank models, a single overpass is matched to measurements at other times, and surface reflectance indices proxy land use, not aerosol. Relevance: a cautionary benchmark; dense low-cost sensors give the temporal coverage that one-scene land-use regressions lack.}
+{10.12912/27197050/244380}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 2 records}{Amber}
+
+\paperentry{Metadata only: evaluation and calibration of Clarity Node-S low-cost PM sensors in a dust-affected semi-arid city, with a coarse-mode predictor in the calibration}
+{Evaluation and Calibration of Clarity Node S Low-Cost Sensors in in a Dust-Affected Semi-Arid City: The Role of a Coarse-Mode Predictor}
+{Atmospheric Pollution Research}
+{\textsc{metadata only.} Metadata only: no abstract was available from Crossref or Semantic Scholar at issue time, so no finding is asserted. The title (Atmospheric Pollution Research, Texas Tech University authors) describes evaluation and calibration of Clarity Node-S low-cost sensors in a dust-affected semi-arid city, with a coarse-mode predictor in the calibration model. Kept because coarse-mode dust is the best-documented failure of optical PM$_{2.5}$ sensors: Plantower-class detectors undercount supermicron particles and misassign mass across size bins, so a coarse-mode term addresses a known structural bias rather than humidity. Weakness: sensor count, co-location duration, reference instrument and skill metrics are unknown. Relevance: directly on the calibration problem for low-cost networks in arid and dust-prone regions, including West Texas and the Middle East.}
+{10.1016/j.apr.2026.103328}
+
+\paperentry{XGBoost on CAMS + ERA5/IFS covariates, five Indonesian cities, 1-24 h PM$_{2.5}$ forecasts: target-hour weather covariates cut 6-24 h MAE by up to 24.5\% (Jakarta); asymmetric loss gives CSI up to 0.939 at the 35.5 $\mu$g\,m$^{-3}$ alert threshold}
+{Target-Hour Weather Covariates and Asymmetric Loss Improve Multi-Horizon CAMS-Based PM 2.5 Forecasting in a Multi-City WebGIS Early Warning System}
+{SMATIKA JURNAL}
+{An XGBoost early-warning platform ingests hourly CAMS PM$_{2.5}$ and ERA5/IFS meteorology (via Open-Meteo) for five Indonesian cities and issues direct 1-24 h forecasts with Telegram/Discord alerts. Adding secondary gaseous precursors and target-horizon meteorology reduced 6-24 h MAE by up to 24.5\% in Jakarta and 22.1\% in Surabaya relative to univariate baselines; asymmetric, spike-weighted losses lowered episode underprediction and reached a critical success index of 0.939 (Bandung) and 0.714 (Jakarta) at the 35.5 $\mu$g\,m$^{-3}$ threshold. Weakness: the model is trained and scored against CAMS, not ground observations, so the skill is skill at reproducing a 0.4-degree reanalysis that is itself biased low in Indonesian cities; real-world alert accuracy is unknown. Relevance: a clear case where a low-cost ground network would supply the missing truth for both training and verification.}
+{10.32664/smatika.v16i04.2661}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 1 record}{Coral}
+
+\paperentry{India household surveys + satellite PM$_{2.5}$, wind-direction instrument: +10 $\mu$g\,m$^{-3}$ PM$_{2.5}$ on delivery day lowers public-institution delivery by 0.7\% (conditional on institutional delivery) and reduces birth-dose polio and hepatitis B vaccination}
+{Air pollution and maternal healthcare-seeking behavior in India.}
+{Econ Hum Biol}
+{Satellite-derived PM$_{2.5}$ on the day of delivery was linked to Indian household survey data, with local wind direction as the instrument. A 10 $\mu$g\,m$^{-3}$ increase was associated with a 0.7\% lower probability of delivering in a public institution, conditional on institutional delivery; time spent in public but not private facilities fell, consistent with overcrowding, and district hospital-bed capacity attenuated the shift. Higher PM$_{2.5}$ also lowered the probability of birth-dose polio and hepatitis B vaccination. Weakness: no confidence intervals in the abstract; wind direction can affect care-seeking through weather and transport, not only pollution (exclusion restriction); daily satellite PM$_{2.5}$ in India carries large retrieval gaps in monsoon and cloud. Relevance: an indirect health-system cost of pollution episodes that depends on day-level exposure accuracy, where ground sensors outperform gap-filled retrievals.}
+{10.1016/j.ehb.2026.101676}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{25 December 2026}, single day (Friday, holiday). Harvester legs: \textbf{PubMed} health \textbf{3}, sensing \textbf{0}; \textbf{Europe PMC} \textbf{20}; \textbf{Crossref by ISSN} \textbf{23}; arXiv returned no record dated in the window; the OpenAlex HTTP harvester leg returned 403 (known). \textbf{PubMed connector} (EDAT 22--27 December, health and instrumentation axes separately; \texttt{\_conn\_1228.py}): 3 PMIDs bucketed to 25 Dec, 0 appended. \textbf{OpenAlex} publication-date leg (public API, sensing 4, health 46): \textbf{7 appended}. 51 screened; the cross-day pass removed 16 records already assigned to 22--24 December $\rightarrow$ \textbf{35 candidates}. Abstracts: efetch filled 2 of 2; Crossref/Semantic Scholar filled 0 of 2 queried (Clarity Node-S carried as metadata-only).
+\textbf{8 admitted}, \textbf{27 rejected} with logged reasons (\texttt{\_rej\_1228\_25.py}; the incense/contact-lens record failed the DOI gate, 404, and was moved to the rejected log). Affiliations for all 8 records from OpenAlex. Trial watch for 22--27 December is run once for the whole run and reported in the W52 weekly. Consensus, alphaXiv, Wiley, Scite and scholar/paper-search cross-checks not run for this window.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}

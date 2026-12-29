@@ -1027,6 +1027,7 @@ geo_group = {
     "Lebanon": "Middle East & N. Africa", "Bangladesh": "South Asia",
     "Angola": "Sub-Saharan Africa", "Chile": "Latin America",  # 2026-09-29
     "Sierra Leone": "Sub-Saharan Africa",  # 2026-12-01 (26 Nov issue)
+    "Cameroon": "Sub-Saharan Africa", "Ukraine": "Europe",  # 2026-12-28 (23 Dec issue)
     "Mozambique": "Sub-Saharan Africa",  # 2026-12-04 (2 Dec issue)
     "Burkina Faso": "Sub-Saharan Africa", "Croatia": "Europe", "Middle East": "Middle East & N. Africa",  # 2026-10-02
     "Gambia": "Sub-Saharan Africa",  # 2026-10-16

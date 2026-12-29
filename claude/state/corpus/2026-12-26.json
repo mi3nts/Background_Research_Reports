@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-26",
+ "entry_window": "2026-12-26 -> 2026-12-26",
+ "PAPERS": [
+  {
+   "pmid": "",
+   "doi": "10.1029/2025ea004918",
+   "journal": "Earth and Space Science",
+   "title": "A Regression Framework for Spatial Downscaling of NASA GEOS-CF PM 2.5 Predictions in Africa Fusing Satellite Observations, Spatial Covariates, and Ground-Based Measurements",
+   "tier": "A",
+   "basis": "Satellite-fused",
+   "sub": "Exposure assessment & modelling",
+   "affil": "Carnegie Mellon University, USA; Carnegie Mellon University, USA",
+   "short": "GEOS-CF PM2.5 downscaled to 1 km across Africa (2019-2024) with random forest, calibrated to US Embassy monitors: ground data cut MAE 16.9 -> 4.8 ug/m3; city-withheld r 0.55 (R2 0.25), weakest in Northern (r 0.34) and Eastern (0.49) Africa",
+   "design": "Machine-learning model",
+   "pm": "Satellite-adjusted GEOS-CF PM2.5 (0.25 deg) downscaled with satellite observations and spatial covariates; US Embassy reference monitors for calibration",
+   "geo": "Africa (continental)",
+   "endpoint": "Downscaling fidelity (R2, r, MAE); temporal and spatial transfer",
+   "n": "Satellite-adjusted GEOS-CF PM2.5 (0.25 deg) was downscaled to about 1 km over Africa with a continental random forest using satellite observations and spatial covariates, calibrated against US Embassy monitors. RF reproduced GEOS-CF with random 10-fold R2 of about 0.97 and mass balance R2 0.95 on reaggregation (OLS about 0.50). Adding ground data reduced MAE against observations from 16.93 to 4.76 ug/m3. Transfer was weaker: withheld years r 0.64 (R2 0.38), withheld cities r 0.55 (R2 0.25); per-site monthly r under city withholding was 0.74 in Western, 0.84 in Central, 0.49 in Eastern and 0.34 in Northern Africa. Weakness: random 10-fold scores are inflated by spatial autocorrelation, and embassy monitors cluster in capitals, so rural and Saharan-dust settings are extrapolated. Relevance: the city-withheld numbers quantify exactly what low-cost networks outside capitals would buy."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1021/acsestair.6c00264",
+   "journal": "ACS ES&T Air",
+   "title": "Impacts of the Extreme Transatlantic 2020 “Godzilla” North African Dust Event on Ambient PM10 in Houston, Texas: Elemental Composition, Source Apportionment, and Risk Assessment",
+   "tier": "B",
+   "basis": "Lab / research instrument",
+   "sub": "Exposure assessment & modelling",
+   "affil": "Texas A&M University, USA; Texas A&M University, USA",
+   "short": "Houston, June-July 2020 \"Godzilla\" Saharan dust event, speciated PM10: CMB attributes ~52% to African dust, ~31% local soil + sea spray, 7% vehicles + oil; hazard index exceeded on 4 of 16 dust days; oxidative potential up 21-fold",
+   "design": "Source apportionment",
+   "pm": "Ambient PM10 elemental composition from filter sampling; calculated oxidative potential",
+   "geo": "USA (Houston, Texas)",
+   "endpoint": "Source contributions; inhalation hazard index; oxidative potential",
+   "n": "Ambient PM10 elements were measured in Houston during the intense June-July 2020 trans-Atlantic dust event, coinciding with COVID-19 emission reductions. Chemical mass balance attributed about 52% of PM10 to African dust, about 31% to local soil and sea spray and 7% to vehicles plus oil combustion; sources were checked with elemental ratios, lanthanoid geochemistry and enrichment factors. The cumulative inhalation hazard index exceeded thresholds on 4 of 16 dust days (at least 1 under most sensitivity scenarios), and calculated oxidative potential rose 21-fold relative to low-dust days. Weakness: hazard depends on assumed Cr and Si speciation and bioavailability; oxidative potential is calculated from composition, not assayed. Relevance: risk was not visible in PM10 mass alone; optical low-cost sensors, which undercount coarse dust, would miss even the mass signal."
+  },
+  {
+   "pmid": "43242424",
+   "doi": "10.1002/ejp.70482",
+   "journal": "Eur J Pain",
+   "title": "Early-Life Air Pollution and Adolescent Chronic Pain in Europe: A 30-Country Cross-National Study.",
+   "tier": "B",
+   "basis": "Proxy / questionnaire",
+   "sub": "Neuro / mental health",
+   "affil": "University of Calgary, Canada; Institut de Recerca Biomedica Catalunya Sud, Spain",
+   "short": "HBSC 2006-2018, 605,096 adolescents in 30 European countries: higher national PM10 emissions at ages 2-4 and 5-7 (lifetime emissions held constant) associated with chronic pain, OR 1.02-1.06 per SD",
+   "design": "Multi-country quota survey + exposure linkage",
+   "pm": "National annual PM2.5, PM10, NOx and SO2 emissions (inventory), not concentrations",
+   "geo": "Europe (30 countries)",
+   "endpoint": "Adolescent chronic pain (self-report, HBSC)",
+   "n": "Health Behaviour in School-aged Children data (2006-2018; 605,096 adolescents aged 11-15 in 30 countries) were linked to national PM2.5, PM10, NOx and SO2 emissions in four childhood windows relative to lifetime emissions. Relatively higher PM10 emissions at 2-4 and 5-7 years, and SO2 at 5-7 and 8-10 years, were associated with chronic pain, OR 1.02-1.06 per SD (Holm-adjusted p<=0.022), largest at 5-7 years; no infancy contrast was significant. Weakness: national emission totals are not personal exposure, every child in a country shares one value per year, and country-level time trends in emissions and in pain reporting can coincide; the authors themselves call the exposure ecological. No CIs in the abstract. Relevance: sensitive-period hypotheses need individual exposure histories, which national inventories cannot provide."
+  },
+  {
+   "pmid": "43242919",
+   "doi": "10.1016/j.ecoenv.2026.121217",
+   "journal": "Ecotoxicol Environ Saf",
+   "title": "PM2.5 exposure exacerbates HDM-induced asthma via the cGAS-STING-PD-L1 axis in neutrophils.",
+   "tier": "B",
+   "basis": "Lab / research instrument",
+   "sub": "Mechanistic toxicology",
+   "affil": "Macau University of Science and Technology, Macao; Third People's Hospital of Chengdu, China",
+   "short": "Mouse HDM asthma + PM2.5: scRNA-seq finds PD-L1-high neutrophils; PM2.5 activates cGAS-STING-TBK1 -> STAT1/NF-kB -> PD-L1, driving NETosis and Th17 differentiation; neutrophil PD-L1 knockdown blunts both",
+   "design": "Animal + in vitro",
+   "pm": "PM2.5 challenge in HDM-sensitised mice and bone-marrow neutrophils (dose not stated in abstract)",
+   "geo": "China (laboratory)",
+   "endpoint": "Neutrophil PD-L1, NET formation, Th17 accumulation, airway inflammation",
+   "n": "Single-cell RNA sequencing of lungs from PM2.5-challenged asthmatic mice identified a neutrophil population with high PD-L1 expression, linked to STAT1 and NF-kB signalling. In bone-marrow neutrophils, PM2.5 triggered the cGAS-STING-TBK1 cascade with PD-L1 upregulation; neutrophil activation, oxidative stress and NET formation depended on PD-L1, and PM2.5-elicited NETs promoted Th17 differentiation in vitro. Neutrophil-specific PD-L1 knockdown suppressed NETosis and Th17 responses in vivo. Weakness: PM2.5 dose, source and instillation regime are not given in the abstract, so relevance to ambient deposition rates cannot be judged; single strain and model. Relevance: offers a mechanism for neutrophil-dominant, steroid-poor asthma exacerbation after PM episodes, a phenotype where short-latency personal exposure data would sharpen clinical studies."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1016/j.envint.2026.110680",
+   "journal": "Environment International",
+   "title": "Pre-menarcheal exposure to PM2.5 and delayed menarche in India: evidence from nationally representative data",
+   "tier": "C",
+   "basis": "Model (CTM / LUR / ML)",
+   "sub": "Reproductive & developmental",
+   "affil": "International Institute for Population Sciences, India; International Institute for Population Sciences, India",
+   "short": "Metadata only: pre-menarcheal PM2.5 exposure and delayed menarche in India, nationally representative data (Environment International)",
+   "design": "Metadata only (no abstract)",
+   "pm": "Pre-menarcheal PM2.5 (method not stated)",
+   "geo": "India",
+   "endpoint": "Age at menarche",
+   "n": "Metadata only: no abstract was available from Crossref or Semantic Scholar at issue time, so no finding is asserted. The title reports an analysis of pre-menarcheal PM2.5 exposure and delayed menarche in India using nationally representative data, by authors at the International Institute for Population Sciences, published in Environment International. Kept because pubertal timing is a sparsely studied PM endpoint and most prior work comes from high-income cohorts that report earlier, not later, menarche. Weakness: exposure model, sample size, adjustment for nutrition and socioeconomic position, and any effect size are unknown. Relevance: survey-based studies of this kind typically assign gridded satellite-derived PM2.5 to cluster GPS points that are deliberately displaced by up to 5-10 km, a source of exposure error worth checking when the abstract appears."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1016/j.apr.2026.103331",
+   "journal": "Atmospheric Pollution Research",
+   "title": "A One-Year Study of Aerosol Particle Dynamics at a High-Altitude Alpine Site: Size Distribution, Multi-Scale Transport and Meteorological Influences",
+   "tier": "C",
+   "basis": "Lab / research instrument",
+   "sub": "Sensing, forecasting & instrumentation",
+   "affil": "National Research Council, Italy; Ca' Foscari University of Venice, Italy",
+   "short": "Metadata only: one-year aerosol size-distribution study at a high-altitude Alpine site, with multi-scale transport and meteorological drivers",
+   "design": "Metadata only (no abstract)",
+   "pm": "Aerosol particle number size distribution (instrument not stated)",
+   "geo": "Italy (Alpine high-altitude site)",
+   "endpoint": "Size distribution, transport and meteorological influence",
+   "n": "Metadata only: no abstract was available from Crossref or Semantic Scholar at issue time, so no finding is asserted. The title (Atmospheric Pollution Research; CNR and Ca' Foscari authors) describes a one-year record of aerosol particle size distribution at a high-altitude Alpine site, interpreted with multi-scale transport and meteorology. Kept because year-long size-resolved records at background mountain sites anchor the free-tropospheric and long-range-transport baseline on which valley and urban PM sits, and are used to evaluate CTM size distributions. Weakness: instrument, size range, data coverage and conclusions are unknown. Relevance: low-cost optical sensors report mass from a narrow size window; background size distributions determine how much mass falls outside it."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1016/j.atmosres.2026.109529",
+   "journal": "Atmospheric Research",
+   "title": "Thermal-wind balance of East Asian lower-tropospheric westerly shear and the sensitivity of springtime PM2.5 over Korea to emissions and meteorology",
+   "tier": "C",
+   "basis": "Model (CTM / LUR / ML)",
+   "sub": "Exposure assessment & modelling",
+   "affil": "Kongju National University, South Korea; Korea National University of Education, South Korea",
+   "short": "Metadata only: East Asian lower-tropospheric westerly shear (thermal-wind balance) and the sensitivity of springtime PM2.5 over Korea to emissions",
+   "design": "Metadata only (no abstract)",
+   "pm": "Springtime PM2.5 over Korea (modelled sensitivity to emissions; method not stated)",
+   "geo": "South Korea",
+   "endpoint": "PM2.5 sensitivity to emission changes under meteorological regimes",
+   "n": "Metadata only: no abstract was available from Crossref or Semantic Scholar at issue time, so no finding is asserted. The title (Atmospheric Research; Kongju National University and Korea National University of Education) links the thermal-wind balance of East Asian lower-tropospheric westerly shear to how strongly springtime PM2.5 over Korea responds to emissions. Kept because the question, whether meteorological regime modulates the payoff of emission controls, bears directly on how monitoring trends are attributed to policy. Weakness: model framework, period and magnitude of the modulation are unknown. Relevance: if emission sensitivity varies with large-scale flow, short monitoring records cannot separate policy effects from circulation without meteorological normalisation."
+  },
+  {
+   "pmid": "",
+   "doi": "10.1016/j.buildenv.2026.115761",
+   "journal": "Building and Environment",
+   "title": "Indoor Pollutant Source Apportionment in University Building Microenvironments during COVID-19: An Integrated EFA-RFECV-SHAP Approach",
+   "tier": "C",
+   "basis": "Low-cost sensor / network",
+   "sub": "Occupational & indoor",
+   "affil": "Universidad de Navarra, Spain; Universidad de Navarra, Spain",
+   "short": "Metadata only: indoor pollutant source apportionment in university-building microenvironments during COVID-19 with an EFA-RFECV-SHAP pipeline",
+   "design": "Metadata only (no abstract)",
+   "pm": "Indoor pollutant monitoring in university microenvironments (sensor type and PM metrics not stated)",
+   "geo": "Spain",
+   "endpoint": "Indoor source apportionment",
+   "n": "Metadata only: no abstract was available from Crossref or Semantic Scholar at issue time, so no finding is asserted. The title (Building and Environment; Universidad de Navarra) describes indoor pollutant source apportionment across university-building microenvironments during COVID-19, combining exploratory factor analysis, recursive feature elimination with cross-validation and SHAP explanations. Kept because COVID-era building studies typically used dense indoor low-cost monitors (PM, CO2) to evaluate ventilation, and factor analysis of such multi-sensor data is a common route to indoor source attribution. Weakness: whether PM was measured, by what instruments, and how factors were validated is unknown; basis is provisionally classed as low-cost sensing and must be confirmed. Relevance: indoor source attribution from sensor arrays is a direct application of low-cost monitoring."
+  }
+ ],
+ "EFFECTS": [],
+ "LIFECOURSE": [
+  {
+   "n": 0,
+   "note": ""
+  },
+  {
+   "n": 1,
+   "note": "European children\n(ages 2-10 windows)"
+  },
+  {
+   "n": 2,
+   "note": "HBSC adolescents 11-15;\nIndian girls (menarche)"
+  },
+  {
+   "n": 0,
+   "note": ""
+  },
+  {
+   "n": 0,
+   "note": ""
+  }
+ ]
+}

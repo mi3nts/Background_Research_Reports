@@ -1,0 +1,157 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{27 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-27\;\;\textcolor{Amber}{\textbar}\;\;Entry window 27 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;2 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{RECORDS IN SCOPE\\(11 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{2}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{0}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}A 600-patient sham-controlled HEPA trial in heart failure is three-quarters enrolled in India, and its causal claim will rest on how indoor PM$_{2.5}$ is measured in each home.}\\[1.4mm]
+\footnotesize
+\textit{Am.\ Heart\ J.} PURI-HF randomises adults with HFrEF (EF $\le$40\,\%) in three Indian cities to a HEPA purifier or a sham filter for 12 months; primary outcome change in 6-minute walk distance; secondary hospitalisation, mortality, blood pressure and quality of life; causal mediation through the change in PM$_{2.5}$; 459 of 600 enrolled by 24 November 2026 (NCT05230784).
+\textbf{Where it is weak:} protocol only; the abstract does not state the indoor PM$_{2.5}$ monitoring method on which the mediation analysis depends.
+\textbf{Why it matters here:} a 600-home trial with mediation by measured PM is, in practice, a low-cost indoor monitoring deployment; its sensor QA will decide how interpretable the mediation result is.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Sunday after Christmas: two records.} 17 candidates, four already assigned to earlier days; two admitted. No sensing-axis deposits, no OpenAlex additions.
+
+\item \textbf{Outcome-wide case-crossover in the oldest old.} Nagano adults $\ge$75\,y, 190,177 admissions: per 10\,$\mu$g/m$^3$ PM$_{2.5}$ at lag 0--1, respiratory admissions $+4.20\,\%$ (1.99--6.46); infectious and skin associations only at non-prespecified lags (\textit{Environ.\ Health Prev.\ Med.}).
+
+\item \textbf{Exposure basis (x1).} Both health records rest on measured PM$_{2.5}$: area-level regulatory monitors in Nagano and, provisionally, low-cost indoor monitoring in PURI-HF.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Built on the \textbf{28 December 2026} run (17:22 CST); 27 December is the newest buildable day before 22:00 CST. Records were assigned to their earliest day across 22--27 December (\texttt{\_xday\_1228.py}). \textbf{27 December is covered in full}; the window is holiday-thin.\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 2 records: cardiovascular \& metabolic 1 (PURI-HF) and other clinical endpoints 1 (Nagano outcome-wide admissions).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- architecture: one acute observational study (case-crossover) and one trial / intervention (PURI-HF protocol). Right --- two singleton endpoints.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only for both records. Right --- geography: East Asia excluding China 1 (Japan) and South Asia 1 (India).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows. Working-age adults one record (HFrEF adults in PURI-HF); older adults one (Nagano, aged 75 and over).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture: two singleton cells.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{One estimate: respiratory admissions $+4.20\,\%$ (1.99--6.46) per 10\,$\mu$g/m$^3$ PM$_{2.5}$, lag 0--1, Nagano adults aged 75 and over.}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Cardiovascular \& metabolic\hfill 1 record}{Teal}
+
+\paperentry{PURI-HF protocol: double-blind RCT, 600 HFrEF (EF<=40\%) patients in three Indian cities, HEPA vs sham purifier for 12 months; primary outcome 6-min walk; PM$_{2.5}$ change as mediator (459 enrolled by 24 Nov 2026)}
+{Effectiveness of Indoor Air Purifiers on Heart Failure Outcomes: Design and Rationale of the PURI-HF Trial.}
+{Am Heart J}
+{Design paper for PURI-HF, a double-blind randomised trial enrolling 600 adults with heart failure with reduced ejection fraction (EF <=40\%) in three Indian cities. Participants receive a HEPA air purifier or a sham filter for 12 months; the primary outcome is change in 6-minute walk distance, with hospitalisation, mortality, blood pressure and quality of life secondary. Causal mediation will test whether the change in PM$_{2.5}$ carries the effect; moderation by ambient pollution, season and spatial factors, and process and economic evaluations are planned. 459 were enrolled by 24 November 2026 (NCT05230784; CTRI). Weakness: protocol only, no results; the abstract does not say how indoor PM$_{2.5}$ is measured, and the mediation claim depends on that. Relevance: mediation by measured indoor PM$_{2.5}$ in a 600-home trial will almost certainly rely on low-cost indoor monitors; basis is classed accordingly pending the full protocol.}
+{10.1016/j.ahj.2026.107704}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 1 record}{Slate}
+
+\paperentry{Nagano, adults >=75 y, 190,177 admissions (2014-2019), outcome-wide case-crossover: +10 $\mu$g\,m$^{-3}$ PM$_{2.5}$ (lag 0-1) +4.20\% (1.99-6.46) respiratory admissions; infectious and skin associations only at non-prespecified lags}
+{Short-term associations between ambient fine particulate matter (PM(2.5)) and cause-specific hospital admissions among individuals aged 75 years or older in Nagano Prefecture, Japan.}
+{Environ Health Prev Med}
+{Insurance claims for adults aged 75 and over in Nagano Prefecture (April 2014-March 2019; 190,177 admissions) were analysed with a time-stratified case-crossover design across 10 disease categories, using area-level PM$_{2.5}$ for four tertiary healthcare areas. At the prespecified lag 0-1, a 10 $\mu$g\,m$^{-3}$ increase in PM$_{2.5}$ was associated with a 4.20\% (95\% CI 1.99-6.46\%) increase in respiratory admissions; infectious/parasitic and skin-disease associations appeared only at non-prespecified lags, which the authors treat cautiously. Weakness: four area-level exposure series for a mountainous prefecture with strong valley inversions give coarse contrast and likely attenuate estimates; ten outcomes times several lags invite chance findings outside the prespecified window. Relevance: an outcome-wide design in a low-concentration setting where valley-scale exposure differences are exactly what a denser sensor network would resolve.}
+{10.1265/ehpm.26-00076}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{27 December 2026}, single day (Sunday). Harvester legs: \textbf{PubMed} health \textbf{4}, sensing \textbf{0}; \textbf{Europe PMC} \textbf{4}; \textbf{Crossref by ISSN} \textbf{9}; arXiv no record in window; OpenAlex HTTP harvester 403 (known). \textbf{PubMed connector} (EDAT 22--27 Dec; \texttt{\_conn\_1228.py}): 2 PMIDs bucketed to 27 Dec, 0 appended. \textbf{OpenAlex} publication-date leg (sensing 1, health 8): 0 appended. 17 screened; 4 earlier-day duplicates removed $\rightarrow$ \textbf{13 candidates}. Abstracts: efetch filled 4 of 4.
+\textbf{2 admitted}, \textbf{11 rejected} with logged reasons (\texttt{\_rej\_1228\_27.py}). Affiliations: Nagano record from OpenAlex; PURI-HF affiliation not returned by OpenAlex (left blank). Trial watch for 22--27 December is reported in the W52 weekly. Consensus, alphaXiv, Wiley, Scite and scholar/paper-search cross-checks not run for this window.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}
