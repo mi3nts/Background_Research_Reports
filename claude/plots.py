@@ -1037,7 +1037,7 @@ geo_group = {
     "United Arab Emirates": "Middle East & N. Africa",  # 2026-10-16
     "Greenland": "North America",  # 2026-09-29, geographic not political binning
     "Sri Lanka": "South Asia",  # 2026-08-30: fell through to Global / multi-region
-    "Kazakhstan": "Central Asia", "Greece": "Europe", "Bulgaria": "Europe",
+    "Kazakhstan": "Central Asia", "Uzbekistan": "Central Asia", "Greece": "Europe", "Bulgaria": "Europe",
     "Norway": "Europe", "Taiwan": "East Asia (ex-China)",
     "Czech Republic": "Europe", "The Gambia / Kenya / Mozambique": "Sub-Saharan Africa",
     "Iran": "Middle East & N. Africa", "France": "Europe", "Italy": "Europe",

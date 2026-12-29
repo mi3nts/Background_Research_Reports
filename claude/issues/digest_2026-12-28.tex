@@ -1,0 +1,264 @@
+\documentclass[10pt]{article}
+\providecommand{\FIGDIR}{fig}
+\newcommand{\DIGESTDATE}{28 December 2026}
+\input{preamble}
+
+\begin{document}
+
+% ==================================================================== MASTHEAD
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[Deep] (current page.north west) rectangle
+      ($(current page.north east)+(0,-67mm)$);
+  \fill[Amber] ($(current page.north west)+(0,-67mm)$) rectangle
+      ($(current page.north east)+(0,-68.4mm)$);
+  \foreach \x/\y/\r in {22/12/0.9, 41/26/1.5, 63/9/0.7, 88/31/1.1, 112/17/1.9,
+                        138/29/0.8, 159/13/1.3, 178/54/1.0, 196/21/1.6,
+                        30/44/0.6, 74/57/1.2, 125/48/0.9, 168/6/0.8, 191/59/0.7,
+                        52/18/1.0, 100/60/0.6, 148/20/1.1, 66/49/1.4, 205/45/0.8}
+    \fill[Sky, opacity=0.30] ($(current page.north west)+(\x mm,-\y mm)$) circle (\r mm);
+\end{tikzpicture}
+
+\vspace*{4mm}
+{\sffamily\fontsize{7.6}{9}\selectfont\color{Sky}%
+ AUTOMATED DAILY LITERATURE DIGEST\;\textbullet\;PhD RESEARCH WATCH\par}
+\vspace{2.2mm}
+{\sffamily\bfseries\fontsize{27}{29}\selectfont\color{white}%
+ Particulate Matter\par}
+{\sffamily\fontsize{27}{29}\selectfont\color{Sky}%
+ Monitoring \& Health Effects\par}
+
+\vspace{5.0mm}
+{\sffamily\fontsize{8.4}{10}\selectfont\color{white}%
+ Issue 2026-12-28\;\;\textcolor{Amber}{\textbar}\;\;Entry window 28 December 2026 (full day)\;\;%
+ \textcolor{Amber}{\textbar}\;\;16 records screened in scope\par}
+\vspace{18mm}
+
+\noindent
+\begin{minipage}[t]{0.190\linewidth}\metric{16}{RECORDS IN SCOPE\\(36 EXCLUDED)}{Deep}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{9}{OF 10 SUBTOPIC\\BANDS POPULATED}{Teal}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{1}{EFFECT ESTIMATES\\WITH A CI}{Sky}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{0}{TIER-A\\RECORDS}{Amber}\end{minipage}\hfill
+\begin{minipage}[t]{0.190\linewidth}\metric{4}{RECORDS CARRIED ON\\METADATA ALONE}{Clay}\end{minipage}
+
+\vspace{6mm}
+
+\section*{\sffamily\bfseries\color{Deep}Signal of the day}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\begin{keybox}
+{\sffamily\bfseries\small\color{Deep}Heatwaves co-produce ozone and ultrafine particles under biogenic emissions, so the exposure that rises with heat stress is particle number, which mass-calibrated sensors do not see.}\\[1.4mm]
+\footnotesize
+\textit{PNAS.} A Texas A\&M field study finds that high wet bulb globe temperature consistently coincides with elevated O$_3$ and UFP ($<$100\,nm) number; isoprene emissions and O$_3$ rise exponentially over 20--40\,$^\circ$C even at low NO$_x$; UFPs are acid-dominated and contribute negligibly to PM$_{2.5}$ mass. The authors argue anthropogenic NO$_x$ control is the lever on both secondary pollutants.
+\textbf{Where it is weak:} no health data, no concentrations or site in the abstract; ``nanotoxicity'' is inferred from composition, not measured.
+\textbf{Why it matters here:} heat--air-quality surveillance built on PM$_{2.5}$ mass will report clean air on exactly the days when UFP number peaks; heat-health networks need number-capable counters at a subset of nodes.\par
+\end{keybox}
+
+\vspace{3mm}
+
+\section*{\sffamily\bfseries\color{Deep}What changed today}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\footnotesize
+\begin{itemize}
+
+\item \textbf{Sixteen records, one CI-bearing estimate.} 52 candidates after screening; 16 admitted, 36 rejected (mostly Crossref deposits from environmental and building journals with no PM content). Four records are carried on metadata alone (Elsevier deposits not yet in OpenAlex).
+
+\item \textbf{Component mixture and cognition.} CHARLS, 10,710 adults, new DL-RFF-BKMR model: the overall PM$_{2.5}$-component mixture association with cognition has a credible interval spanning zero; organic carbon 12-month cumulative effect $-1.802$ (95\,\% CrI $-2.640$ to $-0.678$), increment not stated (\textit{Front.\ Public Health}).
+
+\item \textbf{Indoor IoT enters a prenatal cohort.} APPO (Korea) blends station and indoor IoT PM$_{2.5}$ for 60 pregnancies; 15 and 10 urinary metabolites differ by fetal sex at FDR $<$ 0.05, both through pentose and glutathione pathways. A raw, uncalibrated 30-min multi-pollutant series from Tashkent (9,546 rows, 96.94\,\% complete) is the day's sensing deposit.
+
+\item \textbf{Exposure basis (x1).} Of the six records with a health outcome, two rest on measured exposure (APPO station + indoor IoT; Wuhan regulatory monitors), two on modelled or unstated surfaces (US national PM$_{2.5}$ series; CHARLS components), one on a chamber and one on questionnaire. APPO is the only health record using low-cost sensing.
+
+\end{itemize}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Window continuity}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Built on the \textbf{29 December 2026} run (23:10 CST 28 December); after 22:00 CST, so 28 December is the newest buildable day. \textbf{28 December is covered in full}. Trial watch: ClinicalTrials.gov 1 record updated on 28 December (NCT08009300, RISE wildfire-smoke infant intervention, University of Washington/NIEHS, $n$=250, not yet recruiting) added; Amass TrialCore 25, none on topic.\par}
+\end{keybox}
+
+\vspace{3mm}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section*{\sffamily\bfseries\color{Deep}Corpus analytics}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f1_subtopics.png}
+\figcap{Subtopic assignment of the 16 records: occupational \& indoor 4, exposure assessment 3, mechanistic toxicology 2, burden/policy 2, and one each for respiratory, reproductive, neuro, sensing and other clinical endpoints (9 of 10 bands populated).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f2_design_endpoint.png}
+\figcap{Left --- study architecture: metadata only 4, measurement campaign 3, modelling 2, cohort 2, and one each ecological, time-series, cross-sectional, experimental/toxicology and review. Right --- endpoint families.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f3_metric_geography.png}
+\figcap{Left --- particle metric: PM$_{2.5}$ only 7, unspeciated PM 3, PM$_{10}$ only 2, and one each ultrafine, PM$_{2.5}$+PM$_{10}$, composition and size-resolved. Right --- geography: global/multi-region 7 (five with no stated site, two non-geographic), China 2, Southeast Asia 2, and one each North America, Central Asia, East Asia ex-China, MENA and Europe.}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f6_lifecourse.png}
+\figcap{Life-course windows: in utero one record (APPO), working-age adults one (Bangkok survey, 18--60), older adults two (CHARLS 45+, Wuhan cataract patients).}\end{minipage}
+
+\vspace{2mm}
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f4_heatmap.png}
+\figcap{Subtopic $\times$ study architecture for the 16 records; no cell holds more than two.}\end{minipage}
+
+\vspace{2mm}
+
+\IfFileExists{\FIGDIR/extra_figs.tex}{\input{\FIGDIR/extra_figs.tex}}{}
+
+
+
+\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{\FIGDIR/f5_forest.png}
+\figcap{One estimate: cognitive score $\beta=-1.802$ (95\,\% CrI $-2.640$ to $-0.678$), 12-month cumulative organic-carbon effect, CHARLS adults 45+; increment not stated in the abstract (plotted as per IQR/SD by convention).}\end{minipage}
+
+\vspace{4mm}
+
+\par\vskip 0pt plus 24\baselineskip\penalty-200\vskip 0pt plus -24\baselineskip
+\section*{\sffamily\bfseries\color{Deep}Paper-level digest}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+{\fontsize{7.4}{9}\selectfont\color{Slate}Ordered by cluster. Each entry gives the
+methodological core and the finding that matters, not an abstract paraphrase. Records
+marked \textit{metadata only} carry no recoverable abstract and assert no finding.\par}
+
+\band{Neuro / mental health\hfill 1 record}{Deep}
+
+\paperentry{CHARLS, 10,710 adults (33,100 person-waves): new DL-RFF-BKMR mixture model; overall PM$_{2.5}$-component mixture vs cognition CrI spans zero; organic carbon 12-month cumulative effect -1.802 (95\% CrI -2.640 to -0.678); stronger in women}
+{Association between long-term exposure to PM$_{2.5}$ chemical components and cognitive function among middle-aged and older adults in China: a DL-RFF-BKMR model analysis.}
+{Front Public Health}
+{The authors develop distributed-lag random Fourier feature BKMR (lag weighting, kernel approximation, individual random intercepts) and test it against DLNM and BKMR in simulations, where its test RMSE in the most complex scenario was 0.879-0.921 versus 1.023-1.143 (DLNM) and 1.146-1.227 (BKMR). Applied to 10,710 CHARLS adults aged 45+ (33,100 person-waves) and five PM$_{2.5}$ components over 12-month windows, the overall mixture association with cognition was negative but its credible interval included zero; organic carbon was most robust (12-month cumulative effect -1.802, 95\% CrI -2.640 to -0.678), with component-specific lag windows and greater susceptibility in women. Weakness: the abstract does not state the exposure increment or the source of component concentrations; simulations favour a model designed by the same authors. Relevance: component-resolved mixtures need speciated inputs that mass-only low-cost sensors cannot supply.}
+{10.3389/fpubh.2026.2035134}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Respiratory \& allergic\hfill 1 record}{Sky}
+
+\paperentry{US lung cancer mortality 1994-2020 (ecological, sex-stratified Elastic Net + ARIMAX): mortality fell 59\% (men) and 40.3\% (women); national PM$_{2.5}$ and smoking both track mortality (r >= 0.95); PM$_{2.5}$ retained in the male model only}
+{Population-level trends and determinants of lung cancer mortality in the United States, 1994-2020: An ecological time-series analysis.}
+{PLOS Glob Public Health}
+{National ecological time-series of age-standardised US lung cancer mortality, 1994-2020, combining WHO, NCI, CDC and World Bank series for smoking, histology, PM$_{2.5}$, HDI, health expenditure, insurance, inequality and therapeutic innovation. Mortality fell 59\% in men and 40.3\% in women between 1995 and 2020. Smoking prevalence and PM$_{2.5}$ both declined and correlated with mortality at r >= 0.95 in both sexes; in sex-specific Elastic Net models smoking, adenocarcinoma share and PM$_{2.5}$ were retained for men, smoking, histology and uninsurance for women. ARIMAX projects continued decline to 2030. Weakness: 27 national annual points of co-trending series cannot separate PM$_{2.5}$ from smoking, screening or treatment; r >= 0.95 is a shared secular trend, not an exposure-response, and no latency is modelled. Relevance: low; illustrates why spatially resolved exposure is needed for lung-cancer attribution.}
+{10.1371/journal.pgph.0006346}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Reproductive \& developmental\hfill 1 record}{Sage}
+
+\paperentry{APPO cohort, 60 pregnancies: PM$_{2.5}$ >= 15 vs < 15 $\mu$g\,m$^{-3}$ (station + indoor IoT time-weighted) alters 15 (male fetus) and 10 (female fetus) urinary metabolites at FDR < 0.05, both mapping to pentose and glutathione pathways}
+{Fetal sex-stratified alterations in the maternal urinary metabolome associated with prenatal PM(2.5) exposure.}
+{Front Public Health}
+{Within the multicentre APPO pregnancy cohort, exposure was a time-weighted blend of nearest-station outdoor PM$_{2.5}$ and indoor IoT measurements. Second-trimester urine from 60 women (30 low, < 15 $\mu$g\,m$^{-3}$; 30 high, >= 15 $\mu$g\,m$^{-3}$) was profiled by GC-MS and stratified by fetal sex. High exposure was associated with growth-related neonatal complications in male-fetus pregnancies and preterm birth in female-fetus pregnancies (no effect sizes in the abstract). Fifteen (male) and ten (female) metabolites differed at FDR < 0.05, both mapping to pentose and glutathione pathways; aspartate and fatty-acid sets were enriched only in the female stratum. Weakness: 60 samples split four ways, dichotomised exposure, strata not formally compared, and outcome associations reported without estimates. Relevance: one of few cohorts folding indoor IoT sensor data into prenatal exposure; the sensor QA behind the indoor component determines how much of the 15 $\mu$g\,m$^{-3}$ split is real.}
+{10.3389/fpubh.2026.1996703}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Mechanistic toxicology\hfill 2 records}{Violet}
+
+\paperentry{Systems toxicology for air pollutants and cirrhosis: 7 chemicals map to 1,510 genes (220 overlap cirrhosis genes); 5-gene GBM+SVM signature (RELA, AKT1, CCND1, IFNB1, CCNE1) AUC 0.61-0.91 in external cohorts; no exposure data}
+{Integrative systems toxicology identifies candidate inflammatory and cell cycle programs associated with air pollutants and cirrhosis.}
+{Front Public Health}
+{Chemical-gene annotations for seven air-pollutant chemicals (1,510 genes) were intersected with 868 cirrhosis-related genes (220 shared), then taken through protein-interaction networks (187 nodes, 840 edges; inflammatory and chemokine hubs), enrichment, bulk liver transcriptomics, 135 machine-learning specifications, single-cell RNA-seq of 20,850 cells from five cirrhotic donors, and molecular docking. The selected GBM+SVM model (RELA, AKT1, CCND1, IFNB1, CCNE1) gave AUC 1.000 in training and 0.708, 0.612 and 0.908 in three benchmark cohorts; endothelial cells carried the highest module score. Weakness: none of the transcriptomic datasets has pollutant exposure, so the pollutant link is purely annotational; a training AUC of 1.000 with 0.61 externally signals overfitting; docking showed no binding. Relevance: none for sensing; hypothesis-generating liver-mechanism record only.}
+{10.3389/fpubh.2026.1987038}
+
+\paperentry{Review (Immunol Rev): PM$_{2.5}$ and other exposome pollutants associated with age-related disease; proposed pathways via senescence, immune activation and inflammaging; aging clocks as candidate mediators of hard outcomes}
+{Aging at the Crossroads of the Environmental Exposome and Disease: A Lifelong Experiment.}
+{Immunological reviews}
+{Narrative review of the environmental exposome and ageing. It summarises observational evidence linking PM$_{2.5}$ and other well-characterised pollutants to age-related, especially cardiometabolic, disease, including in people without conventional risk factors; mechanistic work on cellular senescence, immune stimulation and chronic inflammation ('inflammaging'); and studies in which high pollutant exposure is associated with older biological age on several aging clocks, which the authors propose as mediators of hard outcomes. It closes by calling for molecular studies of more pollutants alone and in combination. Weakness: non-systematic, no quantitative synthesis or effect sizes in the abstract; the mediation role of aging clocks remains a hypothesis. Relevance: low; framing for biomarker-linked exposure studies.}
+{10.1111/imr.70205}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Exposure assessment \& modelling\hfill 3 records}{Clay}
+
+\paperentry{Heatwaves co-produce ozone and ultrafine particles: high WBGT coincides with elevated O$_3$ and UFP number (<100 nm); isoprene and O$_3$ rise exponentially over 20-40 C even at low NOx; UFPs acid-dominated but negligible in PM$_{2.5}$ mass}
+{Concurrent risks of heat stress and multipollutant exposure.}
+{Proc Natl Acad Sci U S A}
+{Measurements under biogenic-dominated emissions (site not named in the abstract; Texas A\&M group) show that extreme and high heat stress, indexed by wet bulb globe temperature, consistently coincides with elevated ozone and ultrafine particle number. Biogenic isoprene emissions rise exponentially between 20 and 40 C and drive an exponential ozone increase even at relatively low NOx. UFPs contribute negligibly to fine-aerosol mass but reach high number concentrations with acid-dominant composition, which the authors read as heightened nanotoxicity potential; they argue anthropogenic NOx control is the lever on both ozone and UFP production. Weakness: no health data, so the 'cascading risk' is inferred; the abstract gives no concentrations, campaign length or site, and acid composition is not a measured toxicity endpoint. Relevance: heatwave exposure is a number problem that PM$_{2.5}$-mass sensors miss entirely; UFP-capable counters are needed in heat-health surveillance networks.}
+{10.1073/pnas.2622936123}
+
+\paperentry{Metadata only: airborne microplastic characteristics and inhalation exposure assessment in a heavy industrial city (Atmos Pollut Res)}
+{Characteristics of airborne microplastic pollution and inhalation exposure assessment of a heavy industrial city}
+{Atmospheric Pollution Research}
+{\textsc{metadata only.} Metadata only. Atmospheric Pollution Research article titled as a characterisation of airborne microplastic pollution with an inhalation exposure assessment in a heavy industrial city (city not named in the title). No abstract was retrievable from Crossref or OpenAlex at build time, so the sampling method, particle size range, concentrations and exposure model are unknown and no finding is asserted. Weakness: cannot be assessed without the abstract. Relevance: microplastics in the inhalable range are invisible to optical mass sensors as a class; such studies define what speciation a network would need.}
+{10.1016/j.apr.2026.103332}
+
+\paperentry{Hau Giang industrial zone, one monitoring station, Jan-Nov 2023: SO$_2$, NO$_2$ and PM$_{10}$ within QCVN 05:2023; O$_3$ 1-h/8-h exceedances in five months; AQI moderate on 156 days, good on 22, unhealthy on 2 (O$_3$, PM$_{10}$)}
+{ASSESSING AIR QUALITY AT HAU GIANG INDUSTRIAL ZONE USING CONTINUOUS MONITORING DATA}
+{Vietnam Journal of Agriculture and Environment}
+{Continuous data from one monitoring station in the Hau Giang industrial zone, Mekong Delta, for January-November 2023 were compared with Vietnam's QCVN 05:2023/BTNMT and converted to AQI. SO$_2$, NO$_2$ and PM$_{10}$ stayed within permissible limits; 1-h and 8-h ozone exceeded the standard on several days in May-August and November. AQI was moderate on 156 days and good on 22; two days were unhealthy, driven by O$_3$ and PM$_{10}$. Weakness: one station, no PM$_{2.5}$, no data-completeness or QA statement, and the AQI-day counts cover fewer days than the period; descriptive only. Relevance: illustrates how thin regulatory coverage is in Mekong industrial zones, where a sensor network would add the spatial dimension one station cannot.}
+{10.71254/zy2x2q34}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Sensing, forecasting \& instrumentation\hfill 1 record}{Amber}
+
+\paperentry{Data descriptor: Tashkent multi-pollutant record from one Henan Oceanus AQM-09 station, 26 Feb-18 Sep 2024, 9,546 30-min rows (PM$_{2.5}$, PM$_{10}$, TSP, CO, NO$_2$, O$_3$, SO$_2$, TVOC, met), 96.94\% complete, uncorrected and uncalibrated}
+{A dataset of urban air quality and meteorological observations from Tashkent, Uzbekistan (February-September 2024).}
+{Data Brief}
+{Data article describing an open dataset from a single Henan Oceanus AQM-09 multi-parameter air quality monitor mounted about 3 m above ground at TIIAME, Tashkent. It contains 9,546 timestamped 30-min records (26 February-18 September 2024; median interval 30 min; 96.94\% temporal completeness) of PM$_{2.5}$, PM$_{10}$, TSP, CO, NO$_2$, O$_3$, SO$_2$, TVOC, temperature, humidity and wind. Values are as exported by the instrument, consolidated by timestamp, with no imputation, smoothing, normalisation or outlier removal. Weakness: no co-location against a reference instrument, no humidity correction and no stated sensing principle for the PM channels, so absolute concentrations are of unknown accuracy; one site. Relevance: a rare Central Asian high-frequency PM series, usable for drift and humidity-artefact analysis precisely because it is raw; classed as low-cost/compact sensing pending instrument details.}
+{10.1016/j.dib.2026.113527}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Occupational \& indoor\hfill 4 records}{Amber}
+
+\paperentry{Rats, mild-steel SMAW welding fume 40 mg/m3 1.5 h/d x 21 d (52.8\% of mass at 0.25-0.5 um; Fe2O$_3$ > Mn > TiO2 > Cu): extensive lung injury, attenuated by D-penicillamine 100 mg/kg/d (n = 5/group)}
+{Protective Effects of D-Penicillamine Against Inhalation-Induced Welding Fume Lung Injury in Rats.}
+{Adv Biomed Res}
+{Fifteen male Wistar rats (n = 5 per group: control, fume, fume plus D-penicillamine 100 mg/kg/day by gavage) were exposed in a chamber to mild-steel shielded metal arc welding fume at 40 mg/m3 for 1.5 h/day over 21 days. Fe2O$_3$ dominated the metal content, followed by Mn, TiO2 and Cu; 52.8\% of particle mass fell in the 0.25-0.5 um stage. Fume exposure produced alveolar disruption, septal thickening, emphysema, oedema, BALT hyperplasia, haemorrhage, necrosis and macrophage particle loading; D-penicillamine markedly reduced these on a seven-criterion semi-quantitative score (Kruskal-Wallis, Dunn). Weakness: five animals per arm, a single high concentration far above occupational limits, a semi-quantitative score with no stated blinding, no dose-response. Relevance: low; occupational particle toxicology without exposure-measurement content.}
+{10.4103/abr.abr_711_25}
+
+\paperentry{Metadata only: particle transport and air-curtain control in a naturally ventilated, semi-exposed site museum (Building and Environment)}
+{Particle transport characteristics and air curtain control performance in a naturally ventilated semi-exposed site museum}
+{Building and Environment}
+{\textsc{metadata only.} Metadata only. Building and Environment article on particle transport characteristics and the performance of air-curtain control in a naturally ventilated, semi-exposed site museum. No abstract was available from Crossref or OpenAlex at build time, so whether particles were measured or simulated, their size range and the reported control efficiency are unknown; no finding is asserted. Weakness: cannot be appraised without the abstract. Relevance: low; heritage-environment particle control, of interest mainly for indoor sensor placement in semi-open spaces.}
+{10.1016/j.buildenv.2026.115769}
+
+\paperentry{Metadata only: within-vehicle comparison of recirculation, outdoor-air and other ventilation modes on in-cabin PM$_{2.5}$ during on-road driving (Building and Environment)}
+{Effect of ventilation mode on in-cabin PM$_{2.5}$ during on-road driving: a within-vehicle comparison of recirculation, outdoor-air, and automatic modes}
+{Building and Environment}
+{\textsc{metadata only.} Metadata only. Building and Environment article reporting a within-vehicle comparison of ventilation modes (recirculation, outdoor air and at least one other) on in-cabin PM$_{2.5}$ during on-road driving. No abstract was available from Crossref or OpenAlex at build time, so the vehicles, routes, instruments and the size of the mode effect are unknown; no finding is asserted. Weakness: cannot be appraised without the abstract. Relevance: commuting microenvironments are where personal low-cost monitors routinely diverge from fixed-site exposure; a within-vehicle design is the right contrast; revisit when indexed.}
+{10.1016/j.buildenv.2026.115764}
+
+\paperentry{Air Quality Comfort Index (Indoor Air): mixture-of-experts score combining air speed, temperature, RH, metabolic rate, CO$_2$, TVOC and PM$_{2.5}$ with ventilation/particulate/chemical pathway decomposition; model-defined, no occupant validation in abstract}
+{Air Quality Comfort Index (AQCI): An Interpretable Multipathway Framework for Indoor Air Assessment}
+{Indoor Air}
+{Proposes the Air Quality Comfort Index, a mixture-of-experts framework that combines air speed, temperature, relative humidity, metabolic rate, CO$_2$, TVOC and PM$_{2.5}$ into a continuous comfort score decomposed into ventilation, particulate and chemical pathways, with a MATLAB application. Response surfaces show strong nonlinear coupling and limited compensability: when one pollutant pathway dominates, improving a single parameter does not restore model-defined comfort. Weakness: comfort is defined by the model itself; the abstract reports no occupant responses, field data or validation, so the index's thresholds and weights are unanchored. Relevance: multi-parameter indoor low-cost monitors already produce exactly these inputs; an interpretable composite could be useful once validated against occupant outcomes.}
+{10.1155/ina/6629972}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Burden, policy \& mitigation\hfill 2 records}{Coral}
+
+\paperentry{Metadata only: how London Underground strikes affect air quality (Atmospheric Environment)}
+{How do Underground Strikes Affect Air Quality in London}
+{Atmospheric Environment}
+{\textsc{metadata only.} Metadata only. Atmospheric Environment article whose title states an analysis of how London Underground strikes affect air quality. No abstract was available from PubMed, Crossref or OpenAlex at build time (the record is not yet indexed in OpenAlex), so the pollutants, monitoring data, design and effect sizes are unknown and no finding is asserted. Weakness: cannot be appraised until the abstract or full text is available. Relevance: transit strikes are short natural experiments in traffic and mode shift; London's dense reference and low-cost networks make it a natural test of how quickly street-level PM responds; revisit when indexed.}
+{10.1016/j.atmosenv.2026.122590}
+
+\paperentry{Thonburi, Bangkok, 402 adults (multistage cross-sectional): environmental health literacy correlates with PM$_{2.5}$ preventive behaviour (r = 0.71); both moderate (means 3.54 and 3.30 of 5); exposure context from government geospatial data}
+{Integrating Environmental Health Literacy and PM$_{2.5}$ Preventive Behaviors with Geospatial Environmental Context in Thonburi District, Bangkok, Thailand}
+{International Journal of Geoinformatics}
+{Cross-sectional survey of 402 residents aged 18-60 from seven Thonburi subdistricts (multistage sampling) using a validated questionnaire on four literacy and two preventive-behaviour dimensions, with official geospatial PM$_{2.5}$ data to describe the exposure context. Literacy (mean 3.54, SD 0.64) and preventive behaviour (3.30, SD 0.68) were both moderate; age, education, residence duration and underlying disease were associated with behaviour (p < 0.05), and literacy correlated strongly with behaviour (r = 0.71, p < 0.001). Weakness: bivariate correlation between two self-reports from one instrument invites common-method inflation; no adjustment, and the geospatial layer is descriptive, not linked to individuals. Relevance: risk communication built on hyperlocal sensor maps is the obvious next step the authors gesture at but do not test.}
+{10.52939/ijg.v22i12(b).5349}
+
+\par\vskip 0pt plus 10\baselineskip\penalty-200\vskip 0pt plus -10\baselineskip
+\band{Other clinical endpoints\hfill 1 record}{Slate}
+
+\paperentry{Wuhan, 14,086 elective cataract surgeries: DE-optimised fuzzy cognitive map links precipitation (-0.0237), NO$_2$ (-0.0117) and dew point (-0.0104) to lower daily surgical volume; PM$_{10}$, NO$_2$, SO$_2$ sit in temperature-pollution feedback loops}
+{Network analysis of climate, air pollution, and cataract surgical volume using fuzzy cognitive maps.}
+{Front Public Health}
+{Daily volumes of 14,086 elective cataract surgeries at a Wuhan tertiary hospital were modelled against concurrent meteorology and air quality with a Differential Evolution-optimised fuzzy cognitive map plus graph analysis, benchmarked against GAM/DLNM (fitness 0.1212 vs 0.1466). The strongest negative structural weights on volume were precipitation (-0.0237), NO$_2$ (-0.0117) and dew point (-0.0104); minimum temperature (0.0109) and pressure (0.0103) were positive; PM$_{10}$, NO$_2$ and SO$_2$ entered temperature-driven feedback cycles. Weakness: FCM weights are not effect sizes and carry no uncertainty; a single hospital's scheduled throughput confounds patient access with booking practice; fit was compared on the model's own fitness metric. Relevance: low; the outcome is service logistics, not health.}
+{10.3389/fpubh.2026.1931978}
+
+\clearpage
+\section*{\sffamily\bfseries\color{Deep}Corpus register}
+\vspace{-1.5mm}{\color{Amber}\rule{\linewidth}{1.1pt}}\vspace{2.5mm}
+
+\input{table_rows}
+
+\vspace{2mm}
+
+\begin{keybox}
+{\sffamily\bfseries\footnotesize\color{Deep}Provenance and method}\\[1.2mm]
+{\fontsize{7.2}{8.8}\selectfont
+Entry window \textbf{28 December 2026}, single day (Monday). Harvester legs: \textbf{PubMed} health \textbf{14}, sensing \textbf{0}; \textbf{Europe PMC} \textbf{4}; \textbf{Crossref by ISSN} \textbf{34} (\texttt{\_xrchunk\_1222.py}, two slices); arXiv no record in window; OpenAlex HTTP harvester 403 (known). \textbf{PubMed connector} (EDAT 28 Dec; \texttt{\_conn\_1229.py}): health 7, instrumentation 0; 1 seen, 6 already harvested, 0 appended. \textbf{OpenAlex} publication-date leg (sensing 1, health 5): 3 appended. 3 already seen $\rightarrow$ \textbf{52 candidates}. Abstracts: efetch filled 13 of 13; Crossref and OpenAlex returned none for the five Elsevier deposits.
+\textbf{16 admitted}, \textbf{36 rejected} with logged reasons (\texttt{\_rej\_1229\_28.py}). Affiliations: OpenAlex for 7, PubMed XML for 3; 6 not returned (left blank). medRxiv epidemiology (28 Dec) 5, none on PM. Consensus, alphaXiv, Wiley, Scite and scholar/paper-search cross-checks not run for this window.
+Abstracts remain the copyright of their publishers.\par}
+\end{keybox}
+
+\end{document}
