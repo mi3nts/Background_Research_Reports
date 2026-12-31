@@ -3410,3 +3410,4 @@ rejected, 10 effect estimates, 12 pp, 0 LaTeX errors, 0 overfull.
 - Trial watch (combined 29-30 Dec): CT.gov 2 → NCT07629518 DACRA home-HEPA added; Amass 25 → NCT07577115 OCEAN-ILD added → `trials.json` 47 / 59 windows (`_trials_1231.py`).
 - Defects/fixes: (1) Vietnamese title (Tap chi Trac dia) crashed pdflatex on U+1EA1 etc.; `_src.py` (30 Dec) now strips diacritics above U+017F via NFKD — move into corpus.save. (2) unbreakable "Fe>Mg>..." caused 20 pt overfull; spaced. (3) arXiv record (Huang & Antonelli, PM-mixture causal bounds) has no DOI in cache → held in rejected.jsonl; recheck. rm still blocked (`$HOME/g.sh` moves locks to `.git/stale-*`).
 - Not run: Consensus, alphaXiv, Wiley, Scite, scholar_mcp/paper-search cross-checks.
+- Shipped as `d67ef54` (its Claude-Session trailer has a case typo in the session id; the correct id is in this close-out commit). Pages: reports.json 200 immediately, PDFs pending deploy at first check.
