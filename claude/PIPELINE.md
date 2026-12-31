@@ -3401,3 +3401,12 @@ rejected, 10 effect estimates, 12 pp, 0 LaTeX errors, 0 overfull.
 - Fixes: Uzbekistan added to plots.py geo_group (Central Asia). rm still blocked (locks mv'd to `.git/stale-*`).
 - Not run: Consensus, alphaXiv, Wiley, Scite, scholar_mcp/paper-search cross-checks.
 - Shipped as `5dca36f`.
+
+## Run 2026-12-31 (23:24 UTC = 17:24 CST, manual firing) — dailies 29 + 30 Dec
+- Before 22:00 CST → newest buildable 30 Dec (Wed); owed 29-30 Dec dailies, no rollup (December monthly, 2026 yearly and 31 Dec daily fall due at/after 22:00 CST 31 Dec; W53 on Sat 2 Jan).
+- Harvest 29/30: PubMed health 9/9, sensing 1/2; EPMC 51/27; Crossref 34/23 (`_xrchunk_1222.py` 0-20, 20-60); arXiv 0/1; OpenAlex harvester 403. PubMed connector EDAT 29-30 combined (health 18, instrumentation 2; `_conn_1231.py`) → 2/1 appended. OpenAlex pub-date leg (`_oa_1204.py`; sensing 8/7, health 50/50 capped) → 18/21 appended. `_xday_1231.py` → 100/67 screened (6 earlier-day dups on 30). medRxiv 29-30 (first 30) 0 PM.
+- **Admitted 28 + 31 / rejected 72 + 36** (`_rej_1231_29.py`, `_rej_1231_30.py`); effects 8/8; tier A 5/8; metadata-only 2/4; LCS records 4/2. Signals: wildfire smoke-PM2.5 product spread (36k-52k deaths; CTM 89% vs ML 33% detection) / short co-location calibration failing vs gravimetry (Korean livestock site, predictive R2 -0.65). `affil` 23/28 and 27/31 (`_aff_1222.py`).
+- DOI gates 0 FAIL (Zenodo/Figshare DataCite warns 1/2); 18 + 19 pp, 0 overfull after fixes; contact sheets and f2/f3 proofed, captions matched to rendered counts.
+- Trial watch (combined 29-30 Dec): CT.gov 2 → NCT07629518 DACRA home-HEPA added; Amass 25 → NCT07577115 OCEAN-ILD added → `trials.json` 47 / 59 windows (`_trials_1231.py`).
+- Defects/fixes: (1) Vietnamese title (Tap chi Trac dia) crashed pdflatex on U+1EA1 etc.; `_src.py` (30 Dec) now strips diacritics above U+017F via NFKD — move into corpus.save. (2) unbreakable "Fe>Mg>..." caused 20 pt overfull; spaced. (3) arXiv record (Huang & Antonelli, PM-mixture causal bounds) has no DOI in cache → held in rejected.jsonl; recheck. rm still blocked (`$HOME/g.sh` moves locks to `.git/stale-*`).
+- Not run: Consensus, alphaXiv, Wiley, Scite, scholar_mcp/paper-search cross-checks.

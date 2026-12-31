@@ -18,7 +18,7 @@
   "primary_completion_date": "2027-09",
   "note": "Sham-controlled PAC trial; BP endpoint. Only registration updated in the 2026-07-23..29 window."
  },
- "trials": 45,
+ "trials": 47,
  "windows": [
   {
    "window": "2026-07-31..2026-08-01",
@@ -495,6 +495,24 @@
    "hits": 26,
    "kept": 1,
    "note": "CT.gov 1: NCT08009300 RISE wildfire-smoke infant intervention (UW/NIEHS, n=250, not yet recruiting) added. Amass 25 by Amass write date: all off topic."
+  },
+  {
+   "window": "2026-12-29 -> 2026-12-29",
+   "queried": "2026-12-31T23Z",
+   "source": "ClinicalTrials.gov MCP search_trials (LastUpdatePostDate 2026-12-29..30); Amass TrialCore (minLastUpdateDate 2026-12-29)",
+   "filter": "particulate matter|air pollution|PM2.5|air purifier|air filtration|wildfire smoke|cookstove",
+   "hits": 27,
+   "kept": 2,
+   "note": "CT.gov LastUpdatePostDate 29-30 Dec: 2 (NCT07629518 DACRA HEPA sham-controlled, n=66, added; NCT04610294 ORACLE operating-room air sterilisation, surgical-site infection, off topic). Amass 25 by write date >=29 Dec: NCT07577115 OCEAN-ILD exposure questionnaire cohort added; NCT05230784 PURI-HF already stored; rest off topic."
+  },
+  {
+   "window": "2026-12-30 -> 2026-12-30",
+   "queried": "2026-12-31T23Z",
+   "source": "ClinicalTrials.gov MCP search_trials (LastUpdatePostDate 2026-12-29..30); Amass TrialCore (minLastUpdateDate 2026-12-29)",
+   "filter": "particulate matter|air pollution|PM2.5|air purifier|air filtration|wildfire smoke|cookstove",
+   "hits": 0,
+   "kept": 0,
+   "note": "Covered by the combined 29-30 Dec query (see 29 Dec window); no additional trials."
   }
  ],
  "NCT05867381": {
@@ -719,8 +737,8 @@
   ],
   "note": "Registered under condition Air Pollution Exposure but NO air-quality, PM or exposure outcome measure exists in the protocol -- every registered endpoint is a psychosocial scale (empowerment, social cohesion, climate hope). Second consecutive topical hit whose PM framing is not carried by any measured PM variable (cf. NCT07817836, 14 Sep). Surface in the W38 weekly with that caveat."
  },
- "windows_count": 57,
- "stored_records": 45,
+ "windows_count": 59,
+ "stored_records": 47,
  "counter_note": "RECONCILED 2026-09-16. d['trials'] was a running tally (28) that had drifted from the number of persisted NCT records because earlier runs incremented it without writing the record. Both keys are now set to the actual count of stored NCT objects (12) and must be derived, never incremented, from here on. The 17 lost records are not recoverable from this file; the 15 window entries in d['windows'] are the audit trail of what was queried, and their 'kept' fields are the authoritative per-window counts. AUDITED 2026-10-02: the 16-vs-24 gap flagged on 1 Oct is this same drift - the August monthly's 24 came from the pre-reconciliation tally. stored_records (13) and windows_count (23) had drifted again; all three counters re-derived from the file (16 NCT objects, 26 windows).",
  "NCT07793123": {
   "first_seen": "2026-09-16",
@@ -1395,5 +1413,44 @@
   "primary_completion": "2030-10",
   "first_seen_window": "2026-12-28 -> 2026-12-28",
   "source": "ClinicalTrials.gov MCP search_trials"
+ },
+ "NCT07629518": {
+  "title": "Democratizing Access to Cleaner Residential Air (DACRA)",
+  "status": "RECRUITING",
+  "study_type": "INTERVENTIONAL",
+  "phase": "NA",
+  "sponsor": "Douglas Brugge (NHLBI collaborator)",
+  "enrollment": 66,
+  "interventions": [
+   "Portable air purifiers with HEPA filtration",
+   "Portable air purifiers without filtration (sham)"
+  ],
+  "conditions": [
+   "Cardiovascular (CV) Risk"
+  ],
+  "start_date": "2026-11",
+  "primary_completion": "2028-05",
+  "first_seen_window": "2026-12-29 -> 2026-12-30",
+  "source": "ClinicalTrials.gov MCP search_trials; Amass TrialCore"
+ },
+ "NCT07577115": {
+  "title": "OCEAN-ILD: Occupational and Environmental Exposures Analysis in Interstitial Lung Diseases",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "study_type": "OBSERVATIONAL",
+  "phase": "",
+  "sponsor": "Istituto Clinico Humanitas",
+  "enrollment": 1000,
+  "interventions": [
+   "standard interview"
+  ],
+  "conditions": [
+   "ILD",
+   "Exposure to Household Air Pollution",
+   "ILD Progression and Exposure to Outdoor Pollutants"
+  ],
+  "start_date": "2026-04",
+  "primary_completion": "2034-12",
+  "first_seen_window": "2026-12-29 -> 2026-12-30",
+  "source": "Amass TrialCore"
  }
 }
